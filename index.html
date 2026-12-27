@@ -911,7 +911,7 @@ x = l1.get();
   </ul>`,
   hook:"Hata bul, kirli veriyi izle, çağrı grafını çıkar, etkilenen testleri seç, güvenle doğrula." }
 ]},
-{ id:7, title:"Kısıtlamaya Dayalı Analiz", sum:"Kısıt üretimi ve çözümü, eşitlik ve kapsama kısıtları, tip analizi, kontrol akış analizi, SMT ile bağlantı.", note:"Bu hafta için defter notu yok. Konu genel kaynaklardan derlendi. Derste anlatılınca notlarla karşılaştır.", topics:[
+{ id:7, title:"Kısıtlamaya Dayalı Analiz", sum:"Kısıt üretimi ve çözümü, tip ve kontrol akış analizi; Datalog, erişilebilirlik, ulaşan tanımlar ve canlı değişkenler.", src:"Yeni · Hocanın PDF’i", note:"7.7–7.12 hocanın Hafta 7 PDF’inden (1, 3, 4, 6 ve 9. sayfalar). Sayfalarda kesik kalan yerler ve 7.1–7.6 genel kaynaklardan tamamlandı.", topics:[
  { no:"7.1", t:"Kısıtlamaya dayalı analiz nedir?", body:`
   <p>Analiz iki ayrı aşamaya bölünür. Önce programın her parçası okunup <b>kısıtlar (constraints)</b>, yani denklemler üretilir. Sonra bu kısıtlar bir <b>çözücüyle</b> çözülür; çözüm analizin sonucudur.</p>
   <ol class="steps"><li>Kısıt üretimi</li><li>Kısıt çözümü</li><li>Sonuç (en küçük çözüm)</li></ol>
@@ -940,7 +940,103 @@ f(3, 4);                    <span class="c">// çağrılabilecekler: {topla, car
   hook:"Analizde çözüm = programın özeti. Testte çözüm = test girdisi." },
  { no:"7.6", t:"Avantajlar ve sınırlar", body:`
   <div class="pair"><div><b class="plus">Avantajları</b><span>Analizin tanımı ile çözüm algoritması ayrıdır, kolay değiştirilir. Aynı çözücü birçok analizde kullanılır. Sonuç (sabit nokta) matematiksel olarak tanımlıdır.</span></div><div><b class="minus">Sınırları</b><span>Büyük programlarda kısıt sayısı çok artar; kapsama kısıtları kübik zamana çıkabilir. Hassasiyet seçimine göre yanlış alarm verir; Rice teoremi burada da geçerlidir.</span></div></div>`,
-  hook:"Temiz ve genel bir yöntem, ama büyük kodda pahalı." }
+  hook:"Temiz ve genel bir yöntem, ama büyük kodda pahalı." },
+ { no:"7.7", t:"Bu analizler hangi hataları bulur?", body:`
+  <p>Hoca derse dört hata türüyle başlıyor. Hepsi kod <b>çalıştırılmadan</b> bulunabilir; mesele hangi analizin hangisini bulduğudur.</p>
+  <div class="tbl"><table>
+   <tr><th>Hata</th><th>Ne olur?</th><th>Hangi analiz bulur?</th></tr>
+   <tr><td><b>Null işaretçi erişimi</b> (null dereference)</td><td>Null olabilen değişkenin alanına ya da metoduna erişilir, program çöker (NullPointerException)</td><td>İşaretçi analizi: hiçbir nesneyi göstermeyen ya da null olabilen değişkenleri bulur</td></tr>
+   <tr><td><b>Başlatılmamış değişken</b></td><td>Değer atanmadan okunur; C’de bellekteki rastgele değer kullanılır, davranış öngörülemez</td><td>Canlı değişken analizi: programın <b>girişinde</b> canlı olan değişkenlere bakar</td></tr>
+   <tr><td><b>Ölü atama</b></td><td>Atanan değer bir daha hiç okunmaz; çoğu zaman yanlış değişken kullanıldığının işaretidir</td><td>Canlı değişken analizi; derleyici de bu bilgiyle gereksiz kodu siler</td></tr>
+   <tr><td><b>Takma ad yan etkisi</b> (alias)</td><td>İki referans aynı nesneyi gösterir, birinden yapılan değişiklik diğerini de etkiler</td><td>Points-to analizi: hangi değişkenlerin takma ad olabileceğini hesaplar</td></tr>
+  </table></div>
+<pre class="code">ad = bul(id);  ad.length();     <span class="c">// bul() null dönerse çöker</span>
+int t;  t = t + 1;              <span class="c">// t başlatılmadan okundu</span>
+kdv = 20;  kdv = 10;            <span class="c">// ilk atama ölü, 20 hiç okunmadı</span>
+b = a;  b.fiyat = 0;            <span class="c">// a.fiyat da 0 oldu</span></pre>`,
+  hook:"Null ve takma ad → işaretçi analizi. Başlatılmamış ve ölü atama → canlı değişken analizi." },
+ { no:"7.8", t:"Neden bu yaklaşım? Klasik analizle karşılaştırma", body:`
+  <p>Klasik yöntemde analizi yazan kişi hem tanımı hem algoritmayı kendi kodlar. Kısıtlamaya dayalı yöntemde sadece <b>kuralları</b> yazar, gerisini hazır çözücü yapar.</p>
+  <div class="tbl"><table>
+   <tr><th>Ölçüt</th><th>Klasik (elle yazılan) analiz</th><th>Kısıtlamaya dayalı analiz</th></tr>
+   <tr><td>Ne yazılır?</td><td>Tanım + algoritma birlikte (worklist, döngüler)</td><td>Yalnızca tanım, yani kurallar</td></tr>
+   <tr><td>Kod uzunluğu</td><td>Yüzlerce–binlerce satır</td><td>Birkaç kural, çoğu zaman 10–50 satır</td></tr>
+   <tr><td>Doğruluğunu kanıtlamak</td><td>Zor, algoritma ayrıntıları karışır</td><td>Kolay, her kural ayrı okunur</td></tr>
+   <tr><td>Performans</td><td>Her analiz ayrı ayrı optimize edilir</td><td>Çözücü iyileşince bütün analizler hızlanır</td></tr>
+   <tr><td>Yeni özellik eklemek</td><td>Algoritmayı değiştirmek gerekir</td><td>Yeni kural eklemek yeter</td></tr>
+  </table></div>
+  <h4>Kısıt dilleri</h4>
+  <p>Kurallar bir <b>kısıt diliyle</b> yazılır. En bilineni <b>Datalog</b>’dur (7.9). Tip eşitlikleri (=), küme kısıtları (⊆) ve SMT formülleri de kısıt yazmanın başka yollarıdır.</p>`,
+  hook:"Klasik: neyi + nasılı sen yazarsın. Kısıtlı: neyi sen yaz, nasılı çözücü bulsun." },
+ { no:"7.9", t:"Datalog söz dizimi: bağıntı, olgu, kural", body:`
+  <p><b>Datalog</b> kuralları yazdığımız mantık dilidir. Programı döngüyle değil, “şu doğruysa bu da doğrudur” cümleleriyle anlatırsın.</p>
+  <div class="tbl"><table>
+   <tr><th>Kavram</th><th>Anlamı</th><th>Örnek</th></tr>
+   <tr><td><b>Bağıntı</b> (relation)</td><td>Tablo gibi düşün</td><td><code>edge(a, b)</code>: a’dan b’ye kenar var</td></tr>
+   <tr><td><b>Olgu</b> (fact)</td><td>Koşulsuz doğru kabul edilen satır</td><td><code>edge(1, 2).</code></td></tr>
+   <tr><td><b>Kural</b> (rule)</td><td>Gövdedeki <b>bütün</b> koşullar doğruysa baş da doğrudur</td><td><code>baş :- gövde1, gövde2.</code></td></tr>
+   <tr><td><b>Değişken</b></td><td>Büyük harfle başlar; aynı kuralda aynı değişken aynı değeri alır</td><td><code>X, Y</code></td></tr>
+   <tr><td><b>Girdi / çıktı bağıntısı</b></td><td>Olgularla doldurulan girdi, kurallarla üretilen çıktıdır</td><td><code>edge</code> girdi, <code>path</code> çıktı</td></tr>
+  </table></div>
+  <ul><li><code>:-</code> “eğer” diye okunur, <b>virgül VE</b> demektir.</li><li><code>!</code> “değil” demektir (7.12’de geçiyor).</li><li>VEYA için aynı başla ikinci bir kural yazılır.</li></ul>`,
+  hook:"Olgu = hazır satır. Kural = baş :- gövde. Virgül VE, büyük harf değişken." },
+ { no:"7.10", t:"İlk Datalog örneği: grafta erişilebilirlik", body:`
+  <p>Soru: Hangi düğümden hangi düğüme gidilebilir? Kenarları olgu olarak veririz, yolları iki kural bulur.</p>
+<pre class="code"><span class="c">// Girdi (olgular)</span>
+edge(1, 2).
+edge(2, 3).
+edge(3, 4).
+
+<span class="c">// Kurallar</span>
+path(X, Y) :- edge(X, Y).
+path(X, Z) :- path(X, Y), edge(Y, Z).</pre>
+  <ol class="steps"><li>Kenarlar: (1,2) (2,3) (3,4)</li><li>İki adımlık yollar: (1,3) (2,4)</li><li>Üç adımlık yol: (1,4)</li><li>Yeni satır çıkmadı, dur</li></ol>
+  <p>Toplam 6 yol bulunur. İkinci kural <b>özyinelemelidir</b>: <code>path</code> kendi kendini kullanır. Çözücü kuralları yeni satır çıkmayana kadar uygular; bu <b>sabit noktadır</b>.</p>`,
+  hook:"Kenar varsa yol var. Yolun ucuna kenar ekle, yine yol. Yeni satır çıkmayınca dur." },
+ { no:"7.11", t:"Datalog ile ulaşan tanımlar", body:`
+  <p>5. haftadaki <b>ulaşan tanımlar</b> analizinin aynısı, bu sefer kurallarla. Soru: Hangi atama, ezilmeden bu satıra ulaşabilir? Her tanım bulunduğu satırın numarasıyla anılır (tanım 4 = <code>y = x * y</code>).</p>
+<pre class="code">1: x = 5
+2: y = 1
+3: while (x != 1) {
+4:     y = x * y
+5:     x = x - 1
+   }
+6: print(y)
+
+<span class="c">// Kenarlar: 1→2, 2→3, 3→4, 4→5, 5→3 (döngü), 3→6</span></pre>
+  <h4>Girdi bağıntıları (koddan çıkarılır)</h4>
+  <div class="tbl"><table>
+   <tr><th>Bağıntı</th><th>Anlamı</th><th>Bu programdaki olgular</th></tr>
+   <tr><td><code>next(N, M)</code></td><td>N’den sonra M çalışabilir</td><td>(1,2) (2,3) (3,4) (4,5) (5,3) (3,6)</td></tr>
+   <tr><td><code>def(N, V)</code></td><td>N satırı V’ye değer atar</td><td>(1,x) (2,y) (4,y) (5,x)</td></tr>
+   <tr><td><code>use(N, V)</code></td><td>N satırı V’yi okur</td><td>(3,x) (4,x) (4,y) (5,x) (6,y)</td></tr>
+  </table></div>
+<pre class="code">reachOut(N, N) :- def(N, V).                              <span class="c">// GEN</span>
+reachOut(N, D) :- reachIn(N, D), def(D, V), !def(N, V).   <span class="c">// ezilmediyse geçer</span>
+reachIn(M, D)  :- next(N, M), reachOut(N, D).             <span class="c">// sonrakine akar</span></pre>
+  <p>Sonuç: 6. satıra 1, 2, 4 ve 5 numaralı tanımlar ulaşır. <code>print(y)</code> hem 2’deki <code>y = 1</code>’i hem 4’teki çarpımı görebilir, çünkü döngü hiç çalışmayabilir de.</p>`,
+  hook:"Tanım satırdan çıkar, ezilmedikçe akar. İleri yönlü: next(N,M) ile N’den M’ye." },
+ { no:"7.12", t:"Datalog ile canlı değişken analizi", body:`
+  <p>Soru: Bu değişkenin değeri <b>ileride okunacak mı</b>? Aynı program (7.11), sadece üç kural:</p>
+<pre class="code">liveOut(N, V) :- next(N, M), liveIn(M, V).
+liveIn(N, V)  :- use(N, V).
+liveIn(N, V)  :- liveOut(N, V), !def(N, V).</pre>
+  <ul>
+   <li><b>1. kural:</b> N’den sonra M çalışabiliyorsa ve V, M’nin girişinde canlıysa, N’nin çıkışında da canlıdır; silinmemelidir.</li>
+   <li><b>2. kural:</b> N satırı V’yi okuyorsa V, N’nin girişinde canlıdır.</li>
+   <li><b>3. kural:</b> V çıkışta canlıysa ve N ona yeni değer yazmıyorsa girişte de canlıdır.</li>
+  </ul>
+  <div class="tbl"><table>
+   <tr><th>Satır</th><th>liveIn (giriş)</th><th>liveOut (çıkış)</th></tr>
+   <tr><td>1: x = 5</td><td>∅</td><td>x</td></tr>
+   <tr><td>2: y = 1</td><td>x</td><td>x, y</td></tr>
+   <tr><td>3: while (x != 1)</td><td>x, y</td><td>x, y</td></tr>
+   <tr><td>4: y = x * y</td><td>x, y</td><td>x, y</td></tr>
+   <tr><td>5: x = x - 1</td><td>x, y</td><td>x, y</td></tr>
+   <tr><td>6: print(y)</td><td>y</td><td>∅</td></tr>
+  </table></div>
+  <p>1. satırın girişi boş: <b>başlatılmamış değişken yok</b>. Her atamanın değeri çıkışta canlı: <b>ölü atama yok</b>. Bilgi sondan başa akar, yani analiz <b>geri yönlüdür</b>.</p>`,
+  hook:"Okunuyorsa canlı, yazılıyorsa öncesinde ölü. Girişte canlı = başlatılmamış, çıkışta ölü = boşa atama." }
 ]},
 { id:8, title:"Tip Sistemleri ve İstatistiksel Hata Ayıklama", sum:"Tip denetimi, tip güvenliği, polimorfizm ve varyans, tip çıkarımı; Tarantula, yüklemler, EXAM ve Top-k.", src:"Yeni · 16 Aralık dersi", note:"Başlıklar ve sıralama iki ayrı kişinin 16 Aralık notundan birleştirildi. Notlardaki tabloların içi boş olduğu için tablo içerikleri ve ek örnekler genel kaynaklardan dolduruldu.", topics:[
  { no:"8.1", t:"Giriş: aynı hedefe iki zıt uçtan", body:`
@@ -1827,6 +1923,52 @@ const QS = [
 {w:7,k:"7.6",t:"farkli",q:"Hangisi kısıtlamaya dayalı analizin avantajlarından biri değildir?",o:["Hiç yanlış alarm vermemesi","Tanım ile çözümün ayrık olması","Aynı çözücünün tekrar kullanılması","Sonucun matematiksel tanımlı olması"],a:0,e:"Hassasiyet seçimine göre yanlış alarm verebilir."},
 {w:7,k:"7.6",t:"on",q:"Kısıtlamaya dayalı analizin sınırları hangileridir?<ol class='onc'><li>I. Büyük kodda kısıt sayısı çok artar.</li><li>II. Hassasiyete göre yanlış alarm verebilir.</li><li>III. Kodu çalıştırmadan hiçbir sonuç veremez.</li></ol>",o:["I ve II","Yalnız I","Yalnız III","I, II ve III"],a:0,e:"III yanlış: tamamen statik çalışır."},
 {w:7,k:"7.6",t:"sen",q:"Bir ekip tip analizinden işaretçi analizine geçerken sadece kısıt üretim kurallarını değiştirdi, çözücüye hiç dokunmadı. Bu hangi avantajı gösterir?",o:["Tanım ile çözüm algoritmasının ayrılması","Analizin kodu çalıştırarak doğrulanması","Rice teoreminin bu sayede aşılabilmesi","Yanlış alarmların tamamen ortadan kalkması"],a:0,e:"Ne hesaplandığı değişti, nasıl hesaplandığı aynı kaldı."},
+{w:7,k:"7.7",t:"k",q:"Başlatılmamış değişken kullanımı canlı değişken analiziyle nasıl anlaşılır?",o:["Değişken programın girişinde canlı çıkar","Değişken programın sonunda canlı çıkar","Değişken hiçbir satırda canlı çıkmaz","Değişken null değer alan listede çıkar"],a:0,e:"Girişte canlı olmak, değer atanmadan okunabileceği anlamına gelir."},
+{w:7,k:"7.7",t:"es",q:"Hata – onu bulan analiz eşleştirmelerinden hangisi doğrudur?",o:["Ölü atama – canlı değişken analizi","Ölü atama – işaretçi analizi","Null erişimi – canlı değişken analizi","Takma ad yan etkisi – tip çıkarımı"],a:0,e:"Null ve takma ad işaretçi analizinin, ölü atama canlı değişken analizinin işidir."},
+{w:7,k:"7.7",t:"kod",q:"Bu kodda hangi hata türü vardır?<pre>toplam = 0;\ntoplam = hesapla();\nprint(toplam);</pre>",o:["Ölü atama","Null erişimi","Başlatılmamış değişken","Takma ad yan etkisi"],a:0,e:"İlk satırdaki 0 hiç okunmadan üzerine yazılıyor."},
+{w:7,k:"7.7",t:"kod",q:"Son satır ne yazdırır?<pre>a = new Urun(50);\nb = a;\nb.fiyat = 10;\nprint(a.fiyat);</pre>",o:["10","50","null","60"],a:0,e:"a ve b aynı nesnenin takma adıdır; b üzerinden yapılan değişiklik a’da da görünür."},
+{w:7,k:"7.7",t:"sen",q:"Bir Java programı <code>musteri.getAdres()</code> satırında ara sıra NullPointerException ile çöküyor. Bu erişimi çalıştırmadan raporlayacak analiz hangisidir?",o:["İşaretçi analizi","Canlı değişken analizi","Ulaşan tanımlar analizi","Mevcut ifadeler analizi"],a:0,e:"Null değer alabilen değişkenleri işaretçi analizi belirler."},
+{w:7,k:"7.7",t:"farkli",q:"Hangisi diğerlerinden farklı olarak canlı değişken analiziyle bulunur?",o:["Değeri daha sonra okunmayan atama","Null olabilen nesneye erişim","Aynı nesneyi gösteren iki referans","Referansla yapılan gizli değişiklik"],a:0,e:"Diğer üçü işaretçi (points-to) analizinin konusudur."},
+{w:7,k:"7.7",t:"dy",q:"Ölü atama çoğu zaman yanlış değişkenin kullanıldığını gösteren bir mantık hatası belirtisidir.",o:["Doğru","Yanlış"],a:0,e:"Bu yüzden sadece gereksiz kod diye geçilmez, kontrol edilir."},
+{w:7,k:"7.7",t:"neden",q:"<ol class='onc'><li>I. Takma ad kaynaklı hatalar kod okunurken kolayca gözden kaçar.</li><li>II. Bir referans üzerinden yapılan değişiklik, diğer referansın gösterdiği nesneyi de etkiler.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:0,e:"Değişiklik başka bir isimle yapıldığı için göze çarpmaz."},
+{w:7,k:"7.8",t:"k",q:"Kısıtlamaya dayalı analizde geliştirici ne yazar?",o:["Analizin kurallarını","Çözüm algoritmasını","Worklist döngülerini","Çözücünün kodunu"],a:0,e:"Tanımı geliştirici yazar, çözümü hazır çözücü yapar."},
+{w:7,k:"7.8",t:"es",q:"Ölçüt – yaklaşım eşleştirmelerinden hangisi doğrudur?",o:["10–50 satır kural – kısıtlamaya dayalı","Tanım + algoritma birlikte – kısıtlamaya dayalı","Her kural ayrı okunur – klasik analiz","Yeni özellik için kural eklenir – klasik analiz"],a:0,e:"Klasik analiz yüzlerce–binlerce satırdır ve algoritmayı da içerir."},
+{w:7,k:"7.8",t:"sen",q:"Bir şirket 12 ayrı analizini aynı çözücüyle çalıştırıyor. Çözücü iki kat hızlandırılınca ne olur?",o:["12 analizin hepsi birden bundan hızlanır","Yalnızca ilk yazılan analiz hızlanır","Her analizin yeniden yazılması gerekir","Kuralların doğruluğu bozulmaya başlar"],a:0,e:"Performans çözücüde toplandığı için iyileştirme hepsine yansır."},
+{w:7,k:"7.8",t:"farkli",q:"Hangisi klasik (elle yazılan) analizin özelliğidir?",o:["Doğruluğunu kanıtlamak daha zordur","Çoğu zaman 10–50 satır sürer","Yeni özellik için kural yeterlidir","Çözücü bütün analizlerde ortaktır"],a:0,e:"Algoritma ayrıntıları tanımla karıştığı için kanıt zorlaşır."},
+{w:7,k:"7.8",t:"dy",q:"Klasik analizde yeni bir özellik eklemek için yalnızca yeni bir kural yazmak yeterlidir.",o:["Doğru","Yanlış"],a:1,e:"Bu kısıtlamaya dayalı analizin avantajıdır; klasikte algoritma değişir."},
+{w:7,k:"7.8",t:"bos",q:"“Klasik analizde ____ birlikte yazılır, kısıtlamaya dayalı analizde yalnızca ____ yazılır.” Boşluklara ne gelmelidir?",o:["tanım ve algoritma / tanım","tanım ve kural / algoritma","çözücü ve test / algoritma","olgu ve kural / worklist"],a:0,e:"Ne ile nasıl’ın ayrılması bu demektir."},
+{w:7,k:"7.8",t:"neden",q:"<ol class='onc'><li>I. Kısıtlamaya dayalı analizin doğruluğunu kanıtlamak daha kolaydır.</li><li>II. Kısıtlamaya dayalı analizde her analiz için ayrı bir worklist algoritması yazılır.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:2,e:"II yanlış: worklist’i elle yazmak klasik analize özgüdür. Kolaylığın nedeni her kuralın ayrı okunabilmesidir."},
+{w:7,k:"7.9",t:"k",q:"Datalog’da <code>edge(1, 2).</code> satırı nedir?",o:["Olgu","Kural","Değişken","Çıktı bağıntısı"],a:0,e:"Koşulsuz doğru kabul edilen satıra olgu (fact) denir."},
+{w:7,k:"7.9",t:"k",q:"Datalog kuralında gövdedeki koşulların arasındaki virgül ne anlama gelir?",o:["VE","VEYA","DEĞİL","İSE"],a:0,e:"Baş, gövdedeki bütün koşullar doğruysa doğrudur."},
+{w:7,k:"7.9",t:"es",q:"Kavram – açıklama eşleştirmelerinden hangisi doğrudur?",o:["Bağıntı – tablo gibi düşünülür","Olgu – koşulu olan satırdır","Değişken – küçük harfle başlar","Çıktı bağıntısı – olgularla doldurulur"],a:0,e:"Olgu koşulsuzdur, değişken büyük harfle başlar, çıktı kurallarla üretilir."},
+{w:7,k:"7.9",t:"kod",q:"Bu kural nasıl okunur?<pre>dede(X, Z) :- baba(X, Y), baba(Y, Z).</pre>",o:["X, Y’nin; Y de Z’nin babasıysa X, Z’nin dedesidir","X, Z’nin dedesiyse X hem Y’nin hem Z’nin babasıdır","X, Y’nin ya da Y, Z’nin babasıysa X, Z’nin dedesidir","X ile Z’nin babası aynı kişiyse X, Z’nin dedesidir"],a:0,e:"Sağ taraf koşul, sol taraf sonuçtur; virgül VE demektir. İki yerdeki Y aynı kişidir."},
+{w:7,k:"7.9",t:"duzelt",q:"“X’ten Y’ye kenar varsa yol vardır” kuralı <code>edge(X, Y) :- path(X, Y).</code> diye yazılmış. Hata nedir?",o:["Kuralın başı ile gövdesi yer değiştirmiş","Değişkenler küçük harfle yazılmalıydı","Virgül yerine nokta konmalıydı","Kuralın sonundaki nokta fazladır"],a:0,e:"Sonuç solda yazılır: path(X, Y) :- edge(X, Y)."},
+{w:7,k:"7.9",t:"dy",q:"Aynı kural içinde iki yerde geçen X değişkeni farklı değerler alabilir.",o:["Doğru","Yanlış"],a:1,e:"Aynı kuralda aynı değişken hep aynı değeri alır; koşullar böyle bağlanır."},
+{w:7,k:"7.9",t:"bos",q:"“Olgularla doldurulan bağıntılar ____, kurallarla üretilenler ____ bağıntısıdır.” Boşluklara ne gelmelidir?",o:["girdi / çıktı","çıktı / girdi","baş / gövde","kural / olgu"],a:0,e:"edge girdi, path çıktıdır."},
+{w:7,k:"7.9",t:"on",q:"Datalog için hangileri doğrudur?<ol class='onc'><li>I. Değişkenler büyük harfle başlar.</li><li>II. Olgu, gövdesi olan bir kuraldır.</li><li>III. Kuralda <code>:-</code> işaretinin solunda baş yer alır.</li></ol>",o:["I ve III","Yalnız II","II ve III","I, II ve III"],a:0,e:"II yanlış: olgunun gövdesi yoktur, koşulsuz doğrudur."},
+{w:7,k:"7.10",t:"kod",q:"Olgular <code>edge(1,2). edge(2,3). edge(3,4).</code> ise bu kurallar kaç <code>path</code> satırı üretir?<pre>path(X,Y) :- edge(X,Y).\npath(X,Z) :- path(X,Y), edge(Y,Z).</pre>",o:["6","3","4","5"],a:0,e:"(1,2) (2,3) (3,4) (1,3) (2,4) (1,4)."},
+{w:7,k:"7.10",t:"kod",q:"Olgular <code>edge(1,2). edge(2,4). edge(3,4).</code> ise hangisi üretilir?<pre>path(X,Y) :- edge(X,Y).\npath(X,Z) :- path(X,Y), edge(Y,Z).</pre>",o:["path(1,4)","path(1,3)","path(4,1)","path(2,3)"],a:0,e:"1→2→4 yolu var. Kenarlar yönlüdür ve 3’e gelen kenar yok."},
+{w:7,k:"7.10",t:"k",q:"Erişilebilirlik kuralları uygulanırken çözücü ne zaman durur?",o:["Kurallardan yeni satır çıkmayınca","Başlangıçtan ilk yol bulununca","Bütün kurallar bir kez çalışınca","Olgu sayısı kadar adım atılınca"],a:0,e:"Buna sabit nokta denir."},
+{w:7,k:"7.10",t:"es",q:"Kenarlar 1→2, 2→3, 3→4 iken yolların üretilme sırası hangisidir?",o:["(1,2) → (1,3) → (1,4)","(1,4) → (1,3) → (1,2)","(1,3) → (1,2) → (1,4)","(1,4) → (1,2) → (1,3)"],a:0,e:"Önce kenar yol olur, sonra her turda ucuna bir kenar eklenir."},
+{w:7,k:"7.10",t:"dy",q:"<code>path(X,Z) :- path(X,Y), edge(Y,Z).</code> kuralı özyinelemelidir.",o:["Doğru","Yanlış"],a:0,e:"path hem başta hem gövdede geçiyor."},
+{w:7,k:"7.10",t:"duzelt",q:"Bir öğrenci yalnızca <code>path(X,Y) :- edge(X,Y).</code> kuralını yazmış. Sonuçta ne eksik kalır?",o:["Birden fazla kenardan geçen yollar","Tek kenardan oluşan kısa yollar","Girdi olarak verilen kenarlar","Olgulardaki düğüm numaraları"],a:0,e:"Yolun ucuna kenar ekleyen ikinci, özyinelemeli kural gerekir."},
+{w:7,k:"7.10",t:"neden",q:"<ol class='onc'><li>I. Erişilebilirlik için ikinci kurala ihtiyaç vardır.</li><li>II. Grafta düğüm sayısı arttıkça olgu sayısı da genellikle artar.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:1,e:"İkisi de doğru ama ikinci kuralın nedeni, çok adımlı yolların tek kenar kuralıyla bulunamamasıdır."},
+{w:7,k:"7.11",t:"kod",q:"6. satıra hangi tanımlar ulaşır?<pre>1: x = 5\n2: y = 1\n3: while (x != 1) {\n4:   y = x * y\n5:   x = x - 1 }\n6: print(y)</pre>",o:["1, 2, 4 ve 5","Yalnız 4 ve 5","Yalnız 2 ve 4","Yalnız 1 ve 2"],a:0,e:"Döngü hiç çalışmazsa 1 ve 2, çalışırsa 4 ve 5 ulaşır; analiz bütün yolları hesaba katar."},
+{w:7,k:"7.11",t:"kod",q:"Hangisi bu programın kontrol akış kenarlarından biri <u>değildir</u>?<pre>1: x = 5\n2: y = 1\n3: while (x != 1) {\n4:   y = x * y\n5:   x = x - 1 }\n6: print(y)</pre>",o:["5→6","5→3","3→6","4→5"],a:0,e:"Döngü gövdesinin sonu koşula (3) döner, çıkış 3’ten 6’ya olur."},
+{w:7,k:"7.11",t:"kod",q:"4. satır (<code>y = x * y</code>) için doğru olgular hangileridir?",o:["def(4,y), use(4,x), use(4,y)","def(4,x), use(4,x), use(4,y)","def(4,y), use(4,x), next(4,3)","def(4,x), def(4,y), use(4,y)"],a:0,e:"y’ye yazılır; x ve y okunur. 4’ten sonra 5 gelir."},
+{w:7,k:"7.11",t:"kod",q:"4. satıra hangi tanımlar ulaşır?<pre>1: a = 1\n2: if (k)\n3:   a = 2\n4: print(a)</pre>",o:["1 ve 3","Yalnız 1","Yalnız 3","1, 2 ve 3"],a:0,e:"Koşul doğruysa 3, yanlışsa 1 ulaşır. 2. satır tanım değildir."},
+{w:7,k:"7.11",t:"k",q:"Ulaşan tanımlar kuralındaki <code>!def(N, V)</code> koşulu neyi sağlar?",o:["Ezilen tanımın ileri taşınmamasını","Yeni tanımın listeye eklenmesini","Satırın okuduğu değişkenin bulunmasını","Döngünün en fazla bir kez dönmesini"],a:0,e:"5. haftadaki KILL’in karşılığıdır."},
+{w:7,k:"7.11",t:"dy",q:"Ulaşan tanımlar analizinde bilgi programın sonundan başına doğru akar.",o:["Doğru","Yanlış"],a:1,e:"İleri yönlüdür; geri yönlü olan canlı değişken analizidir."},
+{w:7,k:"7.11",t:"neden",q:"<ol class='onc'><li>I. Döngüden sonraki satıra yalnızca döngü içindeki tanımlar ulaşır.</li><li>II. Statik analiz, döngünün hiç çalışmadığı yolu da hesaba katar.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:3,e:"I yanlış: tam da II yüzünden döngüden önceki tanımlar da ulaşır."},
+{w:7,k:"7.12",t:"k",q:"<code>liveIn(N, V) :- use(N, V).</code> kuralı ne söyler?",o:["N satırı V’yi okuyorsa V girişte canlıdır","N satırı V’ye yazıyorsa V girişte canlıdır","V girişte canlıysa N satırı onu siler","V hiç okunmuyorsa N satırında canlıdır"],a:0,e:"Değer o satırda okunacağı için satıra canlı girmelidir."},
+{w:7,k:"7.12",t:"kod",q:"<code>liveIn(2, V)</code> için V hangisidir?<pre>1: x = 5\n2: y = 1\n3: while (x != 1) {\n4:   y = x * y\n5:   x = x - 1 }\n6: print(y)</pre>",o:["Yalnız x","Yalnız y","x ve y","Hiçbiri"],a:0,e:"2. satır y’ye yazdığı için y öncesinde canlı değildir; x 3. satırda okunacak."},
+{w:7,k:"7.12",t:"kod",q:"Canlı değişken analizine göre hangi satır ölü atamadır?<pre>1: a = 3\n2: b = 4\n3: a = b\n4: print(a)</pre>",o:["1. satır","2. satır","3. satır","4. satır"],a:0,e:"a = 3 okunmadan 3. satırda eziliyor, yani 1’in çıkışında a canlı değil."},
+{w:7,k:"7.12",t:"sen",q:"Analiz sonucunda <code>liveIn(1, t)</code> çıktı; 1. satır programın ilk satırı. Bu neyi gösterir?",o:["t’nin değer atanmadan okunabileceğini","t’ye yapılan atamanın gereksiz olduğunu","t’nin null olmayan bir nesne olduğunu","t’nin hiçbir satırda kullanılmadığını"],a:0,e:"Programın girişinde canlı olan değişkene henüz değer atanmamıştır."},
+{w:7,k:"7.12",t:"bos",q:"“Bir atamanın sonucu satırın ____ canlı değilse atama ____.” Boşluklara ne gelmelidir?",o:["çıkışında / ölüdür","girişinde / ölüdür","çıkışında / zorunludur","girişinde / tekrarlıdır"],a:0,e:"def(N,V) var ama liveOut(N,V) yoksa değer boşa yazılmıştır."},
+{w:7,k:"7.12",t:"es",q:"Kural – anlam eşleştirmelerinden hangisi doğrudur?<pre>liveOut(N,V) :- next(N,M), liveIn(M,V).\nliveIn(N,V) :- use(N,V).\nliveIn(N,V) :- liveOut(N,V), !def(N,V).</pre>",o:["1. kural – canlılık önceki satıra taşınır","1. kural – satır değişkeni okur","2. kural – canlılık önceki satıra taşınır","3. kural – satır değişkene yeni değer yazar"],a:0,e:"2. kural okuma, 3. kural ise yazılmadığı sürece canlılığın sürmesidir."},
+{w:7,k:"7.12",t:"dy",q:"Canlı değişken analizi geri yönlü bir analizdir.",o:["Doğru","Yanlış"],a:0,e:"Bir satırın çıkışı, sonraki satırların girişinden hesaplanır."},
+{w:7,k:"7.12",t:"neden",q:"<ol class='onc'><li>I. <code>y = 1</code> satırının girişinde y canlı değildir.</li><li>II. Satır y’ye yeni değer yazdığı için eski değere ihtiyaç kalmaz.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:0,e:"3. kuraldaki !def(N, V) koşulu tam olarak bunu söyler."},
+{w:7,k:"7.12",t:"on",q:"Aşağıdakilerden hangileri canlı değişken analizinin sonucuyla yapılabilir?<ol class='onc'><li>I. Null işaretçi erişimini bulmak</li><li>II. Gereksiz atamayı silmek</li><li>III. Başlatılmamış değişkeni bulmak</li></ol>",o:["II ve III","Yalnız I","I ve II","I, II ve III"],a:0,e:"Null erişimi için işaretçi analizi gerekir."},
 {w:20,k:"E.1",t:"kod",q:"Bir alan 1–10 arası puan kabul ediyor. Hangisi aynı eşdeğerlik sınıfına ait iki değerdir?",o:["4 ve 9","0 ve 5","10 ve 11","-3 ve 7"],a:0,e:"4 ve 9 ikisi de geçerli sınıfta (1–10)."},
 {w:20,k:"E.1",t:"neden",q:"<ol class='onc'><li>I. Eşdeğerlik bölümlemede her sınıftan bir temsilci denemek yeterli sayılır.</li><li>II. Aynı sınıftaki değerlerin programda aynı davranışa yol açtığı varsayılır.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:0,e:"Biri hata bulursa diğerleri de bulur varsayımı."},
 {w:20,k:"E.1",t:"dy",q:"Eşdeğerlik bölümlemede sadece geçerli sınıflar test edilir, geçersiz sınıflar atlanır.",o:["Doğru","Yanlış"],a:1,e:"Geçersiz sınıflar da test edilir."},
@@ -2137,6 +2279,14 @@ const CARDS = [
 [7,"Kapsama kısıtı","A ⊆ B; kısıt grafında sabit noktaya kadar yayılır."],
 [7,"Kontrol akış analizi (0-CFA)","Her çağrı noktasında çağrılabilecek fonksiyonları bulur; çağrı grafı."],
 [7,"Kısıt tabanlı test","Yol kısıtını çözücüye ver, test girdisini al."],
+[7,"Null işaretçi erişimi","Null olabilen değişkenin alanına ya da metoduna erişmek; işaretçi analizi bulur."],
+[7,"Ölü atama","Değeri sonradan hiç okunmayan atama; canlı değişken analizi bulur."],
+[7,"Datalog","Analizi “baş :- gövde” kurallarıyla yazdığımız mantık dili."],
+[7,"Olgu (fact)","Koşulsuz doğru kabul edilen satır: edge(1, 2)."],
+[7,"Kural (rule)","baş :- gövde1, gövde2. Gövdedeki bütün koşullar doğruysa baş doğrudur; virgül VE demektir."],
+[7,"Sabit nokta (Datalog)","Kurallar yeni satır üretmeyince çözücü durur."],
+[7,"next / def / use","N’den sonra M çalışabilir / N, V’ye yazar / N, V’yi okur."],
+[7,"liveIn / liveOut","V, N satırının girişinde / çıkışında canlı, yani ileride okunacak."],
 [20,"Eşdeğerlik bölümleme","Girdileri aynı davranan sınıflara böl, her sınıftan bir temsilci dene."],
 [20,"Sınır değer analizi","Min, max ve komşuları: 17-18-19 … 64-65-66."],
 [20,"Karar tablosu","Koşul kombinasyonları; her sütun bir test. n koşul → 2ⁿ kural."],
@@ -2292,11 +2442,18 @@ const TOPIC_Q = {}; QS.forEach(q=>{ TOPIC_Q[q.k] = (TOPIC_Q[q.k]||0) + 1; });
 const TOPIC_T = {}; WEEKS.forEach(w=>w.topics.forEach(t=>{ TOPIC_T[t.no] = t.t; }));
 const quizState = { sel:new Set(), count:20, type:"all", list:[], i:0, answers:[], open:new Set() };
 /* 8. ve 9. hafta eklenince: Ek bölümünün en iyi puanı 8'den 20'ye taşınır, "hepsi" seçiliyse yeni konular da seçilir (bir kez). */
+const W7YENI = /^7\.([789]|1[012])$/;
 (function(){ if(store.get("yt-ver", 0)>=2) return;
   const best = store.get("yt-best", {}); if(best["8"]!=null){ best["20"] = best["8"]; delete best["8"]; } store.set("yt-best", best);
-  const sel = store.get("yt-sel", null), old = ALL_TOPICS.filter(x=>!/^[89]\./.test(x));
+  const sel = store.get("yt-sel", null), old = ALL_TOPICS.filter(x=>!/^[89]\./.test(x) && !W7YENI.test(x));
   if(Array.isArray(sel) && old.every(x=>sel.includes(x))) store.set("yt-sel", ALL_TOPICS);
   store.set("yt-ver", 2);
+})();
+/* 7. haftaya hocanın PDF'inden konular eklenince: diğer bütün konular seçiliyse yenileri de seçilir (bir kez). */
+(function(){ if(store.get("yt-ver", 0)>=3) return;
+  const sel = store.get("yt-sel", null);
+  if(Array.isArray(sel) && ALL_TOPICS.filter(x=>!W7YENI.test(x)).every(x=>sel.includes(x))) store.set("yt-sel", ALL_TOPICS);
+  store.set("yt-ver", 3);
 })();
 (function(){ const saved = store.get("yt-sel", null); const ok = Array.isArray(saved) ? saved.filter(x=>ALL_TOPICS.includes(x)) : []; quizState.sel = new Set(ok.length ? ok : ALL_TOPICS); })();
 function setSel(arr){ quizState.sel = new Set(arr); store.set("yt-sel",[...quizState.sel]); }
@@ -2628,6 +2785,18 @@ const CHEATS = [
       <li><b>Kontrol Akış Analizi (CFA / 0-CFA):</b> Fonksiyon işaretçisi veya sanal metot çağrısında (<code>f(3,4)</code>) <b>hangi fonksiyonların çağrılabileceğini</b> bulup <b>Çağrı Grafını (Call Graph)</b> çıkarır.</li>
       <li><b>Analiz vs Test Kısıtı:</b> Analizde kısıt <b>bütün programı</b> özetler; Sembolik/SMT testinde kısıt <b>tek bir yolu</b> tarif eder ve çözümü <b>test girdisidir</b>.</li>
     </ul>
+  `},
+  {w:7, tag:"Hafta 7 · Datalog", title:"4 Hata Türü · Klasik vs Kısıtlı · Datalog Kuralları", body:`
+    <div class="fbox">baş :- gövde1, gövde2. → hepsi doğruysa baş doğru (virgül = VE)</div>
+    <ul>
+      <li><b>İşaretçi analizi bulur:</b> Null erişimi · Takma ad (alias) yan etkisi.</li>
+      <li><b>Canlı değişken analizi bulur:</b> Başlatılmamış değişken (programın <b>girişinde canlı</b>) · Ölü atama (<b>çıkışta canlı değil</b>).</li>
+      <li><b>Klasik:</b> tanım + algoritma, yüzlerce–binlerce satır · <b>Kısıtlı:</b> yalnızca kurallar, 10–50 satır.</li>
+      <li><b>Datalog:</b> Bağıntı = tablo · Olgu = koşulsuz satır · Değişken = büyük harf · Olgular girdi, kurallar çıktı üretir.</li>
+      <li><b>Erişilebilirlik:</b> <code>path(X,Y) :- edge(X,Y).</code> ve <code>path(X,Z) :- path(X,Y), edge(Y,Z).</code></li>
+      <li><b>Canlılık:</b> <code>liveOut(N,V) :- next(N,M), liveIn(M,V).</code> · <code>liveIn(N,V) :- use(N,V).</code> · <code>liveIn(N,V) :- liveOut(N,V), !def(N,V).</code></li>
+    </ul>
+    <div class="tip"><b>Yön:</b> Ulaşan tanımlar ileri, canlı değişkenler geri. Yeni satır çıkmayınca dur (sabit nokta).</div>
   `},
   {w:8, tag:"Hafta 8 · Tip Sistemleri", title:"4 Eksen · Tip Güvenliği · Polimorfizm · Varyans", body:`
     <table class="mini-tbl">
