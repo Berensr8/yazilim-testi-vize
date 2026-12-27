@@ -3,9 +3,10 @@
 <head>
 <meta charset="utf-8">
 <title>Yazılım Testi Vize</title>
+<meta name="claude:search" content="Yazılım testi dersi için sınava hazırlık sitesi. Dokuz haftanın ve ISTQB ekinin kısa konu anlatımları, konu ve hafta seçilebilen çoktan seçmeli deneme sınavı, kavram kartları ve kopya kağıdı var. Açık renkli, haftalara göre renklendirilmiş sekmeli bir çalışma sayfası; ders notu, quiz ve flashcard olarak da aranabilir.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Yazılım testi dersi vize çalışması: 7 haftanın konu özetleri, deneme sınavı ve kavram kartları.">
+<meta name="description" content="Yazılım testi dersi sınav çalışması: 9 haftanın konu özetleri, deneme sınavı ve kavram kartları.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap">
@@ -16,7 +17,7 @@
   --primary:#2563EB; --primary-soft:#E3ECFE; --on-primary:#FFFFFF;
   --gold:#A84F06; --gold-soft:#FEF3DC;
   --pass:#15803D; --pass-soft:#DCFCE7; --fail:#B91C1C; --fail-soft:#FEE2E2;
-  --w1:#2563EB; --w2:#7C3AED; --w3:#0D7A70; --w4:#C2410C; --w5:#BE185D; --w6:#4D7C0F; --w7:#A16207; --w8:#475569;
+  --w1:#2563EB; --w2:#7C3AED; --w3:#0D7A70; --w4:#C2410C; --w5:#BE185D; --w6:#4D7C0F; --w7:#A16207; --w8:#0E7490; --w9:#A21CAF; --w20:#475569;
   --shadow:0 1px 2px rgb(15 23 42 / .05), 0 6px 20px rgb(15 23 42 / .05);
   --f-display:"Lexend","Segoe UI",system-ui,sans-serif;
   --f-body:"Source Sans 3","Segoe UI",system-ui,sans-serif;
@@ -29,7 +30,7 @@
   --primary:#7FA9FF; --primary-soft:#1A2850; --on-primary:#0B1120;
   --gold:#F2B654; --gold-soft:#2A2213;
   --pass:#4ADE80; --pass-soft:#10281B; --fail:#F87171; --fail-soft:#331517;
-  --w1:#7FA9FF; --w2:#B197FC; --w3:#3CCFC0; --w4:#FB9A5B; --w5:#F472B6; --w6:#A3E635; --w7:#FACC15; --w8:#CBD5E1;
+  --w1:#7FA9FF; --w2:#B197FC; --w3:#3CCFC0; --w4:#FB9A5B; --w5:#F472B6; --w6:#A3E635; --w7:#FACC15; --w8:#67E8F9; --w9:#E879F9; --w20:#CBD5E1;
   --shadow:0 1px 2px rgb(0 0 0 / .35);
   color-scheme:dark;
 }}
@@ -38,7 +39,7 @@
   --primary:#7FA9FF; --primary-soft:#1A2850; --on-primary:#0B1120;
   --gold:#F2B654; --gold-soft:#2A2213;
   --pass:#4ADE80; --pass-soft:#10281B; --fail:#F87171; --fail-soft:#331517;
-  --w1:#7FA9FF; --w2:#B197FC; --w3:#3CCFC0; --w4:#FB9A5B; --w5:#F472B6; --w6:#A3E635; --w7:#FACC15; --w8:#CBD5E1;
+  --w1:#7FA9FF; --w2:#B197FC; --w3:#3CCFC0; --w4:#FB9A5B; --w5:#F472B6; --w6:#A3E635; --w7:#FACC15; --w8:#67E8F9; --w9:#E879F9; --w20:#CBD5E1;
   --shadow:0 1px 2px rgb(0 0 0 / .35);
   color-scheme:dark;
 }
@@ -361,7 +362,7 @@ figure.cfg .ah{fill:var(--muted)}
   <div class="wrap">
     <div class="brand">
       <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>
-      <div><h1>Yazılım Testi</h1><small>VİZE · HAFTA 1–7</small></div>
+      <div><h1>Yazılım Testi</h1><small>HAFTA 1–9</small></div>
     </div>
     <nav class="tabs" role="tablist" aria-label="Bölümler">
       <button role="tab" id="tab-konular" data-view="konular" aria-selected="true"><svg class="i"><use href="#i-book"/></svg>Konular</button>
@@ -376,7 +377,7 @@ figure.cfg .ah{fill:var(--muted)}
   <section id="view-konular" class="wrap">
     <div class="hero">
       <div class="hero-text">
-        <span class="eyebrow">Vize hazırlık · 7 hafta</span>
+        <span class="eyebrow">Sınav hazırlık · 9 hafta</span>
         <h2>Bütün konular kısa ve net, <em>sonunda test.</em></h2>
         <p>Her başlık hocanın anlattığı gibi 2–3 cümle. Okuduğun başlığı “Öğrendim” diye işaretle, sonra o haftanın testini çöz. Sarı kutulardaki cümleler sınavda aklına gelecek kısa kancalar.</p>
         <div class="row">
@@ -941,7 +942,382 @@ f(3, 4);                    <span class="c">// çağrılabilecekler: {topla, car
   <div class="pair"><div><b class="plus">Avantajları</b><span>Analizin tanımı ile çözüm algoritması ayrıdır, kolay değiştirilir. Aynı çözücü birçok analizde kullanılır. Sonuç (sabit nokta) matematiksel olarak tanımlıdır.</span></div><div><b class="minus">Sınırları</b><span>Büyük programlarda kısıt sayısı çok artar; kapsama kısıtları kübik zamana çıkabilir. Hassasiyet seçimine göre yanlış alarm verir; Rice teoremi burada da geçerlidir.</span></div></div>`,
   hook:"Temiz ve genel bir yöntem, ama büyük kodda pahalı." }
 ]},
-{ id:8, label:"Ek · ISTQB", short:"Ek", title:"Test Tasarım Teknikleri ve Test Süreci", sum:"Eşdeğerlik, sınır değer, karar tablosu, durum geçişi, kapsam hesabı, regresyon, test case, hata yaşam döngüsü, risk.", src:"Notlarda yok · ISTQB", note:"Bu bölüm hocanın notlarında yok; ISTQB temel seviye müfredatından eklendi. Vizede çıkma ihtimali düşük ama 2. haftadaki kara/beyaz kutu tekniklerini daha iyi anlamanı sağlar. Hoca değinirse buradan tekrar et.", topics:[
+{ id:8, title:"Tip Sistemleri ve İstatistiksel Hata Ayıklama", sum:"Tip denetimi, tip güvenliği, polimorfizm ve varyans, tip çıkarımı; Tarantula, yüklemler, EXAM ve Top-k.", src:"Yeni · 16 Aralık dersi", note:"Başlıklar ve sıralama iki ayrı kişinin 16 Aralık notundan birleştirildi. Notlardaki tabloların içi boş olduğu için tablo içerikleri ve ek örnekler genel kaynaklardan dolduruldu.", topics:[
+ { no:"8.1", t:"Giriş: aynı hedefe iki zıt uçtan", body:`
+  <p>Tip sistemleri bazı hataları <b>program çalışmadan önce engeller</b>. İstatistiksel hata ayıklama ise <b>kalan hataların yerini</b> çok sayıda çalıştırmanın verisinden tahmin eder. İkisi de daha az ve daha ucuz hata ister, ama zıt uçlardan yaklaşır.</p>
+  <div class="tbl"><table>
+   <tr><th></th><th>Tip sistemi</th><th>İstatistiksel hata ayıklama</th></tr>
+   <tr><td>Ne zaman çalışır</td><td>Program çalışmadan önce, derlemede</td><td>Program birçok kez çalıştıktan sonra</td></tr>
+   <tr><td>Girdi</td><td>Kaynak kod ve tip bilgileri</td><td>Geçen ve kalan çalıştırmaların kayıtları</td></tr>
+   <tr><td>Çıktı</td><td>Kabul ya da tip hatası</td><td>Şüpheye göre sıralı kod listesi</td></tr>
+   <tr><td>Kapsam</td><td>Belirli hata türleri, ama bütün çalıştırmalar</td><td>Her tür hata olabilir, ama sadece gözlenen çalıştırmalar</td></tr>
+   <tr><td>Sonucun niteliği</td><td>Kesin garanti</td><td>Olasılığa dayalı tahmin</td></tr>
+  </table></div>`,
+  hook:"Tip sistemi kapıdaki güvenlik: içeri sokmaz. İstatistiksel yöntem dedektif: olaydan sonra şüphelileri sıralar." },
+ { no:"8.2", t:"Tip sistemlerinin temelleri ve sınıflandırma eksenleri", body:`
+  <p><b>Tip</b>, bir değer kümesini ve o değerlerle yapılabilecek işlemleri anlatır. <b>Tip sistemi</b>, program parçalarını ürettikleri değerin tipine göre sınıflandırır ve uyumsuz kullanımları yakalar. Diller dört eksende sınıflandırılır:</p>
+  <div class="tbl"><table>
+   <tr><th>Eksen</th><th>Uçlar</th><th>Sorulan soru</th><th>Örnek</th></tr>
+   <tr><td>Denetim zamanı</td><td>Statik – Dinamik</td><td>Tipler ne zaman denetlenir?</td><td>Java, Rust – Python, JavaScript</td></tr>
+   <tr><td>Örtük dönüşüm</td><td>Güçlü – Zayıf</td><td>Dil tipi kendiliğinden çevirir mi?</td><td>Python – JavaScript</td></tr>
+   <tr><td>Tip eşdeğerliği</td><td>Nominal – Yapısal</td><td>İki tip ne zaman uyumlu sayılır?</td><td>Java – TypeScript</td></tr>
+   <tr><td>Yazım</td><td>Açık – Çıkarımlı</td><td>Tipi programcı mı yazar?</td><td><code>int x = 5;</code> – <code>var x = 5;</code></td></tr>
+  </table></div>
+  <p>Eksenler birbirinden bağımsızdır: Python <b>dinamik ama güçlü</b>, C <b>statik ama görece zayıf</b> tiplidir.</p>`,
+  hook:"Dört soru: Ne zaman bakıyor? Kendisi çeviriyor mu? İsme mi yapıya mı bakıyor? Tipi kim yazıyor?" },
+ { no:"8.3", t:"Güçlü ve zayıf tipleme", body:`
+  <p>Güçlü tipleme, uyumsuz tipleri kendiliğinden karıştırmaz ve hata verir. Zayıf tipleme, işlemi yürütebilmek için değeri <b>sessizce başka tipe çevirir</b>.</p>
+<pre class="code"><span class="c"># Python (güçlü)</span>
+"3" + 4      <span class="c"># TypeError</span>
+
+<span class="c">// JavaScript (zayıf)</span>
+"3" * 4      <span class="c">// 12   → metni sayıya çevirir</span>
+"3" + 4      <span class="c">// "34" → bu sefer sayıyı metne çevirir</span></pre>
+  <p><b>Dikkat:</b> Python’da <code>"3" * 4</code> hata vermez, <code>"3333"</code> üretir. Bu dönüşüm değildir; metni tekrarlama işlemi olarak tanımlanmıştır.</p>`,
+  hook:"Güçlü: “Bunlar toplanmaz.” Zayıf: “Ben bir şeye çeviririm.” Tehlikesi: hata sessizce büyür." },
+ { no:"8.4", t:"Nominal ve yapısal tipleme", body:`
+  <div class="pair"><div><b>Nominal (isme dayalı)</b><span>Uyumluluk tipin adına ve açıkça bildirilen ilişkiye bakar. Java’da içi aynı olan iki sınıf birbirinin yerine geçmez; <code>implements</code> yazmak gerekir.</span></div><div><b>Yapısal (şekle dayalı)</b><span>Uyumluluk alan ve metotlara bakar. TypeScript’te gereken alanlar varsa tip adı farklı olsa da kabul edilir.</span></div></div>
+<pre class="code"><span class="c">// TypeScript: yapısal, KABUL</span>
+type Nokta = { x: number, y: number };
+type Vektor = { x: number, y: number };
+let n: Nokta = { x: 1, y: 2 };
+let v: Vektor = n;      <span class="c">// yapı aynı, sorun yok</span>
+
+<span class="c">// Java: nominal, DERLEME HATASI</span>
+class Metre { double d; }
+class Kilo  { double d; }
+Metre m = new Kilo();   <span class="c">// içi aynı ama adı farklı</span></pre>
+  <p>Nominal, metre ile kilonun yanlışlıkla karışmasını engeller; yapısal daha esnektir.</p>`,
+  hook:"Nominal kimliğe bakar, yapısal görünüşe." },
+ { no:"8.5", t:"Statik denetim ihtiyatlıdır", body:`
+  <p>Statik denetleyici programı çalıştırmaz, bütün olası yolları hesaba katar. Emin olamadığı yerde <b>reddeder</b>. Bu yüzden çalışınca sorun çıkarmayacak bazı <b>doğru programlar da</b> geri çevrilir.</p>
+<pre class="code">boolean k = true;
+int y = k ? 1 : "metin";  <span class="c">// "metin" hiç seçilmeyecek ama derleyici reddeder</span></pre>
+  <p>Sebep <b>Rice teoremidir</b> (1.6): çalışma davranışına genel olarak karar verilemez. Tip sistemi hata kaçırmamak için yanlış alarmı göze alır; yani kesinliği (soundness) seçer (1.7).</p>`,
+  hook:"Şüphede kalırsa izin vermez. Kötüyü kaçırmamak için bazen iyiyi de çevirir." },
+ { no:"8.6", t:"Tip kuralları ve tip güvenliği: ilerleme ve korunum", body:`
+  <p><b>Tip kuralı</b>, üstte koşulları altta sonucu yazar. Örneğin toplama kuralı: iki taraf da <code>int</code> ise sonuç <code>int</code> olur.</p>
+  <div class="formula">e₁ : int &nbsp; ve &nbsp; e₂ : int &nbsp;⟹&nbsp; <b>e₁ + e₂ : int</b></div>
+  <p><b>Tip güvenliği = ilerleme + korunum.</b></p>
+  <ul>
+   <li><b>İlerleme (Progress):</b> İyi tiplenmiş kapalı bir ifade ya zaten bir değerdir ya da bir adım hesaplanabilir. Yani takılıp kalmaz.</li>
+   <li><b>Korunum (Preservation):</b> T tipindeki bir ifade bir adım hesaplanırsa sonuç yine T tipindedir.</li>
+  </ul>
+<pre class="code">(2 + 3) * 4  : int     <span class="c">// değer değil, ama adım atabilir → ilerleme</span>
+→ 5 * 4      : int     <span class="c">// tip değişmedi → korunum</span>
+→ 20         : int     <span class="c">// artık bir değer, hesap bitti</span></pre>
+  <p>Tip güvenliği programın mantığının doğru olduğunu ya da duracağını göstermez; sadece tip yüzünden takılmayacağını söyler.</p>`,
+  hook:"İlerleme: takılmaz. Korunum: yolda tip değiştirmez." },
+ { no:"8.7", t:"Polimorfizm (çok biçimlilik): üç temel tür", body:`
+  <div class="tbl"><table>
+   <tr><th>Tür</th><th>Fikir</th><th>Örnek</th></tr>
+   <tr><td>Parametrik</td><td>Tek gövde, her tipte aynı işi yapar</td><td><code>List&lt;T&gt;</code>, <code>T ilk(List&lt;T&gt; l)</code></td></tr>
+   <tr><td>Alt tip</td><td>Üst tipin beklendiği yere alt tip konabilir</td><td><code>Sekil s = new Daire();</code></td></tr>
+   <tr><td>Geçici (ad hoc)</td><td>Aynı ad, tipe göre farklı gövde</td><td>Metot aşırı yükleme, Rust <code>trait</code></td></tr>
+  </table></div>
+<pre class="code">T ilk(List&lt;T&gt; l) { return l.get(0); }     <span class="c">// parametrik: T ne olursa olsun aynı kod</span>
+
+Sekil s = new Daire();  s.ciz();          <span class="c">// alt tip: Daire’nin ciz() metodu çalışır</span>
+
+int    topla(int a, int b)        { ... } <span class="c">// ad hoc: ad aynı, gövdeler ayrı</span>
+String topla(String a, String b)  { ... }</pre>`,
+  hook:"Parametrik: tek kod, her tip. Alt tip: üstün yerine alt. Ad hoc: tek isim, çok kod." },
+ { no:"8.8", t:"Varyans, PECS ve neden değişmezlik gerekir", body:`
+  <p>Kedi, Hayvan’ın alt tipi (<code>Kedi &lt;: Hayvan</code>). Peki <code>List&lt;Kedi&gt;</code> ile <code>List&lt;Hayvan&gt;</code> arasında nasıl bir ilişki var? <b>Varyans</b> bu soruyu cevaplar.</p>
+  <div class="tbl"><table>
+   <tr><th>Varyans</th><th>İlişki</th><th>Güvenli kullanım</th><th>Java yazımı</th></tr>
+   <tr><td>Kovaryant</td><td>Aynı yönde: Kutu&lt;Kedi&gt; &lt;: Kutu&lt;Hayvan&gt;</td><td>Sadece okuma (üretici)</td><td><code>List&lt;? extends Hayvan&gt;</code></td></tr>
+   <tr><td>Kontravaryant</td><td>Ters yönde: Kutu&lt;Hayvan&gt; &lt;: Kutu&lt;Kedi&gt;</td><td>Sadece yazma (tüketici)</td><td><code>List&lt;? super Kedi&gt;</code></td></tr>
+   <tr><td>Değişmez (invariant)</td><td>İlişki yok</td><td>Hem okuma hem yazma</td><td><code>List&lt;Hayvan&gt;</code></td></tr>
+  </table></div>
+  <p><b>Kısa kural PECS:</b> Producer Extends, Consumer Super. Listeden okuyacaksan <code>extends</code>, listeye yazacaksan <code>super</code>.</p>
+  <h4>Neden değişmezlik gerekir?</h4>
+<pre class="code">List&lt;Kedi&gt; kediler = new ArrayList&lt;&gt;();
+List&lt;Hayvan&gt; h = kediler;     <span class="c">// Java izin vermez. İzin verseydi:</span>
+h.add(new Kopek());           <span class="c">// kedi listesine köpek girerdi</span>
+Kedi k = kediler.get(0);      <span class="c">// ve burada patlardı</span></pre>
+  <p>Java dizileri ise kovaryanttır; aynı hata derlemede geçer, çalışırken <code>ArrayStoreException</code> verir.</p>`,
+  hook:"Okuyorsan extends, yazıyorsan super, ikisi birdense değişmez." },
+ { no:"8.9", t:"Fonksiyon tiplerinde alt tipleme", body:`
+  <p>Bir fonksiyon, başka bir fonksiyonun yerine ne zaman geçebilir? <b>Daha fazlasını kabul edip daha özelini döndürüyorsa.</b></p>
+  <div class="formula">T₁ &lt;: S₁ &nbsp; ve &nbsp; S₂ &lt;: T₂ &nbsp;⟹&nbsp; <b>S₁ → S₂ &nbsp;&lt;:&nbsp; T₁ → T₂</b></div>
+  <ul>
+   <li><b>Parametre kontravaryanttır</b> (T₁ &lt;: S₁): ilişki ters döner, yeni fonksiyon en az eskisi kadar geniş girdi kabul etmeli.</li>
+   <li><b>Dönüş kovaryanttır</b> (S₂ &lt;: T₂): ilişki aynı yönde kalır, dönen değer beklenen tipin alt tipi olmalı.</li>
+  </ul>
+  <p>Örnek: <code>Kedi → Hayvan</code> beklenen yere <code>Hayvan → Kedi</code> konabilir. Her hayvanı kabul ettiği için kediyi de alır; kedi döndürür, o da bir hayvandır.</p>`,
+  hook:"Girdide cömert, çıktıda titiz: parametre ters, dönüş düz." },
+ { no:"8.10", t:"Tip çıkarımı (Type inference)", body:`
+  <p>Programcı tipi yazmaz, derleyici kullanımdan bulur. Her bilinmeyene bir tip değişkeni verir, koddan eşitlikler çıkarır ve bunları <b>birleştirme (unification)</b> ile çözer. 7. haftadaki eşitlik kısıtlarının aynısıdır.</p>
+  <h4>Örnek: f ve x alıp f(f(x)) döndüren fonksiyon</h4>
+<pre class="code">Adım 1  f, x      →  f : a,  x : b
+Adım 2  f x       →  a = b → c     <span class="c">// f, b alıp c döndürüyor</span>
+Adım 3  f (f x)   →  a = c → d     <span class="c">// f, bu sefer c alıp d döndürüyor</span>
+
+Birleştir:  b → c = c → d   ⟹   b = c = d
+Sonuç:      (b → b) → b → b</pre>
+  <p>Yani f, bir tipi alıp <b>aynı tipi</b> döndürmek zorundadır.</p>
+  <p><b>Occurs denetimi:</b> <code>a = a → b</code> gibi, bir değişkenin kendi tanımının içinde geçtiği sonsuz tipi reddeder. Notlarda yanında <b>“Soru yok”</b> yazıyor, bu yüzden testte sorusu yok.</p>`,
+  hook:"Değişken ver, eşitlik çıkar, birleştir." },
+ { no:"8.11", t:"Modern tip sistemleri: boş değer güvenliği, cebirsel tipler, tükenmişlik", body:`
+  <ul>
+   <li><b>Boş değer güvenliği (null safety):</b> Bir değerin boş olabileceği tipinde yazar. Kotlin’de <code>String</code> boş olamaz, <code>String?</code> olabilir ve kontrol etmeden kullanılamaz. Null hatası çalışma zamanından derlemeye taşınır.</li>
+   <li><b>Cebirsel veri tipleri:</b> <b>Çarpım tipi</b> “hem o hem bu” (struct: ad ve yaş), <b>toplam tipi</b> “ya o ya bu” (enum: Nakit ya da Kart).</li>
+   <li><b>Tükenmişlik denetimi (exhaustiveness):</b> Derleyici, toplam tipin bütün durumlarını ele alıp almadığını kontrol eder.</li>
+  </ul>
+<pre class="code">enum Odeme { Nakit, Kart, Havale }
+
+match odeme {
+    Odeme::Nakit =&gt; ...,
+    Odeme::Kart  =&gt; ...,
+}   <span class="c">// DERLEME HATASI: Havale durumu unutuldu</span></pre>
+  <p>Enum’a yeni bir durum eklenince derleyici güncellenmesi gereken bütün yerleri tek tek gösterir.</p>`,
+  hook:"Boş olabilir mi, tipinde yazsın. Bir durumu unuttun mu, derleyici söylesin." },
+ { no:"8.12", t:"İstatistiksel hata ayıklamanın temelleri", body:`
+  <p>Birçok geçen ve kalan çalıştırma karşılaştırılır; kalanlarda sık, geçenlerde seyrek görülen kod şüphelidir. <b>Araç yalnızca sıralar, kararı geliştirici verir.</b></p>
+  <h4>Hata, kusur, arıza</h4>
+  <div class="tbl"><table>
+   <tr><th>Terim</th><th>Anlamı</th><th>Örnek</th></tr>
+   <tr><td>Kusur (Fault)</td><td>Koddaki yanlış satır</td><td><code>i &lt; n</code> yerine <code>i &lt;= n</code> yazılmış</td></tr>
+   <tr><td>Hatalı durum (Error / infection)</td><td>Çalışırken programın iç durumunun bozulması</td><td><code>i</code>, <code>n</code> değerine ulaştı, dizinin dışı okundu</td></tr>
+   <tr><td>Arıza (Failure)</td><td>Bozulmanın dışarıdan görülmesi</td><td>Program çöktü ya da yanlış sonuç yazdı</td></tr>
+  </table></div>
+  <p><b>Karıştırma:</b> 1. haftada (1.2) “Error” insanın yaptığı yanlıştı. Bu derste “Error” programın <b>bozulan iç durumu</b>dur. Soruda hangi anlamın kastedildiğine bak.</p>
+  <h4>İki ana aile</h4>
+  <div class="pair"><div><b>Spektrum tabanlı</b><span>“Hangi satırlar çalıştı?” Satırların geçen ve kalan testlerdeki kapsamına bakar (Tarantula).</span></div><div><b>Yüklem tabanlı</b><span>“Hangi koşullar doğruydu?” <code>x &lt; 0</code> gibi yüklemlerin çalıştırmalardaki değerine bakar.</span></div></div>
+  <p><b>Komşu yöntemler:</b> Delta hata ayıklama (girdiyi küçültür, 9. hafta), program dilimleme (bir değeri etkileyen satırları ayırır), mutasyon tabanlı yerelleştirme (satırı değiştirip testlere etkisine bakar).</p>`,
+  hook:"Kusur kodda, hatalı durum bellekte, arıza ekranda. Araç sıralar, sen karar verirsin." },
+ { no:"8.13", t:"Spektrum tabanlı yöntem ve Tarantula formülü", body:`
+  <div class="tbl"><table>
+   <tr><th>Simge</th><th>Anlam</th></tr>
+   <tr><td>ef</td><td>Bu satırı çalıştıran <b>kalan</b> (failed) test sayısı</td></tr>
+   <tr><td>ep</td><td>Bu satırı çalıştıran <b>geçen</b> (passed) test sayısı</td></tr>
+   <tr><td>F</td><td>Toplam kalan test sayısı</td></tr>
+   <tr><td>P</td><td>Toplam geçen test sayısı</td></tr>
+  </table></div>
+  <div class="formula">Şüphe = <b>(ef / F)</b> ÷ ( ef / F + ep / P )</div>
+  <p>Sonuç 0 ile 1 arasındadır; <b>1’e yakın olan daha şüphelidir</b>.</p>
+  <h4>Örnek: mutlak değer, 2 geçen ve 2 kalan test</h4>
+<pre class="code">1  y = x             <span class="c">// ef=2 ep=2 → 1/(1+1) = 0,5</span>
+2  if x &lt; 0:         <span class="c">// ef=2 ep=2 → 0,5</span>
+3      y = x         <span class="c">// ef=2 ep=0 → 1/(1+0) = 1,0  ← KUSUR (-x olmalıydı)</span>
+4  return y          <span class="c">// ef=2 ep=2 → 0,5</span>
+
+Testler: x=5 ✓   x=0 ✓   x=-3 ✗   x=-1 ✗</pre>
+  <p>3. satırı sadece kalan testler çalıştırdığı için listenin başına çıkar.</p>`,
+  hook:"Kalanlarda çok, geçenlerde az çalışan satır suçludur." },
+ { no:"8.14", t:"Yüklem tabanlı istatistiksel hata ayıklama", body:`
+  <p>Koda küçük ölçüm noktaları konur ve <b>yüklemlerin</b> (doğru ya da yanlış olabilen koşulların) değeri kaydedilir: <code>x &lt; 0</code>, <code>p == null</code>, <code>donus &gt; 0</code>. Satır yerine koşula bakıldığı için hatanın <b>nedenine</b> daha yakın bilgi verir.</p>
+  <ul>
+   <li><b>Failure(P):</b> P doğruyken programın kalma oranı.</li>
+   <li><b>Context(P):</b> P’nin bulunduğu noktaya ulaşıldığında, P’nin değerine bakmadan kalma oranı.</li>
+  </ul>
+  <div class="formula"><b>Increase(P)</b> = Failure(P) − Context(P)</div>
+  <p>Increase pozitifse P’nin doğru olması kalma ihtimalini artırıyor demektir; sıfırsa P bir şey açıklamıyordur, o noktaya gelen çalıştırmalar zaten kalıyordur.</p>
+  <p><b>Örnek:</b> <code>p == null</code> doğruyken 8 kalan, 2 geçen var: Failure = 0,8. O noktaya toplam 10 kalan, 40 geçen ulaşmış: Context = 0,2. Increase = <b>0,6</b>, güçlü şüpheli.</p>
+  <p>Ölçüm <b>örneklemeyle</b> yapılırsa (ör. 100’de 1) program çok yavaşlamaz ve veri gerçek kullanıcılardan toplanabilir.</p>`,
+  hook:"Satır değil koşul. Increase = koşul doğru olunca risk ne kadar arttı?" },
+ { no:"8.15", t:"Değerlendirme: EXAM ve Top-k", body:`
+  <p>Aracın verdiği sıralama ne kadar iyi?</p>
+  <div class="formula"><b>EXAM</b> = n / N</div>
+  <ul>
+   <li><b>n:</b> Kusuru bulana kadar incelenen satır sayısı. <b>N:</b> Toplam satır sayısı. EXAM <b>ne kadar küçükse</b> o kadar iyi.</li>
+   <li><b>Top-k:</b> Kusurun ilk k sırada çıktığı hataların oranı. Top-k <b>ne kadar büyükse</b> o kadar iyi.</li>
+  </ul>
+  <p><b>Örnek:</b> 1000 satırlık programda kusur 25. sırada çıktı: EXAM = 25 / 1000 = <b>%2,5</b>. Bu hata Top-10’a girmez. 50 hatanın 30’unda kusur ilk 5 sıradaysa Top-5 = <b>%60</b>.</p>
+  <p>EXAM büyük programda yanıltabilir: 100.000 satırın %1’i 1000 satırdır, kimse o kadar bakmaz. Top-k geliştiricinin gerçek sabrına daha yakındır.</p>`,
+  hook:"EXAM küçük olsun, Top-k büyük olsun." },
+ { no:"8.16", t:"Yöntemler ne zaman yanılır?", body:`
+  <div class="tbl"><table>
+   <tr><th>Sorun</th><th>Neden</th><th>Önlem</th></tr>
+   <tr><td>Tesadüfi doğruluk</td><td>Kusurlu satır çalışır ama test yine geçer; ep artar, şüphe düşer</td><td>Daha güçlü kontroller (assert) yazmak</td></tr>
+   <tr><td>Beraberlik</td><td>Aynı bloktaki satırlar hep birlikte çalışır, puanları eşit çıkar</td><td>Farklı yollardan geçen test eklemek</td></tr>
+   <tr><td>Eksik kod</td><td>Hata yazılmamış bir satırdadır; olmayan satır puan alamaz</td><td>Çevredeki dallara ve yüklemlere bakmak</td></tr>
+   <tr><td>Birden çok kusur</td><td>Kalan testler farklı kusurlardan gelir, sinyaller karışır</td><td>Kalan testleri gruplamak, tek tek düzeltmek</td></tr>
+   <tr><td>Az veya dengesiz test</td><td>Birkaç kalan testle istatistik güvenilmez</td><td>Test üretmek (fuzzing, DSE)</td></tr>
+  </table></div>
+  <p>Ortak nokta: yöntem <b>ilişkiyi</b> (korelasyonu) ölçer, <b>nedeni</b> kanıtlamaz.</p>`,
+  hook:"Birlikte görülmek suçlu olmak değildir. Kötü test, kötü sıralama." },
+ { no:"8.17", t:"Tip sistemi mi, istatistiksel yöntem mi?", body:`
+  <div class="tbl"><table>
+   <tr><th>Hata türü</th><th>Uygun ilk araç</th></tr>
+   <tr><td>Metne sayı gibi davranmak, yanlış tipte parametre</td><td>Tip sistemi</td></tr>
+   <tr><td>Boş (null) değere erişim</td><td>Boş değer güvenliği olan tip sistemi</td></tr>
+   <tr><td>Unutulan enum durumu</td><td>Tükenmişlik denetimi</td></tr>
+   <tr><td>Mantık hatası (<code>&lt;</code> yerine <code>&lt;=</code>, yanlış formül)</td><td>İstatistiksel yöntem (spektrum)</td></tr>
+   <tr><td>Sahada arada bir görülen çökme</td><td>İstatistiksel yöntem (yüklem, örnekleme)</td></tr>
+  </table></div>
+  <p><b>Kural:</b> Hata tiple ifade edilebiliyorsa önce tip sistemi, çünkü hiç oluşmadan engeller. Tipler doğru ama sonuç yanlışsa istatistiksel yöntem. İkisi rakip değil, birbirini tamamlar.</p>`,
+  hook:"Tiple anlatabiliyorsan tipe bırak, anlatamıyorsan testleri konuştur." }
+]},
+{ id:9, title:"Delta Hata Ayıklama ve DSE", sum:"ddmin’in dört kuralı, 1-minimal, git bisect, HDD, C-Reduce; dinamik sembolik yürütme döngüsü ve ikisinin karşılaştırması.", src:"Yeni · 23 Aralık dersi", note:"Başlıklar ve sıralama 23 Aralık defter notundan alındı. Notta boş bırakılan yerler (3. ve 4. kural, tablo içerikleri, örneğin devamı) genel kaynaklardan dolduruldu. Defterde “Delta Hata Üretimi” yazıyor; tekniğin adı Delta Hata Ayıklama (Delta Debugging).", topics:[
+ { no:"9.1", t:"Giriş: kusurların yaşam döngüsü ve iki teknik", body:`
+  <p>Bir kusur zincirle ilerler: insanın yanlışı koda girer, kod çalışınca dışarıdan görülür.</p>
+  <ol class="chain">
+   <li><span class="k">1 · insanda</span><b>Error</b><span>Geliştirici koşulu yanlış düşünür.</span></li>
+   <li><span class="k">2 · kodda</span><b>Fault</b><span>Yanlış koşul koda yazılır ve bekler.</span></li>
+   <li><span class="k">3 · çalışırken</span><b>Failure</b><span>Doğru girdi gelince program çöker.</span></li>
+  </ol>
+  <p>Bu haftanın iki tekniği zincirin farklı yerinde çalışır:</p>
+  <div class="pair"><div><b>DSE (Dinamik Sembolik Yürütme)</b><span>Kusuru <b>ortaya çıkarır</b>: failure üreten girdiyi otomatik bulur.</span></div><div><b>Delta Hata Ayıklama</b><span>Failure zaten vardır; onu üreten girdiyi <b>küçültür</b>, böylece fault kolay bulunur.</span></div></div>`,
+  hook:"DSE hatayı bulur, Delta hatayı küçültür." },
+ { no:"9.2", t:"Delta hata ayıklama: doğuşu ve tarihçesi", body:`
+  <p>Tekniği <b>Andreas Zeller</b> geliştirdi. Soru basit: “Program bu koca girdiyle çöküyor; çökme için bunun <b>hangi parçası gerçekten gerekli?</b>”</p>
+  <ul>
+   <li><b>1999:</b> “Dün programım çalışıyordu, bugün çalışmıyor. Neden?” İki sürüm arasındaki değişikliklerden hatalı olanı bulmak.</li>
+   <li><b>2002:</b> Zeller ve Hildebrandt aynı fikri <b>girdiye</b> uyguladı ve <b>ddmin</b> algoritmasını yayımladı.</li>
+   <li><b>Mozilla çökme hatası:</b> Belli bir web sayfası yazdırılırken tarayıcı çöküyordu. 896 satırlık HTML otomatik olarak tek satıra, sonunda <code>&lt;SELECT&gt;</code> etiketine kadar indirildi.</li>
+  </ul>`,
+  hook:"896 satır HTML → tek etiket. Delta hata ayıklama = otomatik “şunu silsem hâlâ çöküyor mu?”" },
+ { no:"9.3", t:"Biçimsel tanım ve test fonksiyonu", body:`
+  <p>Başarısızlığa yol açan girdi parçaları ya da kod değişiklikleri sonlu bir <b>c</b> kümesi (yapılandırma) olarak modellenir. Algoritma hedef yazılımı <b>kara kutu</b> görür: koda bakmaz, sadece test sonucuna bakar.</p>
+  <div class="tbl"><table>
+   <tr><th>Simge</th><th>Anlam</th></tr>
+   <tr><td>FAIL</td><td>Aranan başarısızlık yine oluştu</td></tr>
+   <tr><td>PASS</td><td>Başarısızlık oluşmadı</td></tr>
+   <tr><td>UNRESOLVED</td><td>Belirsiz: test anlamlı sonuç vermedi (ör. kod derlenmedi, girdi bozuk)</td></tr>
+   <tr><td>c</td><td>Orijinal küme, başarısızlığı üreten bütün parçalar</td></tr>
+   <tr><td>c*</td><td>İndirgenmiş küme, hâlâ FAIL veren küçük parça</td></tr>
+  </table></div>
+  <div class="formula">test(∅) = <b>PASS</b> &nbsp;&nbsp; test(c) = <b>FAIL</b> &nbsp;&nbsp; c* ⊆ c, test(c*) = <b>FAIL</b></div>
+  <p>Boş küme başarısızlığı tetiklemez, tüm küme tetikler. Bu iki koşul sağlanmıyorsa algoritma başlayamaz.</p>`,
+  hook:"Boş küme PASS, tüm küme FAIL; aradaki en küçük FAIL’i ara." },
+ { no:"9.4", t:"Üç kuramsal varsayım: monotonluk, belirsizlik olmaması, tutarlılık", body:`
+  <ul>
+   <li><b>Monotonluk:</b> Bir küme FAIL veriyorsa onu içeren daha büyük kümeler PASS veremez. <br><code>test(c) = FAIL ⇒ test(c ∪ d) ≠ PASS</code></li>
+   <li><b>Belirsizlik olmaması (unambiguity):</b> Başarısızlığın tek bir sebebi vardır. İki küme de FAIL veriyorsa ortak kısımları da PASS vermez. <br><code>test(c₁) = FAIL ve test(c₂) = FAIL ⇒ test(c₁ ∩ c₂) ≠ PASS</code></li>
+   <li><b>Tutarlılık (consistency):</b> Her alt küme kesin bir sonuç verir, UNRESOLVED çıkmaz. <br><code>test(c) ≠ UNRESOLVED</code></li>
+  </ul>
+  <p>Gerçek programlarda bunlar her zaman tutmaz. ddmin yine çalışır, ama daha çok test harcar ve bulduğu sonuç en küçük olmayabilir.</p>`,
+  hook:"Büyütünce düzelmez, sebep tektir, sonuç hep nettir." },
+ { no:"9.5", t:"ddmin (basitleştirme) algoritması: dört kural", body:`
+  <p>Küme <b>n</b> parçaya bölünür (başta n = 2) ve kurallar sırayla denenir:</p>
+  <ul>
+   <li><b>Kural 1, alt kümeye indirgeme:</b> Parçalardan biri tek başına FAIL veriyorsa sadece onu tut, n = 2 ile yeniden başla.</li>
+   <li><b>Kural 2, tümleyene indirgeme:</b> Bir parça çıkarılınca kalan hâlâ FAIL veriyorsa o parçayı at, n’yi bir azalt.</li>
+   <li><b>Kural 3, inceliği artırma:</b> İkisi de olmadıysa parçaları küçült, n’yi iki katına çıkar.</li>
+   <li><b>Kural 4, bitirme:</b> Parçalar artık tek elemansa ve hiçbiri atılamıyorsa dur. Eldeki küme sonuçtur.</li>
+  </ul>
+  <ol class="steps"><li>Parçayı dene</li><li>Kalanı dene</li><li>Daha ince böl</li><li>Bölünemiyorsa bitir</li></ol>`,
+  hook:"Parça yeter mi? Parçasız olur mu? Daha ince böl. Bölünmüyorsa bitti." },
+ { no:"9.6", t:"Karmaşıklık ve 1-minimal ile küresel minimum farkı", body:`
+  <ul>
+   <li><b>En iyi durum: O(n log n)</b>. Büyük parçalar hızla atılır, ikili aramaya benzer. (Özgün makale, tek suçlu parça olan ideal durum için log n mertebesinde test verir.)</li>
+   <li><b>En kötü durum: O(n²)</b>. Her turda sadece tek bir eleman atılabilir.</li>
+  </ul>
+  <div class="pair"><div><b>1-minimal (ddmin’in garantisi)</b><span>Kalan kümeden <b>herhangi tek bir</b> elemanı çıkarırsan başarısızlık kaybolur.</span></div><div><b>Küresel minimum</b><span>Başarısızlığı üreten bütün kümeler içinde en küçüğü. Bulmak için 2ⁿ alt küme denemek gerekebilir.</span></div></div>
+  <p><b>Önemli ayrım: 1-minimal ≠ küresel minimum.</b> Örnek: program, girdide “a ve b birlikte” varsa <b>ya da</b> “d” varsa çöküyor. Girdi <code>abcd</code>. ddmin önce <code>ab</code> yarısını dener, FAIL alır ve <code>ab</code> ile bitirir: a’yı ya da b’yi silince çökme kaybolur, yani 1-minimaldir. Oysa küresel minimum tek harflik <code>d</code>’dir.</p>`,
+  hook:"1-minimal: tek tek silinecek bir şey kalmadı. Ama başka yerde daha küçüğü olabilir." },
+ { no:"9.7", t:"Örnek: ayrıştırıcı girdisini indirgeme (c = “a1b2c3d4”)", body:`
+  <p>Varsayalım ayrıştırıcı, girdide hem <code>b</code> hem <code>3</code> varsa çöküyor. (Notta sadece girdi yazılı, çökme koşulunu örnek için seçtik.)</p>
+<pre class="code">n=2   a1b2 ✓   c3d4 ✓                 <span class="c">// hiçbiri yetmedi → Kural 3, n=4</span>
+n=4   a1 ✓  b2 ✓  c3 ✓  d4 ✓          <span class="c">// parçalar yetmedi</span>
+      a1’siz: b2c3d4 ✗                <span class="c">// Kural 2 → a1 atıldı, n=3</span>
+n=3   b2 ✓  c3 ✓  d4 ✓
+      c3d4 ✓   b2d4 ✓   b2c3 ✗        <span class="c">// Kural 2 → d4 atıldı, n=2</span>
+n=2   b2 ✓   c3 ✓                     <span class="c">// Kural 3, n=4</span>
+n=4   b ✓  2 ✓  c ✓  3 ✓
+      2c3 ✓   bc3 ✗                   <span class="c">// Kural 2 → 2 atıldı, n=3</span>
+n=3   b ✓  c ✓  3 ✓
+      c3 ✓   b3 ✗                     <span class="c">// Kural 2 → c atıldı, n=2</span>
+n=2   b ✓   3 ✓                       <span class="c">// bölünemiyor → Kural 4, BİTTİ</span>
+
+Sonuç: c* = "b3"                      <span class="c">// ✓ PASS   ✗ FAIL</span></pre>
+  <p>8 karakter 2 karaktere indi. <code>b</code> ya da <code>3</code> tek başına çökertmez, yani sonuç 1-minimaldir.</p>`,
+  hook:"a1b2c3d4 → b2c3d4 → b2c3 → bc3 → b3" },
+ { no:"9.8", t:"Regresyon izolasyonu: git bisect ve delta hata ayıklama", body:`
+  <p>Dün çalışan program bugün bozulduysa suçlu, aradaki değişikliklerden biridir. Regresyon izolasyonu o değişikliği bulur.</p>
+  <div class="tbl"><table>
+   <tr><th>Kriter</th><th>git bisect</th><th>Delta hata ayıklama</th></tr>
+   <tr><td>Arama alanı</td><td>Sıralı commit geçmişi</td><td>Sırasız değişiklik kümesi</td></tr>
+   <tr><td>Yöntem</td><td>İkili arama</td><td>Alt küme ve tümleyen deneme</td></tr>
+   <tr><td>Test sayısı</td><td>log₂ n (1000 commit → yaklaşık 10)</td><td>En kötü durumda n² mertebesi</td></tr>
+   <tr><td>Birlikte bozan değişiklikler</td><td>Sadece hatanın başladığı commit’i gösterir</td><td>Birlikte hata üreten değişiklik grubunu bulur</td></tr>
+   <tr><td>Derlenmeyen sürüm</td><td><code>git bisect skip</code> ile atlanır</td><td>UNRESOLVED olarak işlenir</td></tr>
+   <tr><td>Sonuç</td><td>İlk bozuk commit</td><td>En küçük suçlu değişiklik kümesi</td></tr>
+  </table></div>
+  <p>Birlikte kullanılabilir: önce <code>git bisect</code> bozuk commit’i bulur, sonra delta hata ayıklama o büyük commit’in hangi satırlarının suçlu olduğunu ayırır.</p>`,
+  hook:"bisect: hangi commit? Delta: commit’in hangi parçası?" },
+ { no:"9.9", t:"Hiyerarşik delta hata ayıklama (HDD) ve C-Reduce", body:`
+  <p>Klasik ddmin girdiyi düz bir karakter ya da satır listesi görür. Kodu rastgele yerinden kesince sözdizimi bozulur ve çoğu deneme UNRESOLVED olur. <b>HDD</b> girdiyi <b>sözdizim ağacı</b> olarak alır ve ddmin’i ağacın her katında uygular: önce bütün fonksiyonlar, sonra deyimler, sonra ifadeler.</p>
+  <div class="tbl"><table>
+   <tr><th>Kriter</th><th>Klasik ddmin</th><th>HDD</th></tr>
+   <tr><td>Girdi temsili</td><td>Düz liste (karakter, satır)</td><td>Ağaç (sözdizim ağacı)</td></tr>
+   <tr><td>Dilbilgisi</td><td>Gerekmez</td><td>Gerekir</td></tr>
+   <tr><td>UNRESOLVED oranı</td><td>Yüksek, çoğu parça geçersiz</td><td>Düşük, kesimler yapıya uygun</td></tr>
+   <tr><td>Kullanım alanı</td><td>Düz metin, log, basit girdi</td><td>Kaynak kod, HTML, XML</td></tr>
+  </table></div>
+  <p><b>C-Reduce:</b> C ve C++ kodu için özel indirgeyici. Sadece silmez, kodu <b>dönüştürür</b> (fonksiyonu satır içine alır, tipi basitleştirir). Derleyici hatası bildirirken binlerce satırlık kodu birkaç satıra indirir.</p>`,
+  hook:"ddmin makasla rastgele keser, HDD dalından keser, C-Reduce kesip yeniden yazar." },
+ { no:"9.10", t:"Klasik (statik) sembolik yürütme ve dört büyük engeli", body:`
+  <p>Program hiç çalıştırılmadan, girdiler sembol kabul edilerek yollar taranır (4.2). Pratikte dört engelde tıkanır:</p>
+  <ul>
+   <li><b>Harici kütüphaneler ve çevre etkileşimi:</b> Dosya, ağ ya da kaynak kodu olmayan bir kütüphane sembolik takip edilemez. <code>if (dosyaOku(ad) == 1)</code></li>
+   <li><b>Doğrusal olmayan aritmetik ve karmaşık ifadeler:</b> Çözücü bazı denklemleri çözemez. <code>if (x*x*x == y*z)</code>, <code>if (hash(x) == 0x3F2A)</code></li>
+   <li><b>İşaretçi ve bellek belirsizliği:</b> <code>dizi[i] = 5</code> satırında i sembolse hangi hücrenin değiştiği bilinmez.</li>
+   <li><b>Yol patlaması:</b> n tane <code>if</code> 2ⁿ yol üretir, döngüler sayıyı sonsuza götürür.</li>
+  </ul>
+  <p>DSE ilk üçünü <b>somut değer kullanarak</b> hafifletir. Yol patlaması DSE’de de sürer; onu arama stratejileri yönetir (9.12).</p>`,
+  hook:"Dışarısı, zor matematik, bellek, yol: klasik sembolik yürütmenin dört duvarı." },
+ { no:"9.11", t:"DSE: çalışma mekanizması ve mimari döngü", body:`
+  <ol class="steps"><li>Başlangıç somut girdisi</li><li>Eşzamanlı (concolic) yürütme ve izleme</li><li>Dallanma seçimi ve tersleme</li><li>SMT çözücü ile kısıt çözme</li><li>Yeni girdi, başa dön</li></ol>
+  <p>Notta 3. adım yıldızlı: <b>tersleme (negation)</b>, geçilen dallardan birinin koşulunu tersine çevirip programı hiç gidilmemiş yola zorlar. Döngünün kalbi burasıdır.</p>
+<pre class="code">void f(int x, int y) {
+    int z = 2 * y;
+    if (z == x)
+        if (x &gt; y + 10)
+            HATA();
+}
+
+Tur 1  x=22, y=7   → yol: 2y ≠ x                 tersle: 2y = x
+Tur 2  x=2,  y=1   → yol: 2y = x ∧ x ≤ y+10      tersle: 2y = x ∧ x &gt; y+10
+Tur 3  x=30, y=15  → 30 = 30 ve 30 &gt; 25          <span class="c">// HATA bulundu</span></pre>
+  <p>Rastgele test bu hatayı çok zor bulur, çünkü önce tam olarak <code>x = 2y</code> tutturması gerekir. DSE üç turda bulur. Çözücü bir ifadede takılırsa yerine çalışmadaki <b>somut değer</b> konur ve devam edilir.</p>`,
+  hook:"Çalıştır, izle, tersle, çöz, tekrarla. Yıldızlı adım: tersle." },
+ { no:"9.12", t:"Yol arama stratejileri: DFS, BFS, kapsama odaklı", body:`
+  <p>Bütün yollar gezilemeyeceği için sıradaki yolu seçmek gerekir.</p>
+  <div class="tbl"><table>
+   <tr><th>Strateji</th><th>Nasıl seçer?</th><th>Artısı</th><th>Eksisi</th></tr>
+   <tr><td>DFS (derinlik öncelikli)</td><td>Bir yolu sonuna kadar izler, sonra son daldan döner</td><td>Derine iner, az bellek ister</td><td>Döngüde takılıp kalabilir</td></tr>
+   <tr><td>BFS (genişlik öncelikli)</td><td>Aynı derinlikteki bütün dalları gezer</td><td>Baştaki dalları eksiksiz dener</td><td>Derindeki hataya geç ulaşır, çok bellek ister</td></tr>
+   <tr><td>Kapsama odaklı (KLEE)</td><td>Yeni kod satırına götürme ihtimali yüksek yolu seçer</td><td>Kapsamı hızlı artırır</td><td>Sezgiseldir, en iyi seçimi garanti etmez</td></tr>
+  </table></div>`,
+  hook:"DFS dalar, BFS yayılır, KLEE yeni satır kovalar." },
+ { no:"9.13", t:"Delta hata ayıklama ve DSE: 14 başlıkta karşılaştırma", body:`
+  <div class="tbl"><table>
+   <tr><th>Başlık</th><th>Delta hata ayıklama</th><th>DSE</th></tr>
+   <tr><td>1. Temel amaç</td><td>Bilinen hatayı küçültüp yalıtmak</td><td>Bilinmeyen hataları bulmak</td></tr>
+   <tr><td>2. Test yaklaşımı</td><td>Kara kutu</td><td>Beyaz kutu</td></tr>
+   <tr><td>3. Kuramsal temel</td><td>Küme bölme, böl ve yönet</td><td>Mantık ve kısıt çözme</td></tr>
+   <tr><td>4. Başlangıç girdisi</td><td>Başarısız olan bir girdi şart</td><td>Herhangi bir somut girdi yeter</td></tr>
+   <tr><td>5. Temel çıktı</td><td>1-minimal girdi ya da değişiklik</td><td>Farklı yolları gezen test girdileri</td></tr>
+   <tr><td>6. Kaynak kod erişimi</td><td>Gerekmez</td><td>Gerekir (kaynak, ara kod ya da ikili)</td></tr>
+   <tr><td>7. Otomasyon türü</td><td>Girdi indirgeme</td><td>Test girdisi üretme</td></tr>
+   <tr><td>8. Hesaplama karmaşıklığı</td><td>En kötü O(n²) test</td><td>Yol sayısı üstel (2ⁿ)</td></tr>
+   <tr><td>9. Sağlamlık ve tamlık</td><td>Sonuç gerçekten FAIL verir, ama küresel minimum garanti değil</td><td>Bulduğu hata gerçektir, ama bütün yolları gezemez</td></tr>
+   <tr><td>10. Temel zorluklar</td><td>UNRESOLVED sonuçlar, kararsız testler</td><td>Yol patlaması, çözücünün sınırları</td></tr>
+   <tr><td>11. Yardımcı teknolojiler</td><td>Test betiği, sözdizim ağacı, git</td><td>SMT çözücü (Z3), kod araçlama</td></tr>
+   <tr><td>12. Öne çıkan araçlar</td><td>ddmin, HDD, C-Reduce</td><td>KLEE, DART, CUTE, Pex</td></tr>
+   <tr><td>13. SDLC aşaması</td><td>Hata ayıklama ve bakım</td><td>Test ve doğrulama</td></tr>
+   <tr><td>14. Birbirini tamamlama</td><td>DSE’nin bulduğu girdiyi küçültür</td><td>Delta’ya başarısız girdi sağlar</td></tr>
+  </table></div>`,
+  hook:"DSE bulur → Delta küçültür → geliştirici düzeltir." },
+ { no:"9.14", t:"Yazılım tasarımının rolü", body:`
+  <p>Notta “son konu” olarak yalnızca başlığı var; açıklama genel kaynaklardan. Otomatik araçların ne kadar işe yarayacağını kodun <b>tasarımı</b> belirler. İyi tasarlanan kod kolay test edilir, buna <b>test edilebilirlik (testability)</b> denir.</p>
+  <ul>
+   <li><b>Gevşek bağlılık (low coupling):</b> Modüller birbirine az bağlıysa biri tek başına test edilir, hata kolay yalıtılır.</li>
+   <li><b>Yüksek uyum (high cohesion):</b> Her modül tek iş yaparsa yol sayısı azalır, DSE’nin işi kolaylaşır.</li>
+   <li><b>Bağımlılığı dışarıdan vermek (dependency injection):</b> Gerçek veritabanı yerine sahtesi (mock) konabilir.</li>
+   <li><b>Kontrol edilebilirlik ve gözlemlenebilirlik:</b> Girdi dışarıdan verilebilmeli, sonuç dışarıdan görülebilmeli.</li>
+  </ul>
+<pre class="code"><span class="c">// Zor test edilir: saat ve veritabanı içeride gömülü</span>
+boolean indirimVar() { return new Date().getHours() &lt; 12 &amp;&amp; new VeriTabani().uyeMi(); }
+
+<span class="c">// Kolay test edilir: her şey dışarıdan geliyor</span>
+boolean indirimVar(int saat, boolean uye) { return saat &lt; 12 &amp;&amp; uye; }</pre>`,
+  hook:"Test edilmesi zor kod, çoğu zaman tasarımı kötü koddur." }
+]},
+{ id:20, label:"Ek · ISTQB", short:"Ek", title:"Test Tasarım Teknikleri ve Test Süreci", sum:"Eşdeğerlik, sınır değer, karar tablosu, durum geçişi, kapsam hesabı, regresyon, test case, hata yaşam döngüsü, risk.", src:"Notlarda yok · ISTQB", note:"Bu bölüm hocanın notlarında yok; ISTQB temel seviye müfredatından eklendi. Vizede çıkma ihtimali düşük ama 2. haftadaki kara/beyaz kutu tekniklerini daha iyi anlamanı sağlar. Hoca değinirse buradan tekrar et.", topics:[
  { no:"E.1", t:"Eşdeğerlik bölümleme (Equivalence partitioning)", body:`
   <p>Girdi alanı, programın <b>aynı şekilde davranması beklenen</b> sınıflara bölünür. Bir sınıftaki bir değer hata buluyorsa aynı sınıftaki diğerleri de bulur; bu yüzden her sınıftan <b>bir temsilci</b> denemek yeterlidir. Hem geçerli hem geçersiz sınıflar test edilir.</p>
   <div class="tbl"><table>
@@ -1162,22 +1538,22 @@ const QS = [
 {w:7,k:"7.4",q:"0-CFA nedir?",o:["Bağlama duyarsız kontrol akış analizi","Sıfır hata hedefleyen bir test aracı","Girdileri sıfırdan üreten bir fuzzer","Akışa duyarlı bir işaretçi analizi"],a:0,e:"En temel CFA türüdür."},
 {w:7,k:"7.5",q:"Kısıt tabanlı test üretiminde çözücünün ürettiği şey nedir?",o:["Bir yolu çalıştıran somut test girdisi","Programın bütün fonksiyonları için çağrı grafı","Kodda bulunan tip hatalarının tam listesi","Her işaretçinin points-to kümesi"],a:0,e:"Sembolik çalıştırma + SMT bağlantısı."},
 {w:7,k:"7.1",q:"5. haftadaki GEN/KILL denklemleri ve iş listesi algoritması kısıtlamaya dayalı analizle nasıl ilişkilidir?",o:["Onlar da kısıt sistemini sabit noktaya kadar çözer","Aralarında hiçbir yöntemsel ilişki bulunmamaktadır","Onlar dinamik analiz yöntemleridir","Onlar sadece test üretimi için kullanılır"],a:0,e:"Veri akışı denklemleri de çözülmesi gereken kısıtlardır."},
-{w:8,k:"E.1",q:"Yaş alanı 18–65 arasını kabul ediyor. Eşdeğerlik bölümlemeye göre en az kaç test gerekir?",o:["3","1","2","48"],a:0,e:"Geçersiz küçük (&lt;18), geçerli (18–65), geçersiz büyük (&gt;65): her sınıftan bir temsilci."},
-{w:8,k:"E.1",q:"Eşdeğerlik bölümlemenin temel varsayımı nedir?",o:["Aynı sınıftaki değerler aynı davranışa yol açar","Her girdi değeri ayrı ayrı test edilmek zorundadır","Yalnızca geçerli sınıftaki girdiler test edilmelidir","Sınır değerlerde hata çıkma olasılığı çok düşüktür"],a:0,e:"Bu yüzden her sınıftan bir temsilci yeterlidir."},
-{w:8,k:"E.2",q:"18–65 aralığı için 2 değerli sınır değer analizinde hangi değerler denenir?",o:["17, 18, 65, 66","18, 19, 64, 65","0, 18, 65, 100","17, 19, 64, 66"],a:0,e:"Sınırın kendisi ve hemen dışı."},
-{w:8,k:"E.3",q:"Sonucun birden fazla koşulun kombinasyonuna bağlı olduğu durumlarda hangi teknik kullanılır?",o:["Karar tablosu testi","Sınır değer analizi","Durum geçiş testi","Regresyon testi"],a:0,e:"Her sütun (kural) bir test senaryosudur."},
-{w:8,k:"E.3",q:"3 tane evet/hayır koşulu olan bir karar tablosunda en fazla kaç kural olur?",o:["8","3","6","9"],a:0,e:"2³ = 8."},
-{w:8,k:"E.4",q:"ATM’nin “kart takıldı → PIN doğru → menü” gibi davranışlarını test etmeye en uygun teknik hangisidir?",o:["Durum geçiş testi","Eşdeğerlik bölümleme","Karar tablosu","İfade kapsamı"],a:0,e:"Durumlar, olaylar ve geçişler test edilir; geçersiz geçişler de denenir."},
-{w:8,k:"E.5",q:"<code>if (a &gt; 10) toplam = a*2;</code> içeren kod yalnızca a = 15 ile test edilirse dal kapsamı nedir?",o:["%50","%100","%25","%0"],a:0,e:"Sadece “doğru” dal çalıştı: 1/2."},
-{w:8,k:"E.5",q:"İfade kapsamı ile dal kapsamı arasındaki ilişki için hangisi doğrudur?",o:["%100 dal kapsamı %100 ifade kapsamını garanti eder","%100 ifade kapsamı %100 dal kapsamını garanti eder","İfade ve dal kapsamı her zaman birbirine eşittir","İki kapsam ölçütü arasında hiçbir ilişki yoktur"],a:0,e:"Dal kapsamı daha güçlü ölçüttür."},
-{w:8,k:"E.6",q:"Düzeltildiği söylenen hatanın gerçekten düzeldiğini aynı testi koşarak doğrulamaya ne denir?",o:["Tekrar testi","Regresyon testi","Duman testi","Kabul testi"],a:0,e:"Re-testing / confirmation testing."},
-{w:8,k:"E.6",q:"Bir değişikliğin daha önce çalışan başka yerleri bozmadığını kontrol eden test hangisidir?",o:["Regresyon testi","Tekrar testi","Birim testi","Kullanılabilirlik testi"],a:0,e:"Sürekli tekrarlandığı için otomasyona en uygun testtir."},
-{w:8,k:"E.7",q:"Bir test senaryosunun “kaldı” sayılması için ne olmalıdır?",o:["Beklenen sonuç ile gerçekleşen farklı olmalı","Ön koşul alanı boş bırakılmış olmalı","Test verisi çok uzun yazılmış olmalı","Test otomatik olarak çalıştırılmış olmalı"],a:0,e:"Fark varsa hata kaydı açılır."},
-{w:8,k:"E.8",q:"Tekrar testinde hata hâlâ devam ediyorsa hata kaydı hangi duruma geçer?",o:["Yeniden açıldı (Reopened)","Kopya kaydı (Duplicate)","Reddedildi (Rejected)","Ertelendi (Deferred)"],a:0,e:"Kayıt tekrar geliştiriciye döner."},
-{w:8,k:"E.8",q:"Ana sayfada şirket adının yanlış yazılması genellikle nasıl sınıflandırılır?",o:["Düşük ciddiyet, yüksek öncelik","Yüksek ciddiyet, düşük öncelik","Yüksek ciddiyet, yüksek öncelik","Düşük ciddiyet, düşük öncelik"],a:0,e:"Teknik etkisi küçük ama herkes görüyor, hemen düzeltilmeli."},
-{w:8,k:"E.8",q:"Severity ile priority arasındaki fark nedir?",o:["Severity teknik etki, priority aciliyettir","Severity ile priority aynı anlama gelir","Severity aciliyet, priority teknik etkidir","Priority sadece güvenlik hatalarına verilir"],a:0,e:"Severity genelde testçi, priority iş tarafı tarafından belirlenir."},
-{w:8,k:"E.9",q:"Risk temelli testte risk nasıl ölçülür?",o:["Olasılık × etki","Kod satırı sayısı × hata","Test sayısı × süre","Geliştirici sayısı × gün"],a:0,e:"Yüksek riskli alanlar önce ve daha derin test edilir."},
-{w:8,k:"E.9",q:"Risk temelli testin dayandığı test prensibi hangisidir?",o:["Kapsamlı test imkansızdır","Pestisit paradoksu","Hatasızlık yanılgısı","Test bağlama bağlıdır ilkesi"],a:0,e:"Her şey test edilemediği için efor riske göre dağıtılır."},
+{w:20,k:"E.1",q:"Yaş alanı 18–65 arasını kabul ediyor. Eşdeğerlik bölümlemeye göre en az kaç test gerekir?",o:["3","1","2","48"],a:0,e:"Geçersiz küçük (&lt;18), geçerli (18–65), geçersiz büyük (&gt;65): her sınıftan bir temsilci."},
+{w:20,k:"E.1",q:"Eşdeğerlik bölümlemenin temel varsayımı nedir?",o:["Aynı sınıftaki değerler aynı davranışa yol açar","Her girdi değeri ayrı ayrı test edilmek zorundadır","Yalnızca geçerli sınıftaki girdiler test edilmelidir","Sınır değerlerde hata çıkma olasılığı çok düşüktür"],a:0,e:"Bu yüzden her sınıftan bir temsilci yeterlidir."},
+{w:20,k:"E.2",q:"18–65 aralığı için 2 değerli sınır değer analizinde hangi değerler denenir?",o:["17, 18, 65, 66","18, 19, 64, 65","0, 18, 65, 100","17, 19, 64, 66"],a:0,e:"Sınırın kendisi ve hemen dışı."},
+{w:20,k:"E.3",q:"Sonucun birden fazla koşulun kombinasyonuna bağlı olduğu durumlarda hangi teknik kullanılır?",o:["Karar tablosu testi","Sınır değer analizi","Durum geçiş testi","Regresyon testi"],a:0,e:"Her sütun (kural) bir test senaryosudur."},
+{w:20,k:"E.3",q:"3 tane evet/hayır koşulu olan bir karar tablosunda en fazla kaç kural olur?",o:["8","3","6","9"],a:0,e:"2³ = 8."},
+{w:20,k:"E.4",q:"ATM’nin “kart takıldı → PIN doğru → menü” gibi davranışlarını test etmeye en uygun teknik hangisidir?",o:["Durum geçiş testi","Eşdeğerlik bölümleme","Karar tablosu","İfade kapsamı"],a:0,e:"Durumlar, olaylar ve geçişler test edilir; geçersiz geçişler de denenir."},
+{w:20,k:"E.5",q:"<code>if (a &gt; 10) toplam = a*2;</code> içeren kod yalnızca a = 15 ile test edilirse dal kapsamı nedir?",o:["%50","%100","%25","%0"],a:0,e:"Sadece “doğru” dal çalıştı: 1/2."},
+{w:20,k:"E.5",q:"İfade kapsamı ile dal kapsamı arasındaki ilişki için hangisi doğrudur?",o:["%100 dal kapsamı %100 ifade kapsamını garanti eder","%100 ifade kapsamı %100 dal kapsamını garanti eder","İfade ve dal kapsamı her zaman birbirine eşittir","İki kapsam ölçütü arasında hiçbir ilişki yoktur"],a:0,e:"Dal kapsamı daha güçlü ölçüttür."},
+{w:20,k:"E.6",q:"Düzeltildiği söylenen hatanın gerçekten düzeldiğini aynı testi koşarak doğrulamaya ne denir?",o:["Tekrar testi","Regresyon testi","Duman testi","Kabul testi"],a:0,e:"Re-testing / confirmation testing."},
+{w:20,k:"E.6",q:"Bir değişikliğin daha önce çalışan başka yerleri bozmadığını kontrol eden test hangisidir?",o:["Regresyon testi","Tekrar testi","Birim testi","Kullanılabilirlik testi"],a:0,e:"Sürekli tekrarlandığı için otomasyona en uygun testtir."},
+{w:20,k:"E.7",q:"Bir test senaryosunun “kaldı” sayılması için ne olmalıdır?",o:["Beklenen sonuç ile gerçekleşen farklı olmalı","Ön koşul alanı boş bırakılmış olmalı","Test verisi çok uzun yazılmış olmalı","Test otomatik olarak çalıştırılmış olmalı"],a:0,e:"Fark varsa hata kaydı açılır."},
+{w:20,k:"E.8",q:"Tekrar testinde hata hâlâ devam ediyorsa hata kaydı hangi duruma geçer?",o:["Yeniden açıldı (Reopened)","Kopya kaydı (Duplicate)","Reddedildi (Rejected)","Ertelendi (Deferred)"],a:0,e:"Kayıt tekrar geliştiriciye döner."},
+{w:20,k:"E.8",q:"Ana sayfada şirket adının yanlış yazılması genellikle nasıl sınıflandırılır?",o:["Düşük ciddiyet, yüksek öncelik","Yüksek ciddiyet, düşük öncelik","Yüksek ciddiyet, yüksek öncelik","Düşük ciddiyet, düşük öncelik"],a:0,e:"Teknik etkisi küçük ama herkes görüyor, hemen düzeltilmeli."},
+{w:20,k:"E.8",q:"Severity ile priority arasındaki fark nedir?",o:["Severity teknik etki, priority aciliyettir","Severity ile priority aynı anlama gelir","Severity aciliyet, priority teknik etkidir","Priority sadece güvenlik hatalarına verilir"],a:0,e:"Severity genelde testçi, priority iş tarafı tarafından belirlenir."},
+{w:20,k:"E.9",q:"Risk temelli testte risk nasıl ölçülür?",o:["Olasılık × etki","Kod satırı sayısı × hata","Test sayısı × süre","Geliştirici sayısı × gün"],a:0,e:"Yüksek riskli alanlar önce ve daha derin test edilir."},
+{w:20,k:"E.9",q:"Risk temelli testin dayandığı test prensibi hangisidir?",o:["Kapsamlı test imkansızdır","Pestisit paradoksu","Hatasızlık yanılgısı","Test bağlama bağlıdır ilkesi"],a:0,e:"Her şey test edilemediği için efor riske göre dağıtılır."},
 {w:1,k:"1.2",t:"dy",q:"Kodda bir kusur (fault) varsa, program her çalıştırıldığında mutlaka başarısızlık (failure) oluşur.",o:["Doğru","Yanlış"],a:1,e:"Kusurlu satır hiç çalışmazsa ya da onu tetikleyen girdi gelmezse başarısızlık oluşmaz."},
 {w:1,k:"1.4",t:"dy",q:"Statik analiz kodun tamamını taradığı için hiç yanlış alarm (false positive) üretmez.",o:["Doğru","Yanlış"],a:1,e:"Tam tersi: geniş tarar ama yanlış alarmı çoktur."},
 {w:1,k:"1.6",t:"dy",q:"Rice teoremine göre, bir programın her girdide doğru sonuç verip vermediğine genel olarak karar veren bir algoritma yazılamaz.",o:["Doğru","Yanlış"],a:0,e:"Bu bir anlamsal özelliktir; Rice teoremi bunlara genel olarak karar verilemeyeceğini söyler."},
@@ -1286,15 +1662,15 @@ const QS = [
 {w:7,k:"7.2",t:"bos",q:"Eşitlik kısıtları ______ algoritmasıyla, kapsama kısıtları ise kısıt grafında ______ ulaşılana kadar yayılarak çözülür.",o:["birleştirme / sabit noktaya","genetik algoritma / hedef değere","Big Bang / son modüle","rastgele arama / kahin kararına"],a:0,e:"Unification ve fixed point."},
 {w:7,k:"7.5",t:"sen",q:"Bir dalın çalışması için <code>x &gt; 10 ∧ y == 2x</code> koşulu çıkarılıp çözücüye veriliyor; çözücü x = 11, y = 22 döndürüyor. Bu hangi uygulamadır?",o:["Kısıt tabanlı test üretimi","Arama tabanlı test üretimi","Model tabanlı test üretimi","Kısıtlarla tip çıkarımı"],a:0,e:"Kısıtın çözümü bir test girdisidir."},
 {w:7,k:"7.4",t:"sen",q:"Callback’lerle dolu bir kütüphanede, hangi fonksiyonun çağrılacağı bilinmeden fonksiyonlar arası analiz yapılamıyor. Önce hangi analiz yapılmalıdır?",o:["Kontrol akış analizi","Sınır değer analizi","Bellek profilleme","Kabul testi"],a:0,e:"CFA çağrı grafını çıkarır."},
-{w:8,k:"E.5",t:"dy",q:"%100 ifade kapsamı her zaman %100 dal kapsamı anlamına gelir.",o:["Doğru","Yanlış"],a:1,e:"Tersi doğrudur: %100 dal kapsamı %100 ifade kapsamını garanti eder."},
-{w:8,k:"E.6",t:"dy",q:"Regresyon testi, yalnızca düzeltilen hatanın tekrar test edilmesidir.",o:["Doğru","Yanlış"],a:1,e:"O tekrar (onay) testidir; regresyon başka yerlerin bozulup bozulmadığına bakar."},
-{w:8,k:"E.5",t:"kod",q:"Kod sadece x = 5 ile test edilirse dal kapsamı nedir?<pre>if (x &gt; 0)\n    y = 1;\nelse\n    y = -1;\nprint(y);</pre>",o:["%50","%100","%25","%75"],a:0,e:"İki daldan sadece “doğru” dalı çalıştı: 1/2."},
-{w:8,k:"E.3",t:"kod",q:"Bir karar tablosunda 4 bağımsız evet/hayır koşulu var. En fazla kaç kural olur?",o:["16","4","8","12"],a:0,e:"2⁴ = 16."},
-{w:8,k:"E.1",t:"kod",q:"Şifre uzunluğu 8–16 karakter olmalı. Eşdeğerlik bölümlemeye göre hangi set her sınıftan bir temsilci içerir?",o:["5, 12, 20","8, 16","10, 11, 12","1, 2, 3"],a:0,e:"Geçersiz kısa, geçerli, geçersiz uzun."},
-{w:8,k:"E.2",t:"kod",q:"8–16 aralığı için 3 değerli sınır değer analizinde hangi değerler test edilir?",o:["7, 8, 9, 15, 16, 17","8, 9, 10, 14, 15, 16","6, 7, 8, 16, 17, 18","0, 8, 9, 15, 16, 24"],a:0,e:"Her sınırın altı, kendisi ve üstü."},
-{w:8,k:"E.8",t:"on",q:"Severity ve priority için hangileri doğrudur?<ol class='onc'><li>I. Severity hatanın teknik etkisidir.</li><li>II. Priority hatanın teknik etkisidir.</li><li>III. İkisi her zaman aynı seviyededir.</li></ol>",o:["Yalnız I","I ve II","II ve III","I, II ve III"],a:0,e:"Priority aciliyettir; ikisi farklı seviyelerde olabilir."},
-{w:8,k:"E.8",t:"es",q:"Hata yaşam döngüsünün doğru sırası hangisidir?",o:["New → Assigned → Open → Fixed → Retest → Closed","New → Fixed → Assigned → Closed → Retest → Open","Assigned → New → Retest → Open → Fixed → Closed","Open → New → Closed → Fixed → Assigned → Retest"],a:0,e:"Retest başarısızsa kayıt Reopened olur."},
-{w:8,k:"E.9",t:"sen",q:"Süre kısıtlı. Ödeme modülü ve “Hakkımızda” sayfası test edilecek. Risk temelli teste göre ne yapılmalıdır?",o:["Ödeme modülü önce ve daha derin test edilir","İki bölüme de tam olarak eşit test süresi ayrılır","Önce Hakkımızda sayfası ayrıntılı test edilir","İki bölüm de zaman kazanmak için test dışı bırakılır"],a:0,e:"Risk = olasılık × etki; ödeme modülünün etkisi çok yüksek."},
+{w:20,k:"E.5",t:"dy",q:"%100 ifade kapsamı her zaman %100 dal kapsamı anlamına gelir.",o:["Doğru","Yanlış"],a:1,e:"Tersi doğrudur: %100 dal kapsamı %100 ifade kapsamını garanti eder."},
+{w:20,k:"E.6",t:"dy",q:"Regresyon testi, yalnızca düzeltilen hatanın tekrar test edilmesidir.",o:["Doğru","Yanlış"],a:1,e:"O tekrar (onay) testidir; regresyon başka yerlerin bozulup bozulmadığına bakar."},
+{w:20,k:"E.5",t:"kod",q:"Kod sadece x = 5 ile test edilirse dal kapsamı nedir?<pre>if (x &gt; 0)\n    y = 1;\nelse\n    y = -1;\nprint(y);</pre>",o:["%50","%100","%25","%75"],a:0,e:"İki daldan sadece “doğru” dalı çalıştı: 1/2."},
+{w:20,k:"E.3",t:"kod",q:"Bir karar tablosunda 4 bağımsız evet/hayır koşulu var. En fazla kaç kural olur?",o:["16","4","8","12"],a:0,e:"2⁴ = 16."},
+{w:20,k:"E.1",t:"kod",q:"Şifre uzunluğu 8–16 karakter olmalı. Eşdeğerlik bölümlemeye göre hangi set her sınıftan bir temsilci içerir?",o:["5, 12, 20","8, 16","10, 11, 12","1, 2, 3"],a:0,e:"Geçersiz kısa, geçerli, geçersiz uzun."},
+{w:20,k:"E.2",t:"kod",q:"8–16 aralığı için 3 değerli sınır değer analizinde hangi değerler test edilir?",o:["7, 8, 9, 15, 16, 17","8, 9, 10, 14, 15, 16","6, 7, 8, 16, 17, 18","0, 8, 9, 15, 16, 24"],a:0,e:"Her sınırın altı, kendisi ve üstü."},
+{w:20,k:"E.8",t:"on",q:"Severity ve priority için hangileri doğrudur?<ol class='onc'><li>I. Severity hatanın teknik etkisidir.</li><li>II. Priority hatanın teknik etkisidir.</li><li>III. İkisi her zaman aynı seviyededir.</li></ol>",o:["Yalnız I","I ve II","II ve III","I, II ve III"],a:0,e:"Priority aciliyettir; ikisi farklı seviyelerde olabilir."},
+{w:20,k:"E.8",t:"es",q:"Hata yaşam döngüsünün doğru sırası hangisidir?",o:["New → Assigned → Open → Fixed → Retest → Closed","New → Fixed → Assigned → Closed → Retest → Open","Assigned → New → Retest → Open → Fixed → Closed","Open → New → Closed → Fixed → Assigned → Retest"],a:0,e:"Retest başarısızsa kayıt Reopened olur."},
+{w:20,k:"E.9",t:"sen",q:"Süre kısıtlı. Ödeme modülü ve “Hakkımızda” sayfası test edilecek. Risk temelli teste göre ne yapılmalıdır?",o:["Ödeme modülü önce ve daha derin test edilir","İki bölüme de tam olarak eşit test süresi ayrılır","Önce Hakkımızda sayfası ayrıntılı test edilir","İki bölüm de zaman kazanmak için test dışı bırakılır"],a:0,e:"Risk = olasılık × etki; ödeme modülünün etkisi çok yüksek."},
 {w:1,k:"1.1",t:"dy",q:"Yazılım analizi, programın iç yapısını inceleyen beyaz kutu doğasında bir yaklaşımdır.",o:["Doğru","Yanlış"],a:0,e:"Test girdi-çıktıya bakar (kara kutu), analiz iç yapıyı inceler (beyaz kutu)."},
 {w:1,k:"1.1",t:"neden",q:"<ol class='onc'><li>I. Bir hatanın kullanıcıya ulaştıktan sonra düzeltilmesi, kodlama aşamasında düzeltilmesinden çok daha pahalıdır.</li><li>II. Geç bulunan hata için tasarım, kod, test ve dağıtımın yeniden yapılması gerekir.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:0,e:"İkisi de doğru; II, maliyetin neden arttığını açıklar."},
 {w:1,k:"1.1",t:"farkli",q:"Hangisi diğerlerinden farklı türde bir incelemedir?",o:["Kodun çalıştırılmadan okunarak incelenmesi","Programa girdi verip çıktısının izlenmesi","Kullanıcı gibi arayüzden işlem yapılması","Sistemin yük altında çalıştırılıp ölçülmesi"],a:0,e:"Diğer üçü programı çalıştırır; ilki statik bir analizdir."},
@@ -1451,36 +1827,243 @@ const QS = [
 {w:7,k:"7.6",t:"farkli",q:"Hangisi kısıtlamaya dayalı analizin avantajlarından biri değildir?",o:["Hiç yanlış alarm vermemesi","Tanım ile çözümün ayrık olması","Aynı çözücünün tekrar kullanılması","Sonucun matematiksel tanımlı olması"],a:0,e:"Hassasiyet seçimine göre yanlış alarm verebilir."},
 {w:7,k:"7.6",t:"on",q:"Kısıtlamaya dayalı analizin sınırları hangileridir?<ol class='onc'><li>I. Büyük kodda kısıt sayısı çok artar.</li><li>II. Hassasiyete göre yanlış alarm verebilir.</li><li>III. Kodu çalıştırmadan hiçbir sonuç veremez.</li></ol>",o:["I ve II","Yalnız I","Yalnız III","I, II ve III"],a:0,e:"III yanlış: tamamen statik çalışır."},
 {w:7,k:"7.6",t:"sen",q:"Bir ekip tip analizinden işaretçi analizine geçerken sadece kısıt üretim kurallarını değiştirdi, çözücüye hiç dokunmadı. Bu hangi avantajı gösterir?",o:["Tanım ile çözüm algoritmasının ayrılması","Analizin kodu çalıştırarak doğrulanması","Rice teoreminin bu sayede aşılabilmesi","Yanlış alarmların tamamen ortadan kalkması"],a:0,e:"Ne hesaplandığı değişti, nasıl hesaplandığı aynı kaldı."},
-{w:8,k:"E.1",t:"kod",q:"Bir alan 1–10 arası puan kabul ediyor. Hangisi aynı eşdeğerlik sınıfına ait iki değerdir?",o:["4 ve 9","0 ve 5","10 ve 11","-3 ve 7"],a:0,e:"4 ve 9 ikisi de geçerli sınıfta (1–10)."},
-{w:8,k:"E.1",t:"neden",q:"<ol class='onc'><li>I. Eşdeğerlik bölümlemede her sınıftan bir temsilci denemek yeterli sayılır.</li><li>II. Aynı sınıftaki değerlerin programda aynı davranışa yol açtığı varsayılır.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:0,e:"Biri hata bulursa diğerleri de bulur varsayımı."},
-{w:8,k:"E.1",t:"dy",q:"Eşdeğerlik bölümlemede sadece geçerli sınıflar test edilir, geçersiz sınıflar atlanır.",o:["Doğru","Yanlış"],a:1,e:"Geçersiz sınıflar da test edilir."},
-{w:8,k:"E.2",t:"kod",q:"Bir indirim 100–500 TL arası sepetlere uygulanıyor. 2 değerli sınır değer analizinde hangi değerler denenir?",o:["99, 100, 500, 501","100, 101, 499, 500","0, 100, 500, 1000","100, 250, 300, 500"],a:0,e:"Her sınır ve hemen dışı."},
-{w:8,k:"E.2",t:"duzelt",q:"Geliştirici 18–65 kuralını <code>if (yas &gt; 18 &amp;&amp; yas &lt;= 65)</code> diye yazmış. Hangi sınır değer testi bu hatayı yakalar?",o:["yas = 18","yas = 65","yas = 30","yas = 66"],a:0,e:"18 kabul edilmeliydi ama &gt; 18 yüzünden reddedilir."},
-{w:8,k:"E.2",t:"neden",q:"<ol class='onc'><li>I. Sınır değer analizi eşdeğerlik bölümlemenin tamamlayıcısıdır.</li><li>II. Sınır değer analizi sadece sınıfların ortasındaki değerleri dener.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:2,e:"I doğru; II yanlış: sınır değer analizi sınırları ve komşularını dener."},
-{w:8,k:"E.2",t:"kod",q:"1–100 aralığı için 3 değerli sınır değer analizinde hangi set doğrudur?",o:["0, 1, 2, 99, 100, 101","1, 2, 50, 51, 99, 100","0, 1, 50, 100, 101, 102","-1, 0, 1, 100, 101, 102"],a:0,e:"Her sınırın altı, kendisi ve üstü."},
-{w:8,k:"E.3",t:"kod",q:"Karar tablosuna göre “Üye değil, sepet 1200 TL” müşterisinin indirimi nedir?<pre>Kural:        K1    K2    K3    K4\nÜye mi?       E     E     H     H\nSepet&gt;1000?   E     H     E     H\nİndirim:      %20   %10   %5    Yok</pre>",o:["%5","%20","%10","Yok"],a:0,e:"Üye = H, Sepet &gt; 1000 = E → K3."},
-{w:8,k:"E.3",t:"neden",q:"<ol class='onc'><li>I. Karar tablosunda her sütun bir test senaryosu olarak kullanılabilir.</li><li>II. Durum geçiş testi geçersiz geçişleri de dener.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:1,e:"İkisi de doğru ama birbirleriyle neden-sonuç ilişkisi yoktur."},
-{w:8,k:"E.3",t:"dy",q:"Karar tablosu testi, sonucun tek bir koşula bağlı olduğu durumlar için en uygun tekniktir.",o:["Doğru","Yanlış"],a:1,e:"Birden fazla koşulun kombinasyonu söz konusu olduğunda kullanılır."},
-{w:8,k:"E.4",t:"dy",q:"Durum geçiş testinde geçerli geçişlerin yanında geçersiz geçişler de denenir.",o:["Doğru","Yanlış"],a:0,e:"Olmaması gereken geçişlerin gerçekten engellendiği kontrol edilir."},
-{w:8,k:"E.4",t:"kod",q:"ATM modelinde “Kart takıldı” durumunda 3. kez yanlış PIN girilirse sistem hangi duruma geçer?<pre>[Kart takıldı] --PIN doğru--&gt; [Menü]\n[Kart takıldı] --PIN yanlış--&gt; [Kart takıldı]\n[Kart takıldı] --3. yanlış PIN--&gt; [Kart bloke]</pre>",o:["Kart bloke","Menü","Kart takıldı","Kart iade"],a:0,e:"Modeldeki üçüncü geçiş."},
-{w:8,k:"E.4",t:"es",q:"Durum geçiş testindeki kavram – örnek eşleştirmelerinden hangisi doğrudur?",o:["Olay – PIN’in doğru girilmesi","Durum – PIN’in doğru girilmesi","Geçiş – Menü ekranının kendisi","Olay – Kart bloke ekranının kendisi"],a:0,e:"Durum: Menü, Kart bloke. Olay: PIN girilmesi. Geçiş: olayla bir durumdan diğerine geçmek."},
-{w:8,k:"E.4",t:"neden",q:"<ol class='onc'><li>I. Durum geçiş testi, model tabanlı testin bir örneğidir.</li><li>II. Testler sistemin durum diyagramından türetilir.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:0,e:"Model = durum diyagramı."},
-{w:8,k:"E.4",t:"sen",q:"Bir sipariş “Hazırlanıyor → Kargoda → Teslim edildi” durumlarından geçiyor. Testçi teslim edilmiş siparişi “İptal et” ile iptal etmeyi deniyor. Ne test ediliyor?",o:["Geçersiz bir geçiş","Geçerli bir geçiş","Bir sınır değeri","Bir karar tablosu kuralı"],a:0,e:"Teslim edilmiş sipariş iptal edilememeli: geçersiz geçiş denemesi."},
-{w:8,k:"E.5",t:"kod",q:"Bu kod a = 5 ve a = 15 ile test edilirse ifade ve dal kapsamı nedir?<pre>toplam = 0;\nif (a &gt; 10)\n    toplam = a * 2;\nprint(toplam);</pre>",o:["İfade %100, dal %100","İfade %100, dal %50","İfade %75, dal %50","İfade %75, dal %100"],a:0,e:"İki test hem doğru hem yanlış dalı çalıştırır; bütün ifadeler de çalışır."},
-{w:8,k:"E.5",t:"kod",q:"Bir kodda 8 ifade var; testler 6 ifadeyi çalıştırdı. İfade kapsamı nedir?",o:["%75","%60","%80","%6"],a:0,e:"6 / 8 × 100 = %75."},
-{w:8,k:"E.6",t:"sen",q:"Ödeme hatası düzeltildi. Testçi önce hatayı bulan testi tekrar koşuyor, sonra sepet ve kargo testlerini de çalıştırıyor. Bu iki adım sırasıyla nedir?",o:["Tekrar testi, regresyon testi","Regresyon testi, tekrar testi","Birim testi, kabul testi","Duman testi, stres testi"],a:0,e:"Önce düzeldi mi, sonra başka yer bozuldu mu."},
-{w:8,k:"E.6",t:"neden",q:"<ol class='onc'><li>I. Regresyon testi yalnızca bir kez çalıştırılır.</li><li>II. Regresyon testi değişikliğin başka yerleri bozup bozmadığını kontrol eder.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:3,e:"I yanlış: regresyon testi her değişiklikte tekrar çalıştırılır, bu yüzden otomasyona uygundur. II doğrudur."},
-{w:8,k:"E.6",t:"farkli",q:"Hangisi diğerlerinden farklı olarak tekrar (onay) testinin sorusudur?",o:["Düzeltilen hata gerçekten düzeldi mi?","Yeni özellik eski raporları bozdu mu?","Güncelleme giriş ekranını etkiledi mi?","Değişiklik başka modülleri kırdı mı?"],a:0,e:"Diğer üçü regresyon testinin sorularıdır."},
-{w:8,k:"E.7",t:"es",q:"Test case alanı – örnek eşleştirmelerinden hangisi doğrudur?",o:["Ön koşul – kullanıcı kayıtlı, giriş sayfası açık","Beklenen sonuç – 1. e-posta yaz, 2. şifre yaz","Adımlar – ana sayfa açılır, karşılama yazar","Test verisi – Geçti ya da Kaldı yazılır"],a:0,e:"Adımlar: e-posta yaz…; beklenen sonuç: ana sayfa açılır; durum: geçti/kaldı."},
-{w:8,k:"E.7",t:"dy",q:"Test senaryosundaki “beklenen sonuç” alanı, test koşulmadan önce yazılır.",o:["Doğru","Yanlış"],a:0,e:"Gerçekleşen sonuç ise test koşulunca doldurulur."},
-{w:8,k:"E.7",t:"neden",q:"<ol class='onc'><li>I. Bir test senaryosu ön koşulu, adımları ve test verisini açıkça içermelidir.</li><li>II. Senaryo, testi kim koşarsa koşsun aynı şekilde tekrarlanabilmelidir.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:0,e:"Tekrarlanabilirlik için ayrıntı gerekir."},
-{w:8,k:"E.7",t:"sen",q:"Beklenen sonuç “Hoş geldin Ali” yazısı, ama ekranda “Hata 500” çıkıyor. Testçi ne yapmalıdır?",o:["Testi kaldı işaretleyip hata kaydı açmalı","Testi geçti olarak işaretleyip devam etmeli","Beklenen sonucu “Hata 500” olarak değiştirmeli","Testi silip yerine yeni bir senaryo yazmalı"],a:0,e:"Beklenen ≠ gerçekleşen → kaldı + hata kaydı."},
-{w:8,k:"E.7",t:"farkli",q:"Hangisi bir test senaryosunun standart alanlarından biri değildir?",o:["Geliştirici maaşı","Ön koşul","Beklenen sonuç","Gerçekleşen sonuç"],a:0,e:"Standart alanlar: ID, amaç, ön koşul, adımlar, veri, beklenen, gerçekleşen, durum."},
-{w:8,k:"E.8",t:"sen",q:"Yılda bir kez kullanılan arşiv raporu açılırken program tamamen çöküyor. Bu hata genellikle nasıl sınıflandırılır?",o:["Yüksek ciddiyet, düşük öncelik","Düşük ciddiyet, yüksek öncelik","Düşük ciddiyet, düşük öncelik","Yüksek ciddiyet, yüksek öncelik"],a:0,e:"Etkisi ağır (çökme) ama nadiren kullanıldığı için acil değil."},
-{w:8,k:"E.8",t:"farkli",q:"Hangisi bir hata kaydının düzeltilmeden kapatılmasına ya da ertelenmesine yol açan durumlardan biri değildir?",o:["Düzeltildi (Fixed)","Reddedildi (Rejected)","Kopya (Duplicate)","Ertelendi (Deferred)"],a:0,e:"Fixed, hatanın düzeltildiği anlamına gelir; diğerleri düzeltme yapılmadan kapanış ya da erteleme nedenleridir."},
-{w:8,k:"E.9",t:"kod",q:"Olasılık ve etki 1–5 arası puanlanıyor. Hangi modül en yüksek risklidir?",o:["Ödeme: olasılık 4, etki 5","Profil: olasılık 5, etki 2","Arama: olasılık 3, etki 3","Yardım: olasılık 2, etki 1"],a:0,e:"Riskler: 20, 10, 9, 2."},
-{w:8,k:"E.9",t:"neden",q:"<ol class='onc'><li>I. Risk temelli testte bazı alanlar daha az test edilir.</li><li>II. Risk temelli testte bütün modüller eşit derinlikte test edilir.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:2,e:"I doğru; II yanlış: efor riske göre dağıtılır."},
-{w:8,k:"E.9",t:"dy",q:"Risk temelli testte bütün modüllere eşit test süresi ayrılır.",o:["Doğru","Yanlış"],a:1,e:"Yüksek riskli alanlar önce ve daha derin test edilir."}
+{w:20,k:"E.1",t:"kod",q:"Bir alan 1–10 arası puan kabul ediyor. Hangisi aynı eşdeğerlik sınıfına ait iki değerdir?",o:["4 ve 9","0 ve 5","10 ve 11","-3 ve 7"],a:0,e:"4 ve 9 ikisi de geçerli sınıfta (1–10)."},
+{w:20,k:"E.1",t:"neden",q:"<ol class='onc'><li>I. Eşdeğerlik bölümlemede her sınıftan bir temsilci denemek yeterli sayılır.</li><li>II. Aynı sınıftaki değerlerin programda aynı davranışa yol açtığı varsayılır.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:0,e:"Biri hata bulursa diğerleri de bulur varsayımı."},
+{w:20,k:"E.1",t:"dy",q:"Eşdeğerlik bölümlemede sadece geçerli sınıflar test edilir, geçersiz sınıflar atlanır.",o:["Doğru","Yanlış"],a:1,e:"Geçersiz sınıflar da test edilir."},
+{w:20,k:"E.2",t:"kod",q:"Bir indirim 100–500 TL arası sepetlere uygulanıyor. 2 değerli sınır değer analizinde hangi değerler denenir?",o:["99, 100, 500, 501","100, 101, 499, 500","0, 100, 500, 1000","100, 250, 300, 500"],a:0,e:"Her sınır ve hemen dışı."},
+{w:20,k:"E.2",t:"duzelt",q:"Geliştirici 18–65 kuralını <code>if (yas &gt; 18 &amp;&amp; yas &lt;= 65)</code> diye yazmış. Hangi sınır değer testi bu hatayı yakalar?",o:["yas = 18","yas = 65","yas = 30","yas = 66"],a:0,e:"18 kabul edilmeliydi ama &gt; 18 yüzünden reddedilir."},
+{w:20,k:"E.2",t:"neden",q:"<ol class='onc'><li>I. Sınır değer analizi eşdeğerlik bölümlemenin tamamlayıcısıdır.</li><li>II. Sınır değer analizi sadece sınıfların ortasındaki değerleri dener.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:2,e:"I doğru; II yanlış: sınır değer analizi sınırları ve komşularını dener."},
+{w:20,k:"E.2",t:"kod",q:"1–100 aralığı için 3 değerli sınır değer analizinde hangi set doğrudur?",o:["0, 1, 2, 99, 100, 101","1, 2, 50, 51, 99, 100","0, 1, 50, 100, 101, 102","-1, 0, 1, 100, 101, 102"],a:0,e:"Her sınırın altı, kendisi ve üstü."},
+{w:20,k:"E.3",t:"kod",q:"Karar tablosuna göre “Üye değil, sepet 1200 TL” müşterisinin indirimi nedir?<pre>Kural:        K1    K2    K3    K4\nÜye mi?       E     E     H     H\nSepet&gt;1000?   E     H     E     H\nİndirim:      %20   %10   %5    Yok</pre>",o:["%5","%20","%10","Yok"],a:0,e:"Üye = H, Sepet &gt; 1000 = E → K3."},
+{w:20,k:"E.3",t:"neden",q:"<ol class='onc'><li>I. Karar tablosunda her sütun bir test senaryosu olarak kullanılabilir.</li><li>II. Durum geçiş testi geçersiz geçişleri de dener.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:1,e:"İkisi de doğru ama birbirleriyle neden-sonuç ilişkisi yoktur."},
+{w:20,k:"E.3",t:"dy",q:"Karar tablosu testi, sonucun tek bir koşula bağlı olduğu durumlar için en uygun tekniktir.",o:["Doğru","Yanlış"],a:1,e:"Birden fazla koşulun kombinasyonu söz konusu olduğunda kullanılır."},
+{w:20,k:"E.4",t:"dy",q:"Durum geçiş testinde geçerli geçişlerin yanında geçersiz geçişler de denenir.",o:["Doğru","Yanlış"],a:0,e:"Olmaması gereken geçişlerin gerçekten engellendiği kontrol edilir."},
+{w:20,k:"E.4",t:"kod",q:"ATM modelinde “Kart takıldı” durumunda 3. kez yanlış PIN girilirse sistem hangi duruma geçer?<pre>[Kart takıldı] --PIN doğru--&gt; [Menü]\n[Kart takıldı] --PIN yanlış--&gt; [Kart takıldı]\n[Kart takıldı] --3. yanlış PIN--&gt; [Kart bloke]</pre>",o:["Kart bloke","Menü","Kart takıldı","Kart iade"],a:0,e:"Modeldeki üçüncü geçiş."},
+{w:20,k:"E.4",t:"es",q:"Durum geçiş testindeki kavram – örnek eşleştirmelerinden hangisi doğrudur?",o:["Olay – PIN’in doğru girilmesi","Durum – PIN’in doğru girilmesi","Geçiş – Menü ekranının kendisi","Olay – Kart bloke ekranının kendisi"],a:0,e:"Durum: Menü, Kart bloke. Olay: PIN girilmesi. Geçiş: olayla bir durumdan diğerine geçmek."},
+{w:20,k:"E.4",t:"neden",q:"<ol class='onc'><li>I. Durum geçiş testi, model tabanlı testin bir örneğidir.</li><li>II. Testler sistemin durum diyagramından türetilir.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:0,e:"Model = durum diyagramı."},
+{w:20,k:"E.4",t:"sen",q:"Bir sipariş “Hazırlanıyor → Kargoda → Teslim edildi” durumlarından geçiyor. Testçi teslim edilmiş siparişi “İptal et” ile iptal etmeyi deniyor. Ne test ediliyor?",o:["Geçersiz bir geçiş","Geçerli bir geçiş","Bir sınır değeri","Bir karar tablosu kuralı"],a:0,e:"Teslim edilmiş sipariş iptal edilememeli: geçersiz geçiş denemesi."},
+{w:20,k:"E.5",t:"kod",q:"Bu kod a = 5 ve a = 15 ile test edilirse ifade ve dal kapsamı nedir?<pre>toplam = 0;\nif (a &gt; 10)\n    toplam = a * 2;\nprint(toplam);</pre>",o:["İfade %100, dal %100","İfade %100, dal %50","İfade %75, dal %50","İfade %75, dal %100"],a:0,e:"İki test hem doğru hem yanlış dalı çalıştırır; bütün ifadeler de çalışır."},
+{w:20,k:"E.5",t:"kod",q:"Bir kodda 8 ifade var; testler 6 ifadeyi çalıştırdı. İfade kapsamı nedir?",o:["%75","%60","%80","%6"],a:0,e:"6 / 8 × 100 = %75."},
+{w:20,k:"E.6",t:"sen",q:"Ödeme hatası düzeltildi. Testçi önce hatayı bulan testi tekrar koşuyor, sonra sepet ve kargo testlerini de çalıştırıyor. Bu iki adım sırasıyla nedir?",o:["Tekrar testi, regresyon testi","Regresyon testi, tekrar testi","Birim testi, kabul testi","Duman testi, stres testi"],a:0,e:"Önce düzeldi mi, sonra başka yer bozuldu mu."},
+{w:20,k:"E.6",t:"neden",q:"<ol class='onc'><li>I. Regresyon testi yalnızca bir kez çalıştırılır.</li><li>II. Regresyon testi değişikliğin başka yerleri bozup bozmadığını kontrol eder.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:3,e:"I yanlış: regresyon testi her değişiklikte tekrar çalıştırılır, bu yüzden otomasyona uygundur. II doğrudur."},
+{w:20,k:"E.6",t:"farkli",q:"Hangisi diğerlerinden farklı olarak tekrar (onay) testinin sorusudur?",o:["Düzeltilen hata gerçekten düzeldi mi?","Yeni özellik eski raporları bozdu mu?","Güncelleme giriş ekranını etkiledi mi?","Değişiklik başka modülleri kırdı mı?"],a:0,e:"Diğer üçü regresyon testinin sorularıdır."},
+{w:20,k:"E.7",t:"es",q:"Test case alanı – örnek eşleştirmelerinden hangisi doğrudur?",o:["Ön koşul – kullanıcı kayıtlı, giriş sayfası açık","Beklenen sonuç – 1. e-posta yaz, 2. şifre yaz","Adımlar – ana sayfa açılır, karşılama yazar","Test verisi – Geçti ya da Kaldı yazılır"],a:0,e:"Adımlar: e-posta yaz…; beklenen sonuç: ana sayfa açılır; durum: geçti/kaldı."},
+{w:20,k:"E.7",t:"dy",q:"Test senaryosundaki “beklenen sonuç” alanı, test koşulmadan önce yazılır.",o:["Doğru","Yanlış"],a:0,e:"Gerçekleşen sonuç ise test koşulunca doldurulur."},
+{w:20,k:"E.7",t:"neden",q:"<ol class='onc'><li>I. Bir test senaryosu ön koşulu, adımları ve test verisini açıkça içermelidir.</li><li>II. Senaryo, testi kim koşarsa koşsun aynı şekilde tekrarlanabilmelidir.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:0,e:"Tekrarlanabilirlik için ayrıntı gerekir."},
+{w:20,k:"E.7",t:"sen",q:"Beklenen sonuç “Hoş geldin Ali” yazısı, ama ekranda “Hata 500” çıkıyor. Testçi ne yapmalıdır?",o:["Testi kaldı işaretleyip hata kaydı açmalı","Testi geçti olarak işaretleyip devam etmeli","Beklenen sonucu “Hata 500” olarak değiştirmeli","Testi silip yerine yeni bir senaryo yazmalı"],a:0,e:"Beklenen ≠ gerçekleşen → kaldı + hata kaydı."},
+{w:20,k:"E.7",t:"farkli",q:"Hangisi bir test senaryosunun standart alanlarından biri değildir?",o:["Geliştirici maaşı","Ön koşul","Beklenen sonuç","Gerçekleşen sonuç"],a:0,e:"Standart alanlar: ID, amaç, ön koşul, adımlar, veri, beklenen, gerçekleşen, durum."},
+{w:20,k:"E.8",t:"sen",q:"Yılda bir kez kullanılan arşiv raporu açılırken program tamamen çöküyor. Bu hata genellikle nasıl sınıflandırılır?",o:["Yüksek ciddiyet, düşük öncelik","Düşük ciddiyet, yüksek öncelik","Düşük ciddiyet, düşük öncelik","Yüksek ciddiyet, yüksek öncelik"],a:0,e:"Etkisi ağır (çökme) ama nadiren kullanıldığı için acil değil."},
+{w:20,k:"E.8",t:"farkli",q:"Hangisi bir hata kaydının düzeltilmeden kapatılmasına ya da ertelenmesine yol açan durumlardan biri değildir?",o:["Düzeltildi (Fixed)","Reddedildi (Rejected)","Kopya (Duplicate)","Ertelendi (Deferred)"],a:0,e:"Fixed, hatanın düzeltildiği anlamına gelir; diğerleri düzeltme yapılmadan kapanış ya da erteleme nedenleridir."},
+{w:20,k:"E.9",t:"kod",q:"Olasılık ve etki 1–5 arası puanlanıyor. Hangi modül en yüksek risklidir?",o:["Ödeme: olasılık 4, etki 5","Profil: olasılık 5, etki 2","Arama: olasılık 3, etki 3","Yardım: olasılık 2, etki 1"],a:0,e:"Riskler: 20, 10, 9, 2."},
+{w:20,k:"E.9",t:"neden",q:"<ol class='onc'><li>I. Risk temelli testte bazı alanlar daha az test edilir.</li><li>II. Risk temelli testte bütün modüller eşit derinlikte test edilir.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:2,e:"I doğru; II yanlış: efor riske göre dağıtılır."},
+{w:20,k:"E.9",t:"dy",q:"Risk temelli testte bütün modüllere eşit test süresi ayrılır.",o:["Doğru","Yanlış"],a:1,e:"Yüksek riskli alanlar önce ve daha derin test edilir."},
+{w:8,k:"8.1",q:"Tip sistemi ile istatistiksel hata ayıklama arasındaki temel zamanlama farkı nedir?",o:["Tip sistemi çalışmadan önce, diğeri çalıştırmalardan sonra devreye girer","Tip sistemi çalıştırmalardan sonra, diğeri derlemeden önce devreye girer","İkisi de yalnızca derleme sırasında ve aynı anda devreye girer","İkisi de yalnızca kullanıcı şikâyetinden sonra devreye girer"],a:0,e:"Biri hatayı baştan engeller, diğeri kalan hatanın yerini arar."},
+{w:8,k:"8.1",t:"es",q:"Yöntem – çıktı eşleştirmelerinden hangisi doğrudur?",o:["İstatistiksel hata ayıklama – sıralı şüpheli listesi","Tip sistemi – olasılığa göre sıralanmış satır listesi","İstatistiksel hata ayıklama – derleme anında tip hatası","Tip sistemi – geçen ve kalan testlerin kayıtları"],a:0,e:"Tip sistemi kabul ya da tip hatası verir; istatistiksel yöntem sıralama verir."},
+{w:8,k:"8.1",t:"dy",q:"İstatistiksel hata ayıklamanın verdiği sonuç kesin bir kanıttır.",o:["Doğru","Yanlış"],a:1,e:"Sonuç olasılığa dayalı tahmindir; kesin garanti veren taraf tip sistemidir."},
+{w:8,k:"8.1",t:"bos",q:"“Tip sistemi bazı hataları program çalışmadan önce ____, istatistiksel hata ayıklama kalan hataların yerini ____.” Boşluklara ne gelmelidir?",o:["engeller / tahmin eder","tahmin eder / engeller","çalıştırır / kanıtlar","sıralar / derler"],a:0,e:"İkisi aynı hedefe zıt uçlardan yaklaşır."},
+{w:8,k:"8.1",t:"neden",q:"<ol class='onc'><li>I. Tip sistemi, denetlediği hata türü için bütün çalıştırmaları kapsar.</li><li>II. Tip sistemi programı çalıştırmadan kodun kendisini inceler.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:0,e:"Belli bir girdiye bağlı kalmadığı için sonucu her çalıştırma için geçerlidir."},
+{w:8,k:"8.1",t:"farkli",q:"Hangisi diğerlerinden farklı olarak istatistiksel hata ayıklamanın girdisidir?",o:["Geçen ve kalan testlerin kayıtları","Değişkenlerin bildirilen tipleri","Fonksiyonların tip imzaları","Derleyicinin okuduğu kaynak kod"],a:0,e:"Diğer üçü tip sisteminin girdisidir."},
+{w:8,k:"8.2",q:"“Tipler ne zaman denetlenir?” sorusu hangi sınıflandırma eksenine aittir?",o:["Statik – Dinamik","Güçlü – Zayıf","Nominal – Yapısal","Açık – Çıkarımlı"],a:0,e:"Denetim zamanı: derlemede mi (statik), çalışırken mi (dinamik)?"},
+{w:8,k:"8.2",t:"es",q:"Eksen – sorulan soru eşleştirmelerinden hangisi doğrudur?",o:["Örtük dönüşüm – Dil tipi kendisi çevirir mi?","Tip eşdeğerliği – Tipi programcı mı yazar?","Yazım – Tipler ne zaman denetlenir?","Denetim zamanı – İki tip uyumlu mu?"],a:0,e:"Örtük dönüşüm ekseninin uçları güçlü ve zayıftır."},
+{w:8,k:"8.2",q:"Python hangi iki özelliği birlikte taşır?",o:["Dinamik ve güçlü","Statik ve güçlü","Dinamik ve zayıf","Statik ve zayıf"],a:0,e:"Tipler çalışırken denetlenir, ama uyumsuz tipler kendiliğinden karıştırılmaz."},
+{w:8,k:"8.2",t:"dy",q:"Bir dil statik tipli olup aynı zamanda zayıf tipli olabilir.",o:["Doğru","Yanlış"],a:0,e:"Eksenler bağımsızdır; C statiktir ama görece zayıf tiplidir."},
+{w:8,k:"8.2",q:"Tip kavramını en iyi anlatan hangisidir?",o:["Değer kümesi ve o değerlere uygulanabilen işlemler","Bir değişkenin bellekte bulunduğu adres ve komşuları","Bir fonksiyonun derlemede kapladığı satır sayısı","Bir değerin program boyunca kaç kez okunduğu"],a:0,e:"int tipi hem tam sayıları hem de toplama gibi işlemleri belirler."},
+{w:8,k:"8.2",t:"on",q:"Hangileri doğrudur?<ol class='onc'><li>I. <code>var x = 5;</code> çıkarımlı yazıma örnektir.</li><li>II. Java nominal, TypeScript yapısal tiplemeye örnektir.</li><li>III. JavaScript’te tipler derleme sırasında denetlenir.</li></ol>",o:["I ve II","I ve III","II ve III","I, II ve III"],a:0,e:"JavaScript dinamiktir; tipler çalışırken denetlenir."},
+{w:8,k:"8.3",t:"kod",q:"Python’da <code>\"3\" + 4</code> ifadesinin sonucu nedir?",o:["TypeError","\"34\" metni","7 sayısı","\"7\" metni"],a:0,e:"Python güçlü tiplidir, metin ile sayıyı kendiliğinden toplamaz."},
+{w:8,k:"8.3",t:"kod",q:"JavaScript’te <code>\"3\" * 4</code> ifadesinin sonucu nedir?",o:["12","\"3333\"","TypeError","\"34\""],a:0,e:"Zayıf tipleme metni sayıya çevirir: 3 × 4 = 12."},
+{w:8,k:"8.3",t:"kod",q:"JavaScript’te <code>\"3\" + 4</code> ifadesinin sonucu nedir?",o:["\"34\"","7","12","TypeError"],a:0,e:"+ işleminde sayı metne çevrilir ve metinler birleştirilir."},
+{w:8,k:"8.3",t:"duzelt",q:"Bir öğrenci şöyle yazmış: “Python’da <code>\"3\" * 4</code> 12 verir, çünkü Python metni sayıya çevirir.” Hatası nedir?",o:["Sonuç \"3333\" olur, çünkü metin tekrar edilir","Sonuç TypeError olur, çünkü çarpma yasaktır","Sonuç \"34\" olur, çünkü metinler birleştirilir","Sonuç 7 olur, çünkü çarpma toplama sayılır"],a:0,e:"Python’da metin çarpı tam sayı, tekrarlama demektir; dönüşüm yapılmaz."},
+{w:8,k:"8.3",t:"dy",q:"Zayıf tiplemede dil, uyumsuz tipler için örtük dönüşüm yapabilir.",o:["Doğru","Yanlış"],a:0,e:"Bu yüzden hata sessizce ilerleyebilir."},
+{w:8,k:"8.3",t:"neden",q:"<ol class='onc'><li>I. Zayıf tipli dillerde bazı hatalar geç fark edilir.</li><li>II. Zayıf tipli dillerde program derlenmeden çalışamaz.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:2,e:"I doğru: sessiz dönüşüm hatayı saklar. II yanlış: JavaScript gibi zayıf tipli diller önceden derlenmeden çalışır."},
+{w:8,k:"8.3",t:"sen",q:"Bir JavaScript formunda yaş kutusundan gelen <code>\"20\"</code> değerine 1 ekleniyor ve ekranda 201 yazıyor. Sebep nedir?",o:["Sayının örtük olarak metne çevrilmesi","Metnin örtük olarak sayıya çevrilmesi","Değişkenin başlatılmadan okunması","Yapısal tiplemenin iki tipi karıştırması"],a:0,e:"\"20\" + 1 = \"201\": sayı metne dönüştü."},
+{w:8,k:"8.4",q:"Nominal tiplemede iki tipin uyumlu sayılması neye bağlıdır?",o:["Tip adına ve bildirilen ilişkiye","Alanların ve metotların aynı olmasına","Değerlerin çalışırken eşit çıkmasına","Tiplerin bellekte aynı yer kaplamasına"],a:0,e:"Nominal = isme dayalı."},
+{w:8,k:"8.4",t:"kod",q:"Aynı iki alana sahip <code>Nokta</code> ve <code>Vektor</code> tipleri var ve <code>let v: Vektor = n;</code> (n bir Nokta) TypeScript’te derleniyor. Bunun sebebi nedir?",o:["Yapısal tipleme","Nominal tipleme","Zayıf tipleme","Dinamik tipleme"],a:0,e:"Yapı aynı olduğu için tip adı farklı olsa da kabul edilir."},
+{w:8,k:"8.4",t:"sen",q:"Bir ekip, içi aynı olan Metre ve Kilo tiplerinin yanlışlıkla birbirine atanmasını derleyicinin engellemesini istiyor. Hangi yaklaşım uygundur?",o:["Nominal tipleme","Yapısal tipleme","Zayıf tipleme","Dinamik tipleme"],a:0,e:"Nominalde ad farklıysa içi aynı olsa bile uyumsuzdur."},
+{w:8,k:"8.4",t:"dy",q:"Yapısal tiplemede iki tipin uyumlu olması için adlarının aynı olması gerekir.",o:["Doğru","Yanlış"],a:1,e:"Gereken alan ve metotların bulunması yeter."},
+{w:8,k:"8.4",t:"bos",q:"“Nominal tipleme tipin ____, yapısal tipleme tipin ____ bakar.” Boşluklara ne gelmelidir?",o:["adına / şekline","şekline / adına","değerine / adresine","adresine / değerine"],a:0,e:"Nominal kimliğe, yapısal görünüşe bakar."},
+{w:8,k:"8.4",t:"neden",q:"<ol class='onc'><li>I. Java’da içi tamamen aynı olan iki farklı sınıf birbirinin yerine kullanılabilir.</li><li>II. Java’da sınıflar nominal olarak tiplenir.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:3,e:"I yanlış: uyumluluk içerikten değil, ad ve bildirilen ilişkiden gelir."},
+{w:8,k:"8.5",q:"“Statik denetim ihtiyatlıdır” ne demektir?",o:["Emin olamadığı programı reddeder","Emin olamadığı programı çalıştırıp dener","Bulduğu hataları kendiliğinden düzeltir","Sadece uyarı verir, hiçbir programı reddetmez"],a:0,e:"Bu yüzden bazı doğru programlar da geri çevrilir."},
+{w:8,k:"8.5",t:"kod",q:"Java derleyicisi bu kod için ne yapar?<pre>boolean k = true;\nint y = k ? 1 : \"metin\";</pre>",o:["Derleme hatası verir","Derler, y = 1 olur","Derler, çalışırken çöker","Derler, y = \"metin\" olur"],a:0,e:"Metin dalı hiç seçilmeyecek olsa da denetleyici iki dalı da hesaba katar."},
+{w:8,k:"8.5",t:"neden",q:"<ol class='onc'><li>I. Tip denetleyicisi bazen doğru çalışacak bir programı reddeder.</li><li>II. Bir programın çalışma davranışına genel olarak karar verilemez.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:0,e:"Rice teoremi yüzünden denetleyici kesin bilemediği yerde ihtiyatlı davranır."},
+{w:8,k:"8.5",t:"dy",q:"Statik tip denetimi, çalıştırılsa sorun çıkarmayacak bir programı reddedebilir.",o:["Doğru","Yanlış"],a:0,e:"İhtiyatlıdır: emin olamadığı programı geri çevirir."},
+{w:8,k:"8.5",q:"İhtiyatlı bir tip denetleyicisi hangi ödünü verir?",o:["Hata kaçırmamak için yanlış alarmı göze alır","Yanlış alarm vermemek için hata kaçırmayı göze alır","Hızlı olmak için sadece ilk dalı kontrol eder","Hafif olmak için denetimi kullanıcıya bırakır"],a:0,e:"Kesinliği (soundness) seçer."},
+{w:8,k:"8.5",t:"farkli",q:"Hangisi statik denetimin ihtiyatlı olmasının bir sonucu değildir?",o:["Programın çalışırken yavaşlaması","Bazı doğru programların reddi","Bütün dalların hesaba katılması","Programcının ek dönüşüm yazması"],a:0,e:"Denetim derlemede yapılır, çalışma hızını düşürmez."},
+{w:8,k:"8.6",q:"“İyi tiplenmiş kapalı bir ifade ya bir değerdir ya da bir adım hesaplanabilir.” Bu hangi özelliktir?",o:["İlerleme","Korunum","Monotonluk","Varyans"],a:0,e:"İlerleme (Progress): iyi tiplenmiş ifade takılmaz."},
+{w:8,k:"8.6",q:"“T tipindeki bir ifade bir adım hesaplanırsa sonuç yine T tipindedir.” Bu hangi özelliktir?",o:["Korunum","İlerleme","Tutarlılık","Çıkarım"],a:0,e:"Korunum (Preservation): hesap sırasında tip değişmez."},
+{w:8,k:"8.6",t:"bos",q:"“Tip güvenliği = ____ + ____.” Boşluklara ne gelmelidir?",o:["ilerleme, korunum","kesinlik, tamlık","statik, dinamik","üretim, çözüm"],a:0,e:"Progress + Preservation."},
+{w:8,k:"8.6",t:"kod",q:"<code>(2 + 3) * 4 : int</code> ifadesi bir adımda <code>5 * 4 : int</code> oluyor. Tipin <code>int</code> kalması neyi gösterir?",o:["Korunumu","İlerlemeyi","Tip çıkarımını","Örtük dönüşümü"],a:0,e:"Adım atabilmesi ilerleme, tipin değişmemesi korunumdur."},
+{w:8,k:"8.6",t:"dy",q:"Tip güvenli bir program mantık hatası içeremez.",o:["Doğru","Yanlış"],a:1,e:"Tip güvenliği tip yüzünden takılmamayı garanti eder; yanlış formül yine yazılabilir."},
+{w:8,k:"8.6",t:"on",q:"Tip güvenliği hangilerini garanti eder?<ol class='onc'><li>I. İyi tiplenmiş ifadenin hesap sırasında takılmaması</li><li>II. Programın mutlaka sona ermesi</li><li>III. Hesap adımlarında tipin korunması</li></ol>",o:["I ve III","Yalnız II","II ve III","I, II ve III"],a:0,e:"Programın durması garanti edilmez; sonsuz döngü de iyi tiplenmiş olabilir."},
+{w:8,k:"8.6",t:"neden",q:"<ol class='onc'><li>I. İyi tiplenmiş bir program sonsuz döngüye girebilir.</li><li>II. Korunum, hesap adımlarında tipin değişmediğini söyler.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:1,e:"İkisi de doğru ama sonsuz döngünün nedeni korunum değildir; tip güvenliği durmayı kapsamaz."},
+{w:8,k:"8.7",t:"kod",q:"<code>T ilk(List&lt;T&gt; l)</code> hangi polimorfizm türüne örnektir?",o:["Parametrik","Alt tip","Geçici (ad hoc)","Kontravaryant"],a:0,e:"Tek gövde, her T için aynı işi yapar."},
+{w:8,k:"8.7",t:"kod",q:"<code>Sekil s = new Daire();</code> satırı hangi polimorfizm türünü kullanır?",o:["Alt tip","Parametrik","Geçici (ad hoc)","Yapısal"],a:0,e:"Üst tipin beklendiği yere alt tip konmuştur."},
+{w:8,k:"8.7",t:"es",q:"Tür – örnek eşleştirmelerinden hangisi doğrudur?",o:["Geçici (ad hoc) – metot aşırı yükleme","Parametrik – metot aşırı yükleme","Alt tip – <code>List&lt;T&gt;</code> tanımı","Geçici (ad hoc) – <code>Sekil s = new Daire()</code>"],a:0,e:"Rust trait’leri de ad hoc örneğidir."},
+{w:8,k:"8.7",t:"sen",q:"Bir geliştirici <code>topla(int, int)</code> ve <code>topla(String, String)</code> adında gövdeleri farklı iki metot yazdı. Hangi polimorfizm kullanıldı?",o:["Geçici","Parametrik","Alt tip","Kovaryant"],a:0,e:"Aynı ad, tipe göre ayrı gövde: ad hoc."},
+{w:8,k:"8.7",t:"dy",q:"Parametrik polimorfizmde tek bir gövde bütün tipler için aynı işi yapar.",o:["Doğru","Yanlış"],a:0,e:"Her tip için ayrı gövde ad hoc polimorfizmde yazılır."},
+{w:8,k:"8.7",t:"farkli",q:"Hangisi polimorfizmin üç temel türünden biri değildir?",o:["Nominal","Parametrik","Alt tip","Geçici"],a:0,e:"Nominal, tip eşdeğerliği ekseninin bir ucudur."},
+{w:8,k:"8.8",q:"PECS kısaltmasının açılımı nedir?",o:["Producer Extends, Consumer Super","Producer Super, Consumer Extends","Parametric Extends, Covariant Super","Parent Extends, Child Super"],a:0,e:"Üreticiden okunur: extends. Tüketiciye yazılır: super."},
+{w:8,k:"8.8",t:"es",q:"Varyans – güvenli kullanım eşleştirmelerinden hangisi doğrudur?",o:["Kovaryant – sadece okuma","Kontravaryant – sadece okuma","Değişmez – sadece yazma","Kovaryant – hem okuma hem yazma"],a:0,e:"Kovaryant üreticidir, kontravaryant tüketicidir, değişmez ikisini de yapar."},
+{w:8,k:"8.8",t:"sen",q:"Bir metot, verilen listedeki hayvanları sadece okuyup ekrana yazıyor. Kedi listesiyle de çağrılabilmesi için parametre tipi ne olmalıdır?",o:["<code>List&lt;? extends Hayvan&gt;</code>","<code>List&lt;? super Hayvan&gt;</code>","<code>List&lt;Hayvan&gt;</code>","<code>List&lt;Kedi&gt;</code>"],a:0,e:"Liste üretici: Producer Extends."},
+{w:8,k:"8.8",t:"kod",q:"Java’da bu kodun sonucu nedir?<pre>List&lt;Kedi&gt; kediler = new ArrayList&lt;&gt;();\nList&lt;Hayvan&gt; h = kediler;</pre>",o:["Derleme hatası","Sorunsuz çalışır","ArrayStoreException","NullPointerException"],a:0,e:"Java’da genel tipler (generics) değişmezdir."},
+{w:8,k:"8.8",t:"neden",q:"<ol class='onc'><li>I. Hem okunan hem yazılan bir liste değişmez (invariant) olmalıdır.</li><li>II. Kovaryant olsaydı kedi listesine köpek eklenebilirdi.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:0,e:"Yazma izni olan kovaryant liste tip güvenliğini bozar."},
+{w:8,k:"8.8",t:"bos",q:"“Kedi &lt;: Hayvan iken Kutu&lt;Hayvan&gt; &lt;: Kutu&lt;Kedi&gt; ise Kutu ____ tiptir.” Boşluğa ne gelmelidir?",o:["kontravaryant","kovaryant","değişmez","yapısal eşdeğer"],a:0,e:"İlişki ters döndüğü için kontravaryanttır."},
+{w:8,k:"8.8",t:"dy",q:"Java dizileri kovaryanttır, bu yüzden bazı tip hataları ancak çalışırken ortaya çıkar.",o:["Doğru","Yanlış"],a:0,e:"Yanlış tipte eleman yazılınca ArrayStoreException oluşur."},
+{w:8,k:"8.8",t:"duzelt",q:"Bir öğrenci şöyle yazmış: “Listeye kedi ekleyeceğim, o hâlde <code>List&lt;? extends Kedi&gt;</code> yazmalıyım.” Doğrusu nedir?",o:["<code>List&lt;? super Kedi&gt;</code>","<code>List&lt;? extends Hayvan&gt;</code>","<code>List&lt;? extends Object&gt;</code>","<code>List&lt;? super Object&gt;</code>"],a:0,e:"Yazılan liste tüketicidir: Consumer Super."},
+{w:8,k:"8.9",q:"Fonksiyon tiplerinde parametre ve dönüş tipinin varyansı nasıldır?",o:["Parametre kontravaryant, dönüş kovaryant","Parametre kovaryant, dönüş kontravaryant","Parametre değişmez, dönüş kontravaryant","Parametre ve dönüş birlikte kovaryant"],a:0,e:"T₁ &lt;: S₁ (ters) ve S₂ &lt;: T₂ (düz)."},
+{w:8,k:"8.9",t:"kod",q:"<code>S₁ → S₂ &lt;: T₁ → T₂</code> olması için hangi iki koşul gerekir?",o:["T₁ &lt;: S₁ ve S₂ &lt;: T₂","S₁ &lt;: T₁ ve S₂ &lt;: T₂","T₁ &lt;: S₁ ve T₂ &lt;: S₂","S₁ &lt;: T₁ ve T₂ &lt;: S₂"],a:0,e:"Parametrede yön ters, dönüşte aynı."},
+{w:8,k:"8.9",t:"kod",q:"<code>Kedi &lt;: Hayvan</code> ise <code>Kedi → Hayvan</code> beklenen yere hangi fonksiyon güvenle konabilir?",o:["Hayvan → Kedi","Siyam kedisi → Hayvan","Siyam kedisi → Kedi","Kedi → Nesne"],a:0,e:"Daha genel girdi kabul eder, daha özel sonuç döndürür."},
+{w:8,k:"8.9",t:"dy",q:"Bir fonksiyonun yerine konacak fonksiyon, eskisinden daha dar bir girdi kümesi kabul edebilir.",o:["Doğru","Yanlış"],a:1,e:"En az eskisi kadar geniş girdi kabul etmelidir."},
+{w:8,k:"8.9",t:"neden",q:"<ol class='onc'><li>I. Fonksiyon tiplerinde parametre kovaryanttır.</li><li>II. Yerine geçen fonksiyon, eskiden verilen bütün girdileri kabul edebilmelidir.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:3,e:"I yanlış: parametre kontravaryanttır, yani aynı ya da daha genel olmalıdır."},
+{w:8,k:"8.9",t:"sen",q:"Bir sistem “Hayvan alıp Hayvan döndüren” fonksiyon bekliyor. Geliştirici sadece Kedi kabul eden bir fonksiyon veriyor. Sorun nedir?",o:["Köpek gelirse fonksiyon onu kabul edemez","Dönen değer beklenenden daha özel olur","Fonksiyon gereğinden fazla girdi kabul eder","Fonksiyonun adı beklenenle eşleşmez"],a:0,e:"Parametre daraltılamaz; ilişki kontravaryanttır."},
+{w:8,k:"8.10",q:"Tip çıkarımında derleyici ne yapar?",o:["Yazılmayan tipi koddaki kullanımdan bulur","Yazılmayan tipi çalışma anında kullanıcıya sorar","Bütün değişkenlere aynı genel tipi verir","Tipleri yok sayıp denetimi tamamen kapatır"],a:0,e:"Değişken ver, eşitlik çıkar, birleştir."},
+{w:8,k:"8.10",t:"kod",q:"f : a ve x : b iken <code>f x</code> ifadesinden hangi eşitlik çıkar?",o:["a = b → c","b = a → c","a = c → b","c = a → b"],a:0,e:"f, b alıp yeni bir c döndüren fonksiyon olmalıdır."},
+{w:8,k:"8.10",t:"kod",q:"<code>f (f x)</code> için a = b → c ve a = c → d bulundu. Birleştirme sonucu nedir?",o:["b = c = d","b = c, d serbest","a = b = c","c = d, b serbest"],a:0,e:"b → c = c → d ise b = c ve c = d olur."},
+{w:8,k:"8.10",t:"kod",q:"f ve x alıp <code>f (f x)</code> döndüren fonksiyonun çıkarılan tipi hangisidir?",o:["(b → b) → b → b","(b → c) → b → c","b → (b → b) → c","(b → c) → c → b"],a:0,e:"f aynı tipi alıp döndürmek zorundadır."},
+{w:8,k:"8.10",t:"es",q:"Tip çıkarımının adımları hangi sırayla yapılır?",o:["Değişken ver, eşitlik çıkar, birleştir","Eşitlik çıkar, birleştir, değişken ver","Birleştir, değişken ver, eşitlik çıkar","Değişken ver, birleştir, eşitlik çıkar"],a:0,e:"Önce bilinmeyenlere tip değişkeni verilir."},
+{w:8,k:"8.10",t:"dy",q:"Tip çıkarımı olan bir dil mutlaka dinamik tiplidir.",o:["Doğru","Yanlış"],a:1,e:"Haskell ve Kotlin tip çıkarımı yapar ama statik tiplidir."},
+{w:8,k:"8.10",t:"neden",q:"<ol class='onc'><li>I. Tip çıkarımı eşitlik kısıtlarıyla yapılabilir.</li><li>II. Eşitlik kısıtları birleştirme (unification) ile çözülür.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:1,e:"İkisi de doğru; II, kısıtların nasıl çözüldüğünü söyler, çıkarımın neden eşitlikle yapılabildiğini değil."},
+{w:8,k:"8.11",q:"Boş değer güvenliği (null safety) ne sağlar?",o:["Null hatasını derleme aşamasında yakalamayı","Null değerleri çalışırken sıfıra çevirmeyi","Programdaki bütün mantık hatalarını bulmayı","Null değerleri bellekten kendiliğinden silmeyi"],a:0,e:"Boş olabilme bilgisi tipin içinde yazar."},
+{w:8,k:"8.11",t:"kod",q:"Kotlin’de <code>String?</code> tipi neyi anlatır?",o:["Değer null olabilir","Değer hiç null olamaz","Tip henüz bilinmiyor","Metin tek karakterlidir"],a:0,e:"Soru işareti yoksa null atanamaz."},
+{w:8,k:"8.11",t:"kod",q:"Bu kodda derleyici neden hata verir?<pre>enum Odeme { Nakit, Kart, Havale }\nmatch odeme {\n    Odeme::Nakit =&gt; ode1(),\n    Odeme::Kart  =&gt; ode2(),\n}</pre>",o:["Havale durumu ele alınmadı","Nakit durumu iki kez yazıldı","enum içinde üç durum olamaz","match sadece sayılarla çalışır"],a:0,e:"Tükenmişlik denetimi eksik durumu bulur."},
+{w:8,k:"8.11",t:"es",q:"Cebirsel tip – örnek eşleştirmelerinden hangisi doğrudur?",o:["Toplam tipi – ya Nakit ya Kart","Çarpım tipi – ya Nakit ya Kart","Toplam tipi – hem ad hem yaş","Çarpım tipi – null olabilen değer"],a:0,e:"Toplam: ya o ya bu. Çarpım: hem o hem bu."},
+{w:8,k:"8.11",t:"sen",q:"Enum’a yeni bir <code>Kripto</code> durumu eklendi ve derleyici 7 farklı yerde hata gösterdi. Bunu sağlayan nedir?",o:["Tükenmişlik denetimi","Örtük tip dönüşümü","Otomatik tip çıkarımı","Parametrik polimorfizm"],a:0,e:"Yeni durumu ele almayan her yer derlemede görünür."},
+{w:8,k:"8.11",t:"neden",q:"<ol class='onc'><li>I. Boş değer güvenliği olan dillerde null hatası hiç dikkat edilmeden de önlenir, kontrol yazmak gerekmez.</li><li>II. Bu dillerde boş olabilen değer ayrı bir tiple gösterilir.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:3,e:"I yanlış: boş olabilen değeri kullanmadan önce kontrol gerekir; derleyici bunu zorunlu kılar."},
+{w:8,k:"8.12",q:"İstatistiksel hata ayıklamada son kararı kim verir?",o:["Geliştirici","Derleyici","Aracın kendisi","SMT çözücü"],a:0,e:"Araç yalnızca sıralar, kararı geliştirici verir."},
+{w:8,k:"8.12",t:"es",q:"Bu derste geçen terim – örnek eşleştirmelerinden hangisi doğrudur?",o:["Hatalı durum – i değişkeninin dizi dışına çıkması","Kusur – programın kullanıcının ekranında çökmesi","Arıza – kodda <code>&lt;</code> yerine <code>&lt;=</code> yazılmış olması","Hatalı durum – kod dosyasında yanlış yazılmış satır"],a:0,e:"Kusur kodda, hatalı durum bellekte, arıza dışarıda görülür."},
+{w:8,k:"8.12",t:"es",q:"Zincirin doğru sırası hangisidir?",o:["Kusur → hatalı durum → arıza","Arıza → kusur → hatalı durum","Hatalı durum → kusur → arıza","Kusur → arıza → hatalı durum"],a:0,e:"Yanlış satır çalışır, iç durum bozulur, sonra dışarıdan görülür."},
+{w:8,k:"8.12",q:"İstatistiksel hata ayıklamanın iki ana ailesi hangileridir?",o:["Spektrum tabanlı ve yüklem tabanlı","Statik tabanlı ve model tabanlı","Kara kutu ve beyaz kutu tabanlı","Mutasyon tabanlı ve üretim tabanlı"],a:0,e:"Biri satırlara, diğeri koşullara bakar."},
+{w:8,k:"8.12",t:"farkli",q:"Hangisi istatistiksel hata ayıklamanın komşu yöntemlerinden biri değildir?",o:["Kabul testi","Program dilimleme","Delta hata ayıklama","Mutasyon tabanlı yerelleştirme"],a:0,e:"Kabul testi hatanın yerini bulma yöntemi değildir."},
+{w:8,k:"8.12",t:"dy",q:"Hatalı durum oluşsa bile çalıştırma arıza görülmeden bitebilir.",o:["Doğru","Yanlış"],a:0,e:"Bozulan değer hiç kullanılmayabilir; o zaman dışarıdan bir şey görülmez."},
+{w:8,k:"8.12",t:"sen",q:"Bir satır yanlış yazılmış, çalışınca bir değişken yanlış değer almış ama program doğru sonucu yazmış. Hangisi oluşmamıştır?",o:["Arıza","Kusur","Hatalı durum","Kusurlu satırın çalışması"],a:0,e:"Kusur ve hatalı durum var, dışarıdan görülen arıza yok."},
+{w:8,k:"8.13",q:"Tarantula formülündeki <b>ef</b> neyi gösterir?",o:["Satırı çalıştıran kalan test sayısı","Satırı çalıştıran geçen test sayısı","Satırı çalıştırmayan kalan test sayısı","Bütün testler içindeki kalan test sayısı"],a:0,e:"e: executed (çalıştı), f: failed (kaldı)."},
+{w:8,k:"8.13",t:"kod",q:"F = 4, P = 6. Bir satırı 4 kalan ve 0 geçen test çalıştırdı. Tarantula şüphe değeri nedir?",o:["1,0","0,5","0,4","0,0"],a:0,e:"(4/4) ÷ (4/4 + 0/6) = 1."},
+{w:8,k:"8.13",t:"kod",q:"F = 2, P = 8. Bir satırı 2 kalan ve 8 geçen test çalıştırdı. Tarantula şüphe değeri nedir?",o:["0,5","1,0","0,2","0,8"],a:0,e:"1 ÷ (1 + 1) = 0,5: her testte çalışan satır ayırt edici değildir."},
+{w:8,k:"8.13",t:"kod",q:"F = 2, P = 4. Bir satırı 1 kalan ve 2 geçen test çalıştırdı. Tarantula şüphe değeri nedir?",o:["0,5","0,33","0,25","0,67"],a:0,e:"(1/2) ÷ (1/2 + 2/4) = 0,5."},
+{w:8,k:"8.13",t:"kod",q:"F = 5, P = 10. Bir satırı 5 kalan ve 5 geçen test çalıştırdı. Tarantula şüphe değeri yaklaşık kaçtır?",o:["0,67","0,50","0,33","1,00"],a:0,e:"1 ÷ (1 + 0,5) ≈ 0,67."},
+{w:8,k:"8.13",t:"dy",q:"Tarantula’da değeri 0’a yakın olan satır en şüpheli satırdır.",o:["Doğru","Yanlış"],a:1,e:"1’e yakın olan daha şüphelidir."},
+{w:8,k:"8.13",t:"sen",q:"Üç satırın şüphe değerleri 0,5 – 0,9 – 0,2 çıktı. Geliştirici incelemeye hangisinden başlamalıdır?",o:["0,9 olandan","0,5 olandan","0,2 olandan","Dosyada en üstte olandan"],a:0,e:"En yüksek şüpheden başlanır."},
+{w:8,k:"8.13",t:"neden",q:"<ol class='onc'><li>I. Bütün testlerde çalışan bir satırın Tarantula değeri 0,5 olur.</li><li>II. Böyle bir satır için ef / F ve ep / P değerleri eşit ve 1’dir.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:0,e:"1 ÷ (1 + 1) = 0,5."},
+{w:8,k:"8.14",q:"Yüklem tabanlı yöntem satır yerine neye bakar?",o:["Çalışma sırasında doğru olan koşullara","Derleme sırasında yazılan yorumlara","Dosyaların son değiştirilme tarihine","Fonksiyonların kaç satır uzunlukta olduğuna"],a:0,e:"Örneğin <code>x &lt; 0</code> ya da <code>p == null</code>."},
+{w:8,k:"8.14",t:"kod",q:"Failure(P) = 0,8 ve Context(P) = 0,2 ise Increase(P) kaçtır?",o:["0,6","1,0","0,16","0,4"],a:0,e:"0,8 − 0,2 = 0,6."},
+{w:8,k:"8.14",t:"kod",q:"P doğruyken 6 çalıştırma kaldı, 2 çalıştırma geçti. Failure(P) kaçtır?",o:["0,75","0,33","0,60","0,25"],a:0,e:"6 ÷ (6 + 2) = 0,75."},
+{w:8,k:"8.14",q:"Increase(P) değerinin sıfıra yakın çıkması ne anlatır?",o:["P’nin kalmayı açıklamadığını","P’nin kesin olarak suçlu olduğunu","P’nin hiçbir zaman çalışmadığını","Programda hiç kusur bulunmadığını"],a:0,e:"O noktaya gelen çalıştırmalar P’den bağımsız olarak zaten o oranda kalıyordur."},
+{w:8,k:"8.14",t:"farkli",q:"Hangisi bir yüklem örneği değildir?",o:["12. satır","<code>x &lt; 0</code>","<code>p == null</code>","<code>donus &gt; 0</code>"],a:0,e:"Yüklem doğru ya da yanlış olabilen bir koşuldur; satır numarası spektrum tarafına aittir."},
+{w:8,k:"8.14",t:"neden",q:"<ol class='onc'><li>I. Yüklem ölçümü örneklemeyle yapılırsa gerçek kullanıcı makinelerinde de çalıştırılabilir.</li><li>II. Örnekleme, her çalıştırmada bütün yüklemlerin eksiksiz ölçülmesi demektir.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:2,e:"II yanlış: örneklemede örneğin 100’de 1 ölçülür, bu yüzden yük düşer."},
+{w:8,k:"8.14",t:"dy",q:"Yüklem tabanlı yöntem, spektrum tabanlı yönteme göre hatanın nedenine daha yakın bilgi verebilir.",o:["Doğru","Yanlış"],a:0,e:"“Bu satır” yerine “p null iken” der."},
+{w:8,k:"8.15",q:"EXAM = n / N formülünde <b>n</b> neyi gösterir?",o:["Kusura ulaşana kadar incelenen satır sayısını","Programda bulunan toplam satır sayısını","Kalan testlerin toplam testlere oranını","Kusurun ilk k sırada çıktığı hata sayısını"],a:0,e:"N ise toplam satır sayısıdır."},
+{w:8,k:"8.15",t:"kod",q:"400 satırlık programda kusur, sıralamanın 20. satırında bulundu. EXAM kaçtır?",o:["%5","%20","%8","%2"],a:0,e:"20 / 400 = 0,05."},
+{w:8,k:"8.15",t:"kod",q:"40 hatanın 30’unda kusur ilk 5 sıranın içinde çıktı. Top-5 değeri kaçtır?",o:["%75","%30","%12,5","%60"],a:0,e:"30 / 40 = %75."},
+{w:8,k:"8.15",q:"İki ölçütün “iyi” yönü hangi şıkta doğru verilmiştir?",o:["EXAM küçük, Top-k büyük olmalı","EXAM büyük, Top-k küçük olmalı","EXAM ve Top-k birlikte küçük olmalı","EXAM ve Top-k birlikte büyük olmalı"],a:0,e:"Az satır incelensin, çok hata ilk sıralarda çıksın."},
+{w:8,k:"8.15",t:"sen",q:"100.000 satırlık projede aracın EXAM değeri %1. Geliştiriciler yine de aracı kullanışsız buluyor. Neden?",o:["1000 satır incelemek hâlâ çok fazla","%1 değeri kusurun bulunamadığını gösterir","EXAM büyük olmalıydı, %1 çok kötü","Araç sadece küçük projelerde derlenir"],a:0,e:"Bu yüzden Top-k gerçek kullanıma daha yakındır."},
+{w:8,k:"8.15",t:"dy",q:"Kusuru 12. sırada çıkan bir hata Top-10 sayısına dâhil edilir.",o:["Doğru","Yanlış"],a:1,e:"12 &gt; 10 olduğu için girmez."},
+{w:8,k:"8.15",t:"neden",q:"<ol class='onc'><li>I. EXAM değeri yüksek olan araç daha iyidir.</li><li>II. EXAM, kusura ulaşana kadar incelenen kod oranını ölçer.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:3,e:"I yanlış: oran küçükse geliştirici daha az satır okumuştur."},
+{w:8,k:"8.16",q:"Tesadüfi doğruluk nedir?",o:["Kusurlu satır çalıştığı hâlde testin geçmesi","Kusursuz satır çalıştığı hâlde testin kalması","İki satırın aynı şüphe değerini alması","Kusurun hiç yazılmamış bir satırda olması"],a:0,e:"ep artar ve kusurlu satırın şüphesi düşer."},
+{w:8,k:"8.16",t:"es",q:"Sorun – neden eşleştirmelerinden hangisi doğrudur?",o:["Beraberlik – satırlar hep birlikte çalışır","Eksik kod – satırlar hep birlikte çalışır","Beraberlik – kalan testler farklı kusurlardan gelir","Tesadüfi doğruluk – satır koda hiç yazılmamıştır"],a:0,e:"Aynı temel bloktaki satırların puanı hep eşit çıkar."},
+{w:8,k:"8.16",t:"sen",q:"Bir fonksiyonda null kontrolü yazılması unutulmuş. Spektrum aracı neden bu eksik satırı gösteremez?",o:["Olmayan satır çalışmaz, puan alamaz","Null kontrolleri kapsamdan silinir","Araç yalnızca döngüleri puanlar","Eksik satırın değeri hep 1 çıkar"],a:0,e:"Önlem: çevredeki dallara ve yüklemlere bakmak."},
+{w:8,k:"8.16",t:"es",q:"Aynı bloktaki on satır aynı şüphe değerini aldı. En uygun önlem hangisidir?",o:["Farklı yollardan geçen test eklemek","Geçen testlerin hepsini silmek","Satırları alfabetik sıralamak","Aynı testi on kez tekrar koşmak"],a:0,e:"Farklı yollar satırların birbirinden ayrılmasını sağlar."},
+{w:8,k:"8.16",t:"dy",q:"İstatistiksel yöntem, şüpheli satırın hatanın nedeni olduğunu kanıtlar.",o:["Doğru","Yanlış"],a:1,e:"İlişkiyi ölçer, nedeni kanıtlamaz."},
+{w:8,k:"8.16",t:"neden",q:"<ol class='onc'><li>I. Birden çok kusur varken sıralama güvenilirliğini kaybedebilir.</li><li>II. Tesadüfi doğruluk, kusurlu satırın şüphe değerini düşürür.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:1,e:"İkisi de doğru ama ayrı sorunlardır. Birinci sorunun nedeni, kalan testlerin farklı kusurlardan gelmesidir."},
+{w:8,k:"8.16",t:"on",q:"Hangileri istatistiksel yöntemi yanıltabilir?<ol class='onc'><li>I. Testlerin farklı yollardan geçmesi</li><li>II. Kalan test sayısının çok az olması</li><li>III. Kusurlu satır çalışsa da testlerin geçmesi</li></ol>",o:["II ve III","Yalnız I","I ve II","I, II ve III"],a:0,e:"Farklı yollar yanıltmaz, tam tersine ayırt etmeyi kolaylaştırır."},
+{w:8,k:"8.17",t:"sen",q:"Tipler doğru, program derleniyor ama faiz yanlış formülle hesaplanıyor. İlk araç olarak hangisi uygundur?",o:["İstatistiksel hata ayıklama","Statik ve nominal tip sistemi","Enum için tükenmişlik denetimi","Boş değer güvenliği denetimi"],a:0,e:"Mantık hatası tiplerle ifade edilmez."},
+{w:8,k:"8.17",t:"es",q:"Hata türü – uygun ilk araç eşleştirmelerinden hangisi doğrudur?",o:["Unutulan enum durumu – tükenmişlik denetimi","Yanlış formül – boş değer güvenliği","Null erişimi – spektrum tabanlı yöntem","Metne sayı eklemek – yüklem tabanlı yöntem"],a:0,e:"Null ve tip uyumsuzluğu tip sisteminin işidir."},
+{w:8,k:"8.17",t:"sen",q:"Uygulama kullanıcıların telefonunda binde bir çöküyor, geliştirici makinesinde hiç çökmüyor. Hangisi en uygundur?",o:["Örneklemeyle yüklem toplamak","Değişken adlarını düzenlemek","Nominal tiplemeye geçmek","Aynı testi bir kez daha koşmak"],a:0,e:"Sahadan toplanan veriyle istatistik yapılır."},
+{w:8,k:"8.17",t:"bos",q:"“Hata ____ ifade edilebiliyorsa önce tip sistemi kullanılır.” Boşluğa ne gelmelidir?",o:["tiplerle","testlerle","olasılıkla","satır sayısıyla"],a:0,e:"Çünkü tip sistemi hatayı hiç oluşmadan engeller."},
+{w:8,k:"8.17",t:"dy",q:"Tip sistemi kullanan bir projede istatistiksel hata ayıklamaya gerek kalmaz.",o:["Doğru","Yanlış"],a:1,e:"Mantık hataları tip denetiminden geçer; ikisi birbirini tamamlar."},
+{w:8,k:"8.17",t:"farkli",q:"Hangisi diğerlerinden farklı olarak tip sisteminin yakalayamayacağı bir hatadır?",o:["<code>&lt;</code> yerine <code>&lt;=</code> yazılması","Metin beklenen yere sayı verilmesi","Null olabilen değerin kontrolsüz kullanımı","Enum durumlarından birinin unutulması"],a:0,e:"İki karşılaştırma da boolean döndürür, tip açısından fark yoktur."},
+{w:9,k:"9.1",q:"DSE ile delta hata ayıklamanın görev farkı nedir?",o:["DSE hatayı ortaya çıkarır, delta girdisini küçültür","DSE hatanın girdisini küçültür, delta ortaya çıkarır","DSE kodu derler, delta kodu çalıştırıp ölçer","DSE hatayı düzeltir, delta düzeltmeyi test eder"],a:0,e:"DSE bulur, Delta küçültür."},
+{w:9,k:"9.1",t:"es",q:"Kusurun yaşam döngüsünün doğru sırası hangisidir?",o:["Error → Fault → Failure","Fault → Error → Failure","Failure → Fault → Error","Error → Failure → Fault"],a:0,e:"İnsan yanlışı → koddaki kusur → çalışırken görülen başarısızlık."},
+{w:9,k:"9.1",t:"sen",q:"Bir hata raporunda 5 MB’lık bir dosyanın programı çökerttiği yazıyor. Dosyanın hangi parçasının suçlu olduğunu bulmak için hangisi uygundur?",o:["Delta hata ayıklama","Dinamik sembolik yürütme","Rastgele test","Karar tablosu testi"],a:0,e:"Başarısız girdi zaten var, küçültmek gerekiyor."},
+{w:9,k:"9.1",t:"dy",q:"Delta hata ayıklama başlamak için başarısız olan bir girdiye ihtiyaç duyar.",o:["Doğru","Yanlış"],a:0,e:"Failure yoksa küçültülecek bir şey de yoktur."},
+{w:9,k:"9.1",t:"neden",q:"<ol class='onc'><li>I. Kusurlu satır hiç çalışmazsa failure oluşmaz.</li><li>II. Fault, koda yazıldığı anda programı çökertir.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:2,e:"I doğru. II yanlış: kusur, çalıştırılana kadar kodda sessizce bekler."},
+{w:9,k:"9.1",t:"bos",q:"“DSE ____ üreten girdiyi bulur, delta hata ayıklama bu girdiyi ____.” Boşluklara ne gelmelidir?",o:["failure / küçültür","fault / büyütür","error / derler","failure / rastgeleleştirir"],a:0,e:"İki teknik zincirin farklı yerinde çalışır."},
+{w:9,k:"9.2",q:"Delta hata ayıklama tekniğini geliştiren kişi kimdir?",o:["Andreas Zeller","Alan Turing","Bjarne Steensgaard","Lars Andersen"],a:0,e:"1999 ve 2002 yayınlarıyla tanınır."},
+{w:9,k:"9.2",q:"Tekniğin tarihçesinde anlatılan ünlü çökme hatası hangi yazılıma aittir?",o:["Mozilla tarayıcısı","Ariane 5 roketi","Therac-25 cihazı","Microsoft Excel"],a:0,e:"Belli bir web sayfası yazdırılırken çöküyordu."},
+{w:9,k:"9.2",t:"kod",q:"Mozilla örneğinde 896 satırlık HTML sonunda neye kadar indirildi?",o:["<code>&lt;SELECT&gt;</code> etiketine","<code>&lt;TABLE&gt;</code> etiketine","Sayfanın ilk 448 satırına","Boş bir HTML dosyasına"],a:0,e:"Çökmeye yol açan tek parça buydu."},
+{w:9,k:"9.2",t:"es",q:"Yıl – çalışma eşleştirmelerinden hangisi doğrudur?",o:["2002 – girdi basitleştirme (ddmin)","1999 – girdi basitleştirme (ddmin)","2002 – ilk durma problemi ispatı","1999 – C-Reduce aracının yayını"],a:0,e:"1999’da kod değişikliklerine, 2002’de girdiye uygulandı."},
+{w:9,k:"9.2",t:"dy",q:"1999’daki ilk çalışmada amaç, iki sürüm arasındaki hatalı değişikliği bulmaktı.",o:["Doğru","Yanlış"],a:0,e:"“Dün çalışıyordu, bugün çalışmıyor. Neden?”"},
+{w:9,k:"9.2",q:"Delta hata ayıklamanın cevap aradığı soru hangisidir?",o:["Girdinin hangi parçası başarısızlık için gerekli?","Programın hangi satırı diğerlerinden yavaş çalışıyor?","Hangi değişken hiç kullanılmadan kalıyor?","Hangi fonksiyon en çok kez çağrılıyor?"],a:0,e:"“Şunu silsem hâlâ çöküyor mu?” sorusunun otomatiği."},
+{w:9,k:"9.3",q:"Test sonucu UNRESOLVED ne anlama gelir?",o:["Test anlamlı bir sonuç vermedi","Aranan başarısızlık yine oluştu","Başarısızlık hiç oluşmadı","Girdi en küçük hâline ulaştı"],a:0,e:"Örneğin kod derlenmedi ya da girdi bozuldu."},
+{w:9,k:"9.3",t:"kod",q:"Delta hata ayıklamanın başlayabilmesi için hangi iki koşul gerekir?",o:["test(∅) = PASS, test(c) = FAIL","test(∅) = FAIL, test(c) = PASS","test(∅) = PASS, test(c) = PASS","test(∅) = FAIL, test(c) = FAIL"],a:0,e:"Boş küme tetiklemez, tüm küme tetikler."},
+{w:9,k:"9.3",t:"es",q:"Simge – anlam eşleştirmelerinden hangisi doğrudur?",o:["c* – indirgenmiş küme","c* – orijinal küme","c – boş küme","c – belirsiz test sonucu"],a:0,e:"c orijinal küme, c* hâlâ FAIL veren küçük kümedir."},
+{w:9,k:"9.3",t:"dy",q:"Delta hata ayıklama hedef yazılımın kaynak koduna bakmadan çalışır.",o:["Doğru","Yanlış"],a:0,e:"Yazılımı kara kutu görür, sadece test sonucuna bakar."},
+{w:9,k:"9.3",t:"sen",q:"Bir C dosyası küçültülürken bir deneme derlenmiyor. Test fonksiyonu ne döndürmelidir?",o:["UNRESOLVED, çünkü sonuç belirsiz","PASS, çünkü çökme hiç görülmedi","FAIL, çünkü dosya artık bozuldu","PASS, çünkü dosya biraz küçüldü"],a:0,e:"Aranan başarısızlık hakkında bir şey söylenemez."},
+{w:9,k:"9.3",t:"neden",q:"<ol class='onc'><li>I. Delta hata ayıklama farklı dillerdeki programlara uygulanabilir.</li><li>II. Algoritma hedef yazılımı kara kutu olarak görür.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:0,e:"Koda bakmadığı için dil fark etmez, sadece test sonucu gerekir."},
+{w:9,k:"9.4",q:"“FAIL veren bir kümeyi içeren daha büyük küme PASS veremez.” Bu hangi varsayımdır?",o:["Monotonluk","Tutarlılık","Belirsizlik olmaması","1-minimallik"],a:0,e:"Büyütünce hata kaybolmaz."},
+{w:9,k:"9.4",q:"“Her alt küme kesin bir sonuç verir, UNRESOLVED çıkmaz.” Bu hangi varsayımdır?",o:["Tutarlılık","Monotonluk","Belirsizlik olmaması","Küresel minimum"],a:0,e:"test(c) ≠ UNRESOLVED."},
+{w:9,k:"9.4",t:"kod",q:"c₁ ve c₂ ayrı ayrı FAIL veriyor ama ortak kısımları PASS veriyor. Hangi varsayım bozulmuştur?",o:["Belirsizlik olmaması","Monotonluk","Tutarlılık","1-minimallik koşulu"],a:0,e:"Başarısızlığın birden fazla sebebi var demektir."},
+{w:9,k:"9.4",t:"farkli",q:"Hangisi üç kuramsal varsayımdan biri değildir?",o:["Kapsayıcılık","Monotonluk","Tutarlılık","Belirsizlik olmaması"],a:0,e:"Üçlü: monotonluk, belirsizlik olmaması, tutarlılık."},
+{w:9,k:"9.4",t:"dy",q:"Varsayımlardan biri tutmazsa ddmin hiç çalışmaz.",o:["Doğru","Yanlış"],a:1,e:"Yine çalışır; daha çok test harcar ve sonuç en küçük olmayabilir."},
+{w:9,k:"9.4",t:"sen",q:"Girdiye bir satır daha ekleyince çökme kayboluyor. Hangi varsayım bozulmuştur?",o:["Monotonluk","Tutarlılık","Belirsizlik olmaması","Korunum"],a:0,e:"FAIL veren kümeyi büyütmek PASS verdi."},
+{w:9,k:"9.4",t:"neden",q:"<ol class='onc'><li>I. Küçültülen C dosyalarında tutarlılık varsayımı sık bozulur.</li><li>II. Monotonlukta FAIL veren bir küme büyütülünce PASS veremez.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:1,e:"İkisi de doğru ama birincinin nedeni, rastgele kesilen kodun derlenmeyip UNRESOLVED vermesidir."},
+{w:9,k:"9.5",t:"es",q:"ddmin’in dört kuralının doğru sırası hangisidir?",o:["Alt küme, tümleyen, incelik artırma, bitirme","Tümleyen, alt küme, bitirme, incelik artırma","İncelik artırma, alt küme, tümleyen, bitirme","Alt küme, incelik artırma, tümleyen, bitirme"],a:0,e:"Önce parçayı, sonra parçasızı dene; olmazsa daha ince böl."},
+{w:9,k:"9.5",q:"ddmin’de “tümleyene indirgeme” ne demektir?",o:["Bir parçayı atıp kalanla devam etmek","Tek bir parçayı tutup diğerlerini atmak","Parça sayısını iki katına çıkarmak","Bütün parçaları yeniden birleştirmek"],a:0,e:"Kural 2: parçasız hâl hâlâ FAIL veriyorsa parça gereksizdir."},
+{w:9,k:"9.5",t:"sen",q:"ddmin n = 2 iken parçaların hiçbiri FAIL vermedi. Kümede 8 eleman var. Sonraki adım nedir?",o:["Kümeyi 4 parçaya bölmek","Algoritmayı bitirmek","Kümeyi 16 parçaya bölmek","İlk parçayı silip atmak"],a:0,e:"Kural 3: incelik iki katına çıkar, n = 4."},
+{w:9,k:"9.5",t:"sen",q:"ddmin kümeyi ikiye böldü ve ilk yarı tek başına FAIL verdi. Hangi kural uygulanır?",o:["Alt kümeye indirgeme","Tümleyene indirgeme","İnceliği artırma","Bitirme"],a:0,e:"Kural 1: sadece o yarı tutulur, n = 2 ile yeniden başlanır."},
+{w:9,k:"9.5",t:"dy",q:"ddmin, parçalar tek elemana indiğinde ve hiçbiri atılamadığında durur.",o:["Doğru","Yanlış"],a:0,e:"Kural 4: bitirme."},
+{w:9,k:"9.5",t:"bos",q:"“Kural 1 bir parçayı ____, Kural 2 bir parçayı ____.” Boşluklara ne gelmelidir?",o:["tutar / atar","atar / tutar","böler / birleştirir","derler / çalıştırır"],a:0,e:"Alt küme: sadece o kalsın. Tümleyen: o çıksın, gerisi kalsın."},
+{w:9,k:"9.5",t:"duzelt",q:"Bir öğrenci şöyle yazmış: “Hiçbir parça ve tümleyen FAIL vermezse ddmin hemen biter.” Hatası nedir?",o:["Daha ince bölünebiliyorsa önce bölünür","Bu durumda küme iki katına büyütülür","Bu durumda ilk parça rastgele silinir","Bu durumda bütün testler baştan yazılır"],a:0,e:"Bitirme ancak parçalar tek elemana inince uygulanır."},
+{w:9,k:"9.6",q:"ddmin’in en kötü durumdaki test sayısı hangi mertebededir?",o:["O(n²)","O(n log n)","O(2ⁿ)","O(n³)"],a:0,e:"Her turda sadece tek eleman atılabildiği durumdur."},
+{w:9,k:"9.6",q:"1-minimal ne demektir?",o:["Herhangi tek eleman çıkınca başarısızlık kaybolur","Başarısızlık üreten kümeler içinde en küçüğüdür","Kümede tam olarak bir tane eleman kalmıştır","Başarısızlık yalnızca bir kez gözlenmiştir"],a:0,e:"En küçük olma iddiası yoktur; o küresel minimumdur."},
+{w:9,k:"9.6",t:"kod",q:"Program girdide “a ve b birlikte” ya da “d” varsa çöküyor. ddmin <code>abcd</code> için <code>ab</code> buldu. Küresel minimum nedir?",o:["d","ab","abd","c"],a:0,e:"Tek harfle çöküyor; ab 1-minimaldir ama en küçük değildir."},
+{w:9,k:"9.6",t:"dy",q:"ddmin’in bulduğu sonuç her zaman mümkün olan en küçük girdidir.",o:["Doğru","Yanlış"],a:1,e:"Garanti edilen 1-minimaldir, küresel minimum değil."},
+{w:9,k:"9.6",t:"neden",q:"<ol class='onc'><li>I. ddmin küresel minimumu garanti etmez.</li><li>II. Küresel minimumu bulmak için 2ⁿ alt kümenin denenmesi gerekebilir.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:0,e:"Bu maliyet yüzünden ddmin 1-minimal ile yetinir."},
+{w:9,k:"9.6",t:"es",q:"Durum – karmaşıklık eşleştirmelerinden hangisi doğrudur?",o:["En iyi durum – O(n log n)","En iyi durum – O(n²)","En kötü durum – O(n log n)","En kötü durum – O(n)"],a:0,e:"En iyi O(n log n), en kötü O(n²)."},
+{w:9,k:"9.6",t:"kod",q:"c* = {x, y, z} FAIL veriyor. {x, y}, {x, z} ve {y, z} PASS veriyor. c* için ne söylenir?",o:["1-minimaldir","Küresel minimumdur","Belirsizdir","İndirgenebilir"],a:0,e:"Tek eleman çıkınca kayboluyor. Başka yerde daha küçüğü olup olmadığını bilemeyiz."},
+{w:9,k:"9.7",t:"kod",q:"Ayrıştırıcı girdide hem b hem 3 varsa çöküyor. <code>a1b2c3d4</code> için ddmin’in sonucu nedir?",o:["b3","b2c3","bc3","a1b2"],a:0,e:"İkisi de gerekli, başka hiçbir karakter gerekli değil."},
+{w:9,k:"9.7",t:"kod",q:"Ayrıştırıcı hem b hem 3 varsa çöküyor. <code>a1b2</code> ve <code>c3d4</code> yarıları ne sonuç verir?",o:["İkisi de PASS","İkisi de FAIL","PASS ve FAIL","FAIL ve PASS"],a:0,e:"b ilk yarıda, 3 ikinci yarıda; hiçbir yarı ikisini birden içermez."},
+{w:9,k:"9.7",t:"kod",q:"Ayrıştırıcı hem b hem 3 varsa çöküyor. n = 4 iken <code>a1b2c3d4</code> girdisinden ilk atılan parça hangisidir?",o:["a1","b2","c3","d4"],a:0,e:"a1’siz kalan b2c3d4 hâlâ FAIL verir (Kural 2)."},
+{w:9,k:"9.7",t:"es",q:"Ayrıştırıcı hem b hem 3 varsa çöküyor. Girdinin küçülme sırası hangisidir?",o:["b2c3d4 → b2c3 → bc3 → b3","c3d4 → b2c3 → c3 → b3","a1b2 → b2 → b → b3","b2c3d4 → c3d4 → d4 → b3"],a:0,e:"Sırayla a1, d4, 2 ve c atılır."},
+{w:9,k:"9.7",t:"sen",q:"Ayrıştırıcı bu sefer sadece <code>c</code> karakteri yüzünden çöksün. <code>a1b2c3d4</code> için ilk turda hangi kural uygulanır?",o:["Alt kümeye indirgeme","İnceliği iki kat artırma","Algoritmayı bitirme","Yeni girdi üretme"],a:0,e:"c3d4 yarısı tek başına FAIL verir, Kural 1 onu tutar."},
+{w:9,k:"9.7",t:"dy",q:"<code>b3</code> sonucundan b silinince girdi PASS veriyorsa ve 3 silinince de PASS veriyorsa sonuç 1-minimaldir.",o:["Doğru","Yanlış"],a:0,e:"Atılabilecek tek bir karakter kalmamıştır."},
+{w:9,k:"9.8",q:"<code>git bisect</code> hangi arama yöntemini kullanır?",o:["İkili arama","Genişlik öncelikli arama","Genetik algoritma","Alt küme denemesi"],a:0,e:"Sıralı commit geçmişini her adımda ikiye böler."},
+{w:9,k:"9.8",t:"kod",q:"1024 commit arasında ilk bozuk commit’i <code>git bisect</code> ile bulmak yaklaşık kaç test ister?",o:["10","32","512","1024"],a:0,e:"log₂ 1024 = 10."},
+{w:9,k:"9.8",t:"sen",q:"Bir commit 40 dosyayı değiştiriyor ve hata bu commit’te başlıyor. Suçlu satırları bulmak için sıradaki uygun araç hangisidir?",o:["Delta hata ayıklama","Bir kez daha git bisect","Kabul testi","Maymun testi"],a:0,e:"bisect commit’i bulur, delta commit’in içini ayırır."},
+{w:9,k:"9.8",t:"sen",q:"İki değişiklik tek başına sorunsuz, birlikte uygulanınca program çöküyor. Bu ikiliyi ayırabilen yöntem hangisidir?",o:["Delta hata ayıklama","git bisect","Karar tablosu testi","Tip çıkarımı"],a:0,e:"Değişiklik kümeleri denendiği için birlikte bozan grup bulunur."},
+{w:9,k:"9.8",t:"es",q:"Kriter – yöntem eşleştirmelerinden hangisi doğrudur?",o:["Sıralı geçmişte arama – git bisect","Sırasız değişiklik kümesi – git bisect","İlk bozuk commit – delta hata ayıklama","log₂ n test – delta hata ayıklama"],a:0,e:"Delta sırasız kümede çalışır ve en küçük suçlu kümeyi verir."},
+{w:9,k:"9.8",t:"dy",q:"<code>git bisect</code> derlenmeyen bir sürüme rastlarsa o sürüm atlanabilir.",o:["Doğru","Yanlış"],a:0,e:"<code>git bisect skip</code> kullanılır; delta’da karşılığı UNRESOLVED’dır."},
+{w:9,k:"9.8",t:"neden",q:"<ol class='onc'><li>I. <code>git bisect</code> az sayıda testle sonuca ulaşır.</li><li>II. <code>git bisect</code> sırasız değişiklik kümeleri üzerinde çalışır.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:2,e:"I doğru: log₂ n test. II yanlış: sıralı commit geçmişinde çalışır."},
+{w:9,k:"9.9",q:"HDD’nin klasik ddmin’den temel farkı nedir?",o:["Girdiyi sözdizim ağacı olarak ele alır","Girdiyi rastgele karakter dizisi sayar","Girdiyi hiç bölmeden tek seferde dener","Girdiyi küçültmek yerine büyütür"],a:0,e:"Ağacın her katında ddmin uygular."},
+{w:9,k:"9.9",t:"neden",q:"<ol class='onc'><li>I. HDD’de UNRESOLVED oranı klasik ddmin’den düşüktür.</li><li>II. HDD, girdinin dilbilgisini bilmeden çalışır.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:2,e:"II yanlış: HDD sözdizim ağacı kurmak için dilbilgisine ihtiyaç duyar; oran da bu sayede düşer."},
+{w:9,k:"9.9",t:"es",q:"Yöntem – özellik eşleştirmelerinden hangisi doğrudur?",o:["Klasik ddmin – dilbilgisi gerekmez","HDD – dilbilgisi gerekmez","Klasik ddmin – girdiyi ağaç olarak görür","HDD – girdiyi düz satır listesi görür"],a:0,e:"HDD ağaç kurmak için dilbilgisine ihtiyaç duyar."},
+{w:9,k:"9.9",t:"sen",q:"Bir derleyici 3000 satırlık C dosyasında çöküyor ve hata bildirmek için küçük bir örnek gerekiyor. En uygun araç hangisidir?",o:["C-Reduce","git bisect","EvoSuite","Tarantula"],a:0,e:"C ve C++ kodu için özel indirgeyicidir."},
+{w:9,k:"9.9",q:"C-Reduce’un sadece silen araçlardan farkı nedir?",o:["Kodu anlamlı biçimde dönüştürebilir","Kodu yalnızca satır satır silebilir","Kodu çalıştırmadan tip çıkarımı yapar","Kodu sembolik değerlerle çalıştırır"],a:0,e:"Örneğin fonksiyonu satır içine alır, tipi basitleştirir."},
+{w:9,k:"9.9",t:"dy",q:"Düz bir log dosyasını küçültmek için HDD şarttır.",o:["Doğru","Yanlış"],a:1,e:"Ağaç yapısı olmayan düz metinde klasik ddmin yeterlidir."},
+{w:9,k:"9.9",t:"farkli",q:"Hangisi HDD için uygun bir girdi değildir?",o:["Yapısı olmayan düz metin","XML yapılandırma dosyası","Java kaynak kodu dosyası","HTML sayfası"],a:0,e:"HDD ağaç yapısından yararlanır."},
+{w:9,k:"9.10",t:"kod",q:"<code>if (hash(x) == 0x3F2A)</code> satırı klasik sembolik yürütmeyi hangi engele takar?",o:["Karmaşık ifadeler","Bellek belirsizliği","Yol patlaması","Çevre etkileşimi"],a:0,e:"Çözücü hash fonksiyonunu tersine çeviremez."},
+{w:9,k:"9.10",t:"kod",q:"<code>dizi[i] = 5</code> satırında i sembolik. Hangi engel ortaya çıkar?",o:["Bellek belirsizliği","Yol patlaması","Harici kütüphane","Doğrusal olmayan aritmetik"],a:0,e:"Hangi hücrenin değiştiği bilinmez."},
+{w:9,k:"9.10",t:"kod",q:"Birbirinden bağımsız 10 tane <code>if</code> içeren bir fonksiyonda en fazla kaç yol vardır?",o:["1024","20","100","10"],a:0,e:"2¹⁰ = 1024: yol patlaması."},
+{w:9,k:"9.10",t:"farkli",q:"Hangisi klasik sembolik yürütmenin dört büyük engelinden biri değildir?",o:["Test verisinin fazla küçük olması","Harici kütüphane ve çevre etkileşimi","İşaretçi ve bellek belirsizliği","Doğrusal olmayan aritmetik ifadeler"],a:0,e:"Dördüncüsü yol patlamasıdır."},
+{w:9,k:"9.10",t:"sen",q:"Program internetten gelen yanıta göre dallanıyor ve sembolik araç burada tıkanıyor. Hangi engeldir?",o:["Çevre etkileşimi","Yol patlaması","Bellek belirsizliği","Karmaşık aritmetik"],a:0,e:"Ağ, dosya ve kapalı kütüphaneler sembolik takip edilemez."},
+{w:9,k:"9.10",t:"dy",q:"Yol patlaması sorunu DSE kullanıldığında da sürer.",o:["Doğru","Yanlış"],a:0,e:"DSE diğer üç engeli hafifletir; yol patlaması arama stratejileriyle yönetilir."},
+{w:9,k:"9.10",t:"neden",q:"<ol class='onc'><li>I. Büyük programlarda bütün yollar sembolik olarak eksiksiz gezilebilir.</li><li>II. Her dallanma yol sayısını yaklaşık iki katına çıkarır.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:3,e:"I yanlış: n dal için 2ⁿ yol oluşur."},
+{w:9,k:"9.11",t:"es",q:"DSE döngüsünün doğru sırası hangisidir?",o:["Somut girdi, yürütme ve izleme, tersleme, çözme","Tersleme, somut girdi, çözme, yürütme ve izleme","Çözme, tersleme, yürütme ve izleme, somut girdi","Somut girdi, çözme, yürütme ve izleme, tersleme"],a:0,e:"Sonra yeni girdiyle başa dönülür."},
+{w:9,k:"9.11",q:"DSE’de tersleme (negation) adımının amacı nedir?",o:["Programı gidilmemiş bir yola yönlendirmek","Programdaki hatalı satırı bulup silmek","Girdiyi en küçük hâline kadar indirmek","Test sonucunu PASS’a çevirmek"],a:0,e:"Bir dal koşulunun tersi alınır ve yeni girdi aranır."},
+{w:9,k:"9.11",t:"kod",q:"x = 22, y = 7 ile çalışan programda <code>z = 2 * y; if (z == x)</code> koşulu yanlış çıktı. DSE sırada hangi kısıtı çözer?",o:["2y = x","2y ≠ x","y = 2x","2y &gt; x"],a:0,e:"Geçilen koşul 2y ≠ x idi, tersi alınır."},
+{w:9,k:"9.11",t:"kod",q:"<code>2y = x ∧ x &gt; y + 10</code> kısıtını hangi girdi sağlar?",o:["x = 30, y = 15","x = 2, y = 1","x = 22, y = 7","x = 15, y = 30"],a:0,e:"30 = 30 ve 30 &gt; 25."},
+{w:9,k:"9.11",t:"neden",q:"<ol class='onc'><li>I. DSE, çözücünün çözemediği ifadelerde takılmadan ilerleyebilir.</li><li>II. DSE programı somut değerlerle de çalıştırdığı için ifadenin yerine gerçek değeri koyabilir.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:0,e:"Concolic = Concrete + Symbolic."},
+{w:9,k:"9.11",t:"bos",q:"“DSE’de terslenen yol koşulu ____ verilir ve ____ elde edilir.” Boşluklara ne gelmelidir?",o:["SMT çözücüye / yeni girdi","derleyiciye / yeni program","kullanıcıya / hata raporu","git’e / ilk bozuk commit"],a:0,e:"4. ve 5. adımlar."},
+{w:9,k:"9.11",t:"dy",q:"DSE ilk turda programı somut bir girdiyle çalıştırır.",o:["Doğru","Yanlış"],a:0,e:"1. adım başlangıç somut girdisidir."},
+{w:9,k:"9.11",t:"farkli",q:"Hangisi DSE döngüsünün bir adımı değildir?",o:["Tümleyene indirgeme","Dallanma seçimi","Kısıt çözme","Eşzamanlı yürütme"],a:0,e:"Tümleyene indirgeme ddmin’in kuralıdır."},
+{w:9,k:"9.12",q:"Bir yolu sonuna kadar izleyip son daldan geri dönen strateji hangisidir?",o:["DFS","BFS","Kapsama odaklı","İkili arama"],a:0,e:"Derinlik öncelikli arama."},
+{w:9,k:"9.12",q:"KLEE’nin kullandığı kapsama odaklı arama hangi yolu seçer?",o:["Yeni kod satırına götürme ihtimali yüksek olanı","Şimdiye kadar en çok kez gezilmiş olan yolu","Kaynak dosyada en üst satırda yazılı olanı","Çözücünün daha önce hiç çözemediği bir yolu"],a:0,e:"Amaç kapsamı hızlı artırmaktır."},
+{w:9,k:"9.12",t:"sen",q:"Bir araç, sonsuza kadar açılabilen bir döngünün içinde hep daha derine iniyor ve başka dallara geçemiyor. Hangi stratejiyi kullanıyor olabilir?",o:["DFS","BFS","Kapsama odaklı","git bisect"],a:0,e:"DFS’nin eksisi döngüde takılmaktır."},
+{w:9,k:"9.12",t:"es",q:"Strateji – zayıf yön eşleştirmelerinden hangisi doğrudur?",o:["BFS – derindeki hataya geç ulaşır","DFS – çok fazla bellek ister","BFS – döngüde takılıp kalır","DFS – baştaki bütün dalları gezer"],a:0,e:"BFS yayılır, bu yüzden derine geç iner ve çok bellek ister."},
+{w:9,k:"9.12",t:"dy",q:"Kapsama odaklı arama, bütün yolların gezileceğini garanti eder.",o:["Doğru","Yanlış"],a:1,e:"Sezgiseldir; sadece hangi yolun önce denenmesi gerektiğini seçer."},
+{w:9,k:"9.12",t:"neden",q:"<ol class='onc'><li>I. DSE’de bir yol arama stratejisi seçmek gerekir.</li><li>II. DFS, bir yolu sonuna kadar izleyip son daldan geri döner.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:1,e:"İkisi de doğru ama strateji seçmenin nedeni, yolların hepsinin gezilemeyecek kadar çok olmasıdır."},
+{w:9,k:"9.13",t:"es",q:"Başlık – teknik eşleştirmelerinden hangisi doğrudur?",o:["Kara kutu – delta hata ayıklama","Beyaz kutu – delta hata ayıklama","Kara kutu – DSE","Başarısız girdi şart – DSE"],a:0,e:"DSE koda bakar, delta sadece test sonucuna bakar."},
+{w:9,k:"9.13",q:"İki teknik birlikte nasıl kullanılır?",o:["DSE’nin bulduğu girdiyi delta küçültür","Delta’nın küçülttüğü kodu DSE derler","DSE’nin düzelttiği hatayı delta siler","Delta’nın bulduğu yolu DSE atlar"],a:0,e:"DSE bulur, Delta küçültür, geliştirici düzeltir."},
+{w:9,k:"9.13",t:"farkli",q:"Hangisi diğerlerinden farklı olarak DSE ailesine ait bir araçtır?",o:["DART","C-Reduce","HDD","ddmin"],a:0,e:"DART, CUTE, KLEE ve Pex DSE tarafındadır."},
+{w:9,k:"9.13",t:"es",q:"Karmaşıklık – teknik eşleştirmelerinden hangisi doğrudur?",o:["Üstel yol sayısı – DSE","Üstel yol sayısı – ddmin","En kötü O(n²) test – DSE","log₂ n test – DSE"],a:0,e:"ddmin’de en kötü durum O(n²) testtir."},
+{w:9,k:"9.13",t:"on",q:"Delta hata ayıklama için hangileri doğrudur?<ol class='onc'><li>I. Kaynak koda erişmesi gerekmez.</li><li>II. Hata ayıklama ve bakım aşamasında kullanılır.</li><li>III. En kötü durumda O(n²) test harcar.</li></ol>",o:["I, II ve III","Yalnız II","I ve II","II ve III"],a:0,e:"Üçü de doğru; SMT çözücüye ihtiyaç duyan taraf DSE’dir."},
+{w:9,k:"9.13",t:"dy",q:"DSE’nin bulduğu hata genellikle yanlış alarmdır.",o:["Doğru","Yanlış"],a:1,e:"Girdi somut olarak çalıştırıldığı için bulunan hata gerçektir."},
+{w:9,k:"9.13",t:"sen",q:"Elinizde hiç başarısız test yok ve programda gizli hata olup olmadığını araştırıyorsunuz. Hangisiyle başlanır?",o:["DSE","Delta hata ayıklama","C-Reduce","git bisect"],a:0,e:"Diğer üçü başarısız bir durumdan yola çıkar."},
+{w:9,k:"9.13",t:"neden",q:"<ol class='onc'><li>I. DSE beyaz kutu bir tekniktir.</li><li>II. DSE’nin en büyük zorluğu yol patlamasıdır.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:1,e:"İkisi de doğru ama beyaz kutu olmasının nedeni koddaki dalları izlemesidir."},
+{w:9,k:"9.14",q:"Test edilebilirlik (testability) neyi anlatır?",o:["Kodun ne kadar kolay test edilebildiğini","Kodun kaç farklı dilde yazıldığını","Test ekibinde kaç kişinin çalıştığını","Bir testin kaç saniyede bittiğini"],a:0,e:"Büyük ölçüde tasarımla belirlenir."},
+{w:9,k:"9.14",t:"kod",q:"Hangisi bu fonksiyonu daha kolay test edilir yapar?<pre>boolean indirimVar() {\n    return new Date().getHours() &lt; 12;\n}</pre>",o:["Saati parametre olarak almak","Fonksiyonu daha uzun yazmak","Saati iki kez okumak","Fonksiyonun adını değiştirmek"],a:0,e:"Saat dışarıdan verilince her durum istenildiği an denenir."},
+{w:9,k:"9.14",t:"sen",q:"Bir sınıf veritabanına doğrudan bağlandığı için birim testi yapılamıyor. En uygun tasarım değişikliği hangisidir?",o:["Veritabanını dışarıdan bağımlılık olarak vermek","Birim testlerini tamamen kaldırmak","Sınıfa ikinci bir veritabanı bağlantısı eklemek","Bütün kodu tek bir sınıfta toplamak"],a:0,e:"Böylece testte sahte (mock) veritabanı kullanılabilir."},
+{w:9,k:"9.14",t:"neden",q:"<ol class='onc'><li>I. Gevşek bağlı modüllerde hatayı yalıtmak daha kolaydır.</li><li>II. Gevşek bağlı modüller tek başına test edilebilir.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:0,e:"Diğer modüller işe karışmadığı için hatanın yeri daralır."},
+{w:9,k:"9.14",t:"dy",q:"Yazılım tasarımı, otomatik test araçlarının başarısını etkilemez.",o:["Doğru","Yanlış"],a:1,e:"Kötü tasarım yol sayısını artırır ve hatayı yalıtmayı zorlaştırır."},
+{w:9,k:"9.14",t:"farkli",q:"Hangisi test edilebilirliği artıran bir tasarım kararı değildir?",o:["Global değişkenleri çoğaltmak","Modülleri gevşek bağlamak","Her modüle tek iş vermek","Sonucu dışarıdan gözlenebilir yapmak"],a:0,e:"Global durum, testlerin birbirini etkilemesine yol açar."}
 ];
 
 /* ===================== KARTLAR ===================== */
@@ -1554,16 +2137,50 @@ const CARDS = [
 [7,"Kapsama kısıtı","A ⊆ B; kısıt grafında sabit noktaya kadar yayılır."],
 [7,"Kontrol akış analizi (0-CFA)","Her çağrı noktasında çağrılabilecek fonksiyonları bulur; çağrı grafı."],
 [7,"Kısıt tabanlı test","Yol kısıtını çözücüye ver, test girdisini al."],
-[8,"Eşdeğerlik bölümleme","Girdileri aynı davranan sınıflara böl, her sınıftan bir temsilci dene."],
-[8,"Sınır değer analizi","Min, max ve komşuları: 17-18-19 … 64-65-66."],
-[8,"Karar tablosu","Koşul kombinasyonları; her sütun bir test. n koşul → 2ⁿ kural."],
-[8,"Durum geçiş testi","Durum + olay → yeni durum; geçersiz geçişler de denenir."],
-[8,"Dal kapsamı","Çalışan dal / toplam dal. %100 dal → %100 ifade."],
-[8,"Tekrar testi / Regresyon","Düzeldi mi? / Başka yeri bozdu mu?"],
-[8,"Test case alanları","ID, ön koşul, adımlar, veri, beklenen, gerçekleşen, durum."],
-[8,"Hata yaşam döngüsü","New → Assigned → Open → Fixed → Retest → Closed (ya da Reopened)."],
-[8,"Severity / Priority","Ne kadar kötü? / Ne kadar acil?"],
-[8,"Risk temelli test","Risk = olasılık × etki; önce en riskli yer."]
+[20,"Eşdeğerlik bölümleme","Girdileri aynı davranan sınıflara böl, her sınıftan bir temsilci dene."],
+[20,"Sınır değer analizi","Min, max ve komşuları: 17-18-19 … 64-65-66."],
+[20,"Karar tablosu","Koşul kombinasyonları; her sütun bir test. n koşul → 2ⁿ kural."],
+[20,"Durum geçiş testi","Durum + olay → yeni durum; geçersiz geçişler de denenir."],
+[20,"Dal kapsamı","Çalışan dal / toplam dal. %100 dal → %100 ifade."],
+[20,"Tekrar testi / Regresyon","Düzeldi mi? / Başka yeri bozdu mu?"],
+[20,"Test case alanları","ID, ön koşul, adımlar, veri, beklenen, gerçekleşen, durum."],
+[20,"Hata yaşam döngüsü","New → Assigned → Open → Fixed → Retest → Closed (ya da Reopened)."],
+[20,"Severity / Priority","Ne kadar kötü? / Ne kadar acil?"],
+[20,"Risk temelli test","Risk = olasılık × etki; önce en riskli yer."],
+[8,"Tip sistemi / İstatistiksel hata ayıklama","Biri hatayı çalışmadan önce engeller, diğeri kalan hatanın yerini çalıştırma verisinden tahmin eder."],
+[8,"Dört sınıflandırma ekseni","Denetim zamanı (statik–dinamik), örtük dönüşüm (güçlü–zayıf), eşdeğerlik (nominal–yapısal), yazım (açık–çıkarımlı)."],
+[8,"Güçlü / zayıf tipleme","Python: \"3\" + 4 → TypeError. JavaScript: \"3\" * 4 → 12."],
+[8,"Nominal / yapısal tipleme","Nominal tipin adına bakar (Java), yapısal şekline bakar (TypeScript)."],
+[8,"İhtiyatlı denetim","Statik denetim emin olamadığını reddeder; bazı doğru programlar da geri çevrilir."],
+[8,"İlerleme (Progress)","İyi tiplenmiş kapalı ifade ya bir değerdir ya da bir adım hesaplanabilir."],
+[8,"Korunum (Preservation)","T tipindeki ifade bir adım hesaplanınca sonuç yine T tipindedir."],
+[8,"Polimorfizmin üç türü","Parametrik (List&lt;T&gt;), alt tip (Sekil s = new Daire()), geçici / ad hoc (aşırı yükleme)."],
+[8,"Kovaryant / kontravaryant / değişmez","Aynı yön, okuma / ters yön, yazma / ilişki yok, hem okuma hem yazma."],
+[8,"PECS","Producer Extends, Consumer Super."],
+[8,"Fonksiyon alt tiplemesi","Parametre kontravaryant, dönüş kovaryant."],
+[8,"Tip çıkarımı","Tip değişkeni ver, eşitlik çıkar, birleştir. f (f x) → (b → b) → b → b."],
+[8,"Tükenmişlik denetimi","Derleyici, enum’un bütün durumlarının ele alındığını kontrol eder."],
+[8,"Kusur / hatalı durum / arıza","Koddaki yanlış satır / çalışırken bozulan iç durum / dışarıdan görülen bozulma."],
+[8,"Tarantula","(ef/F) ÷ (ef/F + ep/P). 1’e yakın olan şüphelidir."],
+[8,"Increase(P)","Failure(P) − Context(P). Pozitifse yüklem kalma ihtimalini artırıyordur."],
+[8,"EXAM / Top-k","EXAM = n / N, küçük olsun. Top-k: kusurun ilk k sırada çıkma oranı, büyük olsun."],
+[8,"Tesadüfi doğruluk","Kusurlu satır çalışır ama test geçer; şüphe değeri düşer."],
+[9,"DSE ve Delta","DSE hatayı bulur, Delta hatanın girdisini küçültür."],
+[9,"Mozilla örneği","896 satırlık HTML tek bir &lt;SELECT&gt; etiketine kadar indirildi (Zeller, 2002)."],
+[9,"PASS / FAIL / UNRESOLVED","Hata oluşmadı / hata yine oluştu / sonuç belirsiz (ör. derlenmedi)."],
+[9,"c ve c*","Orijinal küme ve hâlâ FAIL veren indirgenmiş küme."],
+[9,"Üç kuramsal varsayım","Monotonluk, belirsizlik olmaması, tutarlılık."],
+[9,"ddmin’in dört kuralı","Alt kümeye indirge, tümleyene indirge, inceliği artır, bitir."],
+[9,"ddmin karmaşıklığı","En iyi O(n log n), en kötü O(n²)."],
+[9,"1-minimal","Herhangi tek elemanı çıkarınca başarısızlık kaybolur. Küresel minimum demek değildir."],
+[9,"git bisect","Sıralı commit geçmişinde ikili arama; ilk bozuk commit’i log₂ n testle bulur."],
+[9,"HDD","Hiyerarşik delta hata ayıklama: ddmin’i sözdizim ağacının her katında uygular."],
+[9,"C-Reduce","C/C++ için indirgeyici; silmenin yanında kodu dönüştürür."],
+[9,"Klasik sembolik yürütmenin 4 engeli","Harici kütüphane ve çevre, doğrusal olmayan aritmetik, işaretçi ve bellek belirsizliği, yol patlaması."],
+[9,"DSE döngüsü","Somut girdi → concolic yürütme → tersleme → SMT çözme → yeni girdi."],
+[9,"Tersleme (Negation)","Geçilen bir dal koşulunun tersini alıp gidilmemiş yola zorlamak."],
+[9,"DFS / BFS / Kapsama odaklı","Derine dalar / genişliğe yayılır / yeni kod satırı kovalar (KLEE)."],
+[9,"Test edilebilirlik","Kodun ne kadar kolay test edildiği; gevşek bağlılık ve dışarıdan verilen bağımlılık artırır."]
 ];
 
 /* ===================== YARDIMCILAR ===================== */
@@ -1674,6 +2291,13 @@ const topicsOf = id => (WEEKS.find(w=>w.id===id)||{topics:[]}).topics.map(t=>t.n
 const TOPIC_Q = {}; QS.forEach(q=>{ TOPIC_Q[q.k] = (TOPIC_Q[q.k]||0) + 1; });
 const TOPIC_T = {}; WEEKS.forEach(w=>w.topics.forEach(t=>{ TOPIC_T[t.no] = t.t; }));
 const quizState = { sel:new Set(), count:20, type:"all", list:[], i:0, answers:[], open:new Set() };
+/* 8. ve 9. hafta eklenince: Ek bölümünün en iyi puanı 8'den 20'ye taşınır, "hepsi" seçiliyse yeni konular da seçilir (bir kez). */
+(function(){ if(store.get("yt-ver", 0)>=2) return;
+  const best = store.get("yt-best", {}); if(best["8"]!=null){ best["20"] = best["8"]; delete best["8"]; } store.set("yt-best", best);
+  const sel = store.get("yt-sel", null), old = ALL_TOPICS.filter(x=>!/^[89]\./.test(x));
+  if(Array.isArray(sel) && old.every(x=>sel.includes(x))) store.set("yt-sel", ALL_TOPICS);
+  store.set("yt-ver", 2);
+})();
 (function(){ const saved = store.get("yt-sel", null); const ok = Array.isArray(saved) ? saved.filter(x=>ALL_TOPICS.includes(x)) : []; quizState.sel = new Set(ok.length ? ok : ALL_TOPICS); })();
 function setSel(arr){ quizState.sel = new Set(arr); store.set("yt-sel",[...quizState.sel]); }
 const LET = ["A","B","C","D"];
@@ -1822,7 +2446,7 @@ function renderResult(){
       ${byWeek.map(b=>`${b.p===b.t?'<span class="p">PASS</span>':'<span class="f">FAIL</span>'}&nbsp; ${wl(b.w)}&nbsp; <span class="m">${b.p}/${b.t}</span>`).join("<br>")}<br><br>
       Tests: <span class="p">${pass} passed</span>, <span class="f">${fail} failed</span>, ${done} total
     </div>
-    ${weak.length?`<div class="field"><span class="fl">Tekrar etmen gereken konular · dokununca sadece o konunun testi açılır</span><div class="chips" id="weak">${weak.map(k=>{const w=k[0]==="E"?8:+k.split(".")[0];return `<button class="chip tchip" data-tq="${k}" style="${wc(w)}"><b>${k}</b> ${TOPIC_T[k]||""}<small>${weakMap[k]} yanlış</small></button>`;}).join("")}</div></div>`:""}
+    ${weak.length?`<div class="field"><span class="fl">Tekrar etmen gereken konular · dokununca sadece o konunun testi açılır</span><div class="chips" id="weak">${weak.map(k=>{const w=(WEEKS.find(x=>x.topics.some(t=>t.no===k))||{}).id;return `<button class="chip tchip" data-tq="${k}" style="${wc(w)}"><b>${k}</b> ${TOPIC_T[k]||""}<small>${weakMap[k]} yanlış</small></button>`;}).join("")}</div></div>`:""}
     <div class="row" style="margin-top:18px">
       ${wrong.length?`<button class="btn primary" id="retry">${icon("redo")}Yanlışları tekrar çöz</button>`:""}
       <button class="btn${wrong.length?"":" primary"}" id="again">${icon("play")}Yeni sınav</button>
@@ -2005,7 +2629,67 @@ const CHEATS = [
       <li><b>Analiz vs Test Kısıtı:</b> Analizde kısıt <b>bütün programı</b> özetler; Sembolik/SMT testinde kısıt <b>tek bir yolu</b> tarif eder ve çözümü <b>test girdisidir</b>.</li>
     </ul>
   `},
-  {w:8, tag:"Ek · ISTQB Özeti", title:"Sınır Değer · Kapsam Hesabı · Severity vs Priority", body:`
+  {w:8, tag:"Hafta 8 · Tip Sistemleri", title:"4 Eksen · Tip Güvenliği · Polimorfizm · Varyans", body:`
+    <table class="mini-tbl">
+      <tr><th>Eksen</th><th>Uçlar</th><th>Örnek</th></tr>
+      <tr><td><b>Denetim zamanı</b></td><td>Statik – Dinamik</td><td>Java – Python</td></tr>
+      <tr><td><b>Örtük dönüşüm</b></td><td>Güçlü – Zayıf</td><td><code>"3"+4</code> TypeError – <code>"3"*4</code> = 12 (JS)</td></tr>
+      <tr><td><b>Tip eşdeğerliği</b></td><td>Nominal (ad) – Yapısal (şekil)</td><td>Java – TypeScript</td></tr>
+      <tr><td><b>Yazım</b></td><td>Açık – Çıkarımlı</td><td><code>int x</code> – <code>var x</code></td></tr>
+    </table>
+    <ul>
+      <li><b>Tip Güvenliği = İlerleme + Korunum.</b> İlerleme: takılmaz. Korunum: adımda tip değişmez.</li>
+      <li><b>Statik denetim ihtiyatlıdır:</b> Emin olamazsa reddeder, bazı doğru programlar da gider.</li>
+      <li><b>Polimorfizm:</b> <b>Parametrik</b> (<code>List&lt;T&gt;</code>) · <b>Alt tip</b> (<code>Sekil s = new Daire()</code>) · <b>Ad hoc</b> (aşırı yükleme, Rust trait).</li>
+      <li><b>Varyans:</b> Kovaryant = aynı yön, okuma · Kontravaryant = ters yön, yazma · Değişmez = ikisi birden.</li>
+      <li><b>PECS:</b> Producer Extends, Consumer Super.</li>
+      <li><b>Fonksiyon:</b> Parametre <b>kontra</b>varyant, dönüş <b>ko</b>varyant.</li>
+      <li><b>Tip çıkarımı:</b> <code>f (f x)</code> → <code>a = b→c</code>, <code>a = c→d</code> → <b>b = c = d</b>.</li>
+    </ul>
+    <div class="tip"><b>Not:</b> Occurs denetiminin yanında notlarda “Soru yok” yazıyor.</div>
+  `},
+  {w:8, tag:"Hafta 8 · İstatistiksel Hata Ayıklama", title:"Tarantula · Yüklem · EXAM · Top-k", body:`
+    <div class="fbox">Tarantula = (ef/F) ÷ ( ef/F + ep/P ) · 1'e yakın = şüpheli</div>
+    <ul>
+      <li><b>ef:</b> satırı çalıştıran kalan test · <b>ep:</b> satırı çalıştıran geçen test · <b>F / P:</b> toplam kalan / geçen.</li>
+      <li><b>Zincir:</b> Kusur (kodda) → Hatalı durum (bellekte) → Arıza (dışarıda). Burada “Error” = bozulan iç durum!</li>
+      <li><b>İki aile:</b> <b>Spektrum</b> = hangi satır çalıştı? · <b>Yüklem</b> = hangi koşul doğruydu?</li>
+      <li><b>Increase(P)</b> = Failure(P) − Context(P).</li>
+      <li><b>EXAM = n / N</b> (küçük iyi) · <b>Top-k</b> (büyük iyi).</li>
+      <li><b>Yanıltanlar:</b> Tesadüfi doğruluk, beraberlik, eksik kod, birden çok kusur, az test.</li>
+    </ul>
+    <div class="tip"><b>Unutma:</b> Araç yalnızca sıralar, kararı geliştirici verir. Tiple ifade edilebilen hata → tip sistemi; mantık hatası → istatistiksel yöntem.</div>
+  `},
+  {w:9, tag:"Hafta 9 · Delta Hata Ayıklama", title:"ddmin 4 Kural · 1-minimal · git bisect · HDD", body:`
+    <div class="fbox">test(∅) = PASS · test(c) = FAIL · test(c*) = FAIL</div>
+    <ul>
+      <li><b>3 sonuç:</b> PASS · FAIL · UNRESOLVED (belirsiz, ör. derlenmedi). Yazılım <b>kara kutu</b>dur.</li>
+      <li><b>3 varsayım:</b> Monotonluk · Belirsizlik olmaması · Tutarlılık.</li>
+      <li><b>ddmin:</b> <b>1)</b> Alt kümeye indirge → <b>2)</b> Tümleyene indirge → <b>3)</b> İnceliği artır (n×2) → <b>4)</b> Bitir.</li>
+      <li><b>Karmaşıklık:</b> En iyi <b>O(n log n)</b>, en kötü <b>O(n²)</b>.</li>
+      <li><b>1-minimal ≠ küresel minimum:</b> Tek eleman çıkınca hata kaybolur, ama başka yerde daha küçüğü olabilir.</li>
+      <li><b>Örnek:</b> <code>a1b2c3d4</code> → <code>b2c3d4</code> → <code>b2c3</code> → <code>bc3</code> → <code>b3</code>.</li>
+      <li><b>git bisect</b> = sıralı commit’te ikili arama · <b>Delta</b> = sırasız değişiklik kümesi.</li>
+      <li><b>HDD</b> = sözdizim ağacında ddmin (az UNRESOLVED) · <b>C-Reduce</b> = C/C++ için, kodu dönüştürür.</li>
+    </ul>
+  `},
+  {w:9, tag:"Hafta 9 · DSE", title:"4 Engel · 5 Adımlı Döngü · Delta vs DSE", body:`
+    <div class="fbox">Somut girdi → Concolic yürütme → Tersleme ★ → SMT çözme → Yeni girdi</div>
+    <ul>
+      <li><b>Klasik sembolik yürütmenin 4 engeli:</b> Harici kütüphane/çevre · Doğrusal olmayan aritmetik · İşaretçi/bellek belirsizliği · Yol patlaması.</li>
+      <li><b>Yol arama:</b> <b>DFS</b> derine dalar (döngüde takılır) · <b>BFS</b> yayılır (çok bellek) · <b>Kapsama odaklı</b> yeni satır arar (KLEE).</li>
+    </ul>
+    <table class="mini-tbl">
+      <tr><th>Kriter</th><th>Delta</th><th>DSE</th></tr>
+      <tr><td><b>Amaç</b></td><td>Bilinen hatayı küçültmek</td><td>Yeni hata bulmak</td></tr>
+      <tr><td><b>Yaklaşım</b></td><td>Kara kutu, kod gerekmez</td><td>Beyaz kutu, kod gerekir</td></tr>
+      <tr><td><b>Başlangıç</b></td><td>Başarısız girdi şart</td><td>Herhangi bir somut girdi</td></tr>
+      <tr><td><b>Zorluk</b></td><td>UNRESOLVED, en kötü O(n²)</td><td>Yol patlaması, 2ⁿ yol</td></tr>
+      <tr><td><b>Araç</b></td><td>ddmin, HDD, C-Reduce</td><td>KLEE, DART, CUTE, Pex</td></tr>
+    </table>
+    <div class="tip"><b>Birlikte:</b> DSE bulur → Delta küçültür → geliştirici düzeltir.</div>
+  `},
+  {w:20, tag:"Ek · ISTQB Özeti", title:"Sınır Değer · Kapsam Hesabı · Severity vs Priority", body:`
     <ul>
       <li><b>Eşdeğerlik Bölümleme (18–65 yaş):</b> 3 sınıf vardır → Geçersiz küçük (<code>&lt;18</code>), Geçerli (<code>18–65</code>), Geçersiz büyük (<code>&gt;65</code>) → <b>En az 3 test!</b></li>
       <li><b>Sınır Değer Analizi (18–65 yaş):</b> <b>2 değerli:</b> <code>17, 18, 65, 66</code> · <b>3 değerli:</b> <code>17, 18, 19, 64, 65, 66</code>.</li>
