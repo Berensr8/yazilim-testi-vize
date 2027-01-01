@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <title>Yazılım Testi Vize</title>
-<meta name="claude:search" content="Yazılım testi dersi için sınava hazırlık sitesi. Dokuz haftanın ve ISTQB ekinin kısa konu anlatımları, konu ve hafta seçilebilen çoktan seçmeli deneme sınavı, kavram kartları ve kopya kağıdı var. Açık renkli, haftalara göre renklendirilmiş sekmeli bir çalışma sayfası; ders notu, quiz ve flashcard olarak da aranabilir.">
+<meta name="claude:search" content="Yazılım testi dersi için sınava hazırlık sitesi. On haftanın ve ISTQB ekinin kısa konu anlatımları, konu ve hafta seçilebilen çoktan seçmeli deneme sınavı, kavram kartları ve kopya kağıdı var. Açık renkli, haftalara göre renklendirilmiş sekmeli bir çalışma sayfası; ders notu, quiz ve flashcard olarak da aranabilir.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Yazılım testi dersi sınav çalışması: 9 haftanın konu özetleri, deneme sınavı ve kavram kartları.">
+<meta name="description" content="Yazılım testi dersi sınav çalışması: 10 haftanın konu özetleri, deneme sınavı ve kavram kartları.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;600;700&family=Source+Sans+3:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap">
@@ -17,7 +17,7 @@
   --primary:#2563EB; --primary-soft:#E3ECFE; --on-primary:#FFFFFF;
   --gold:#A84F06; --gold-soft:#FEF3DC;
   --pass:#15803D; --pass-soft:#DCFCE7; --fail:#B91C1C; --fail-soft:#FEE2E2;
-  --w1:#2563EB; --w2:#7C3AED; --w3:#0D7A70; --w4:#C2410C; --w5:#BE185D; --w6:#4D7C0F; --w7:#A16207; --w8:#0E7490; --w9:#A21CAF; --w20:#475569;
+  --w1:#2563EB; --w2:#7C3AED; --w3:#0D7A70; --w4:#C2410C; --w5:#BE185D; --w6:#4D7C0F; --w7:#A16207; --w8:#0E7490; --w9:#A21CAF; --w10:#15803D; --w20:#475569;
   --shadow:0 1px 2px rgb(15 23 42 / .05), 0 6px 20px rgb(15 23 42 / .05);
   --f-display:"Lexend","Segoe UI",system-ui,sans-serif;
   --f-body:"Source Sans 3","Segoe UI",system-ui,sans-serif;
@@ -30,7 +30,7 @@
   --primary:#7FA9FF; --primary-soft:#1A2850; --on-primary:#0B1120;
   --gold:#F2B654; --gold-soft:#2A2213;
   --pass:#4ADE80; --pass-soft:#10281B; --fail:#F87171; --fail-soft:#331517;
-  --w1:#7FA9FF; --w2:#B197FC; --w3:#3CCFC0; --w4:#FB9A5B; --w5:#F472B6; --w6:#A3E635; --w7:#FACC15; --w8:#67E8F9; --w9:#E879F9; --w20:#CBD5E1;
+  --w1:#7FA9FF; --w2:#B197FC; --w3:#3CCFC0; --w4:#FB9A5B; --w5:#F472B6; --w6:#A3E635; --w7:#FACC15; --w8:#67E8F9; --w9:#E879F9; --w10:#4ADE80; --w20:#CBD5E1;
   --shadow:0 1px 2px rgb(0 0 0 / .35);
   color-scheme:dark;
 }}
@@ -39,7 +39,7 @@
   --primary:#7FA9FF; --primary-soft:#1A2850; --on-primary:#0B1120;
   --gold:#F2B654; --gold-soft:#2A2213;
   --pass:#4ADE80; --pass-soft:#10281B; --fail:#F87171; --fail-soft:#331517;
-  --w1:#7FA9FF; --w2:#B197FC; --w3:#3CCFC0; --w4:#FB9A5B; --w5:#F472B6; --w6:#A3E635; --w7:#FACC15; --w8:#67E8F9; --w9:#E879F9; --w20:#CBD5E1;
+  --w1:#7FA9FF; --w2:#B197FC; --w3:#3CCFC0; --w4:#FB9A5B; --w5:#F472B6; --w6:#A3E635; --w7:#FACC15; --w8:#67E8F9; --w9:#E879F9; --w10:#4ADE80; --w20:#CBD5E1;
   --shadow:0 1px 2px rgb(0 0 0 / .35);
   color-scheme:dark;
 }
@@ -362,7 +362,7 @@ figure.cfg .ah{fill:var(--muted)}
   <div class="wrap">
     <div class="brand">
       <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></span>
-      <div><h1>Yazılım Testi</h1><small>HAFTA 1–9</small></div>
+      <div><h1>Yazılım Testi</h1><small>HAFTA 1–10</small></div>
     </div>
     <nav class="tabs" role="tablist" aria-label="Bölümler">
       <button role="tab" id="tab-konular" data-view="konular" aria-selected="true"><svg class="i"><use href="#i-book"/></svg>Konular</button>
@@ -377,7 +377,7 @@ figure.cfg .ah{fill:var(--muted)}
   <section id="view-konular" class="wrap">
     <div class="hero">
       <div class="hero-text">
-        <span class="eyebrow">Sınav hazırlık · 9 hafta</span>
+        <span class="eyebrow">Sınav hazırlık · 10 hafta</span>
         <h2>Bütün konular kısa ve net, <em>sonunda test.</em></h2>
         <p>Her başlık hocanın anlattığı gibi 2–3 cümle. Okuduğun başlığı “Öğrendim” diye işaretle, sonra o haftanın testini çöz. Sarı kutulardaki cümleler sınavda aklına gelecek kısa kancalar.</p>
         <div class="row">
@@ -1399,7 +1399,7 @@ Tur 3  x=30, y=15  → 30 = 30 ve 30 &gt; 25          <span class="c">// HATA bu
   </table></div>`,
   hook:"DSE bulur → Delta küçültür → geliştirici düzeltir." },
  { no:"9.14", t:"Yazılım tasarımının rolü", body:`
-  <p>Notta “son konu” olarak yalnızca başlığı var; açıklama genel kaynaklardan. Otomatik araçların ne kadar işe yarayacağını kodun <b>tasarımı</b> belirler. İyi tasarlanan kod kolay test edilir, buna <b>test edilebilirlik (testability)</b> denir.</p>
+  <p>Bu konu sonraki derste ayrıntılı işlendi, tamamı <b>10. haftada</b>. Burada sadece test araçlarıyla bağlantısı var. Otomatik araçların ne kadar işe yarayacağını kodun <b>tasarımı</b> belirler. İyi tasarlanan kod kolay test edilir, buna <b>test edilebilirlik (testability)</b> denir.</p>
   <ul>
    <li><b>Gevşek bağlılık (low coupling):</b> Modüller birbirine az bağlıysa biri tek başına test edilir, hata kolay yalıtılır.</li>
    <li><b>Yüksek uyum (high cohesion):</b> Her modül tek iş yaparsa yol sayısı azalır, DSE’nin işi kolaylaşır.</li>
@@ -1412,6 +1412,167 @@ boolean indirimVar() { return new Date().getHours() &lt; 12 &amp;&amp; new VeriT
 <span class="c">// Kolay test edilir: her şey dışarıdan geliyor</span>
 boolean indirimVar(int saat, boolean uye) { return saat &lt; 12 &amp;&amp; uye; }</pre>`,
   hook:"Test edilmesi zor kod, çoğu zaman tasarımı kötü koddur." }
+]},
+{ id:10, title:"Yazılım Tasarımının Rolü", sum:"Tasarımın SDLC’deki yeri, mimari stiller, bağlaşım ve bütünlük, SOLID, GoF örüntüleri, kalite nitelikleri, teknik borç, ATAM ve vaka analizi.", src:"Yeni · 30 Aralık dersi", note:"Başlıklar ve sıralama 30 Aralık tarihli defter notundan (7 bölüm). Notta çoğunlukla başlıklar vardı ve tabloların içi boştu; açıklamalar ve örnekler genel kaynaklardan dolduruldu. ★ işaretliler notta yıldızlı.", topics:[
+ { no:"10.1", t:"Yazılım tasarımının tanımı, amacı ve kuramsal temelleri", body:`
+  <p><b>Yazılım tasarımı</b>, gereksinimleri kodlanabilir bir yapıya çevirme işidir. Gereksinim “<b>ne</b> yapılacak?” sorusunu, tasarım “<b>nasıl</b> yapılacak?” sorusunu cevaplar. Yani gereksinim ile kod arasındaki köprüdür.</p>
+  <h4>Amacı</h4>
+  <ul>
+   <li><b>Karmaşıklığı yönetmek:</b> Büyük problemi küçük, anlaşılır parçalara bölmek.</li>
+   <li><b>Değişimi ucuzlatmak:</b> Yeni istek geldiğinde az yere dokunmak.</li>
+   <li><b>Ortak dil kurmak:</b> Ekip kod yazmadan önce aynı resme bakar.</li>
+   <li><b>Kaliteyi baştan koymak:</b> Performans, güvenilirlik ve test edilebilirlik sonradan zor eklenir.</li>
+  </ul>
+  <h4>Bu haftanın haritası</h4>
+  <ol class="steps"><li>Mimari ve ayrıntılı tasarım</li><li>Temel ilkeler ve SOLID</li><li>Tasarım örüntüleri</li><li>Kalite nitelikleri ve teknik borç</li></ol>`,
+  hook:"Gereksinim ne, tasarım nasıl, kod yapılmış hali." },
+ { no:"10.2", t:"Tasarımın SDLC içindeki stratejik konumu", body:`
+  <p><b>SDLC</b> (yazılım geliştirme yaşam döngüsü) aşamalarının her biri tek bir soruya cevap verir. Tasarım ortadadır: önceki aşamayı koda bağlar, sonraki aşamaların maliyetini belirler.</p>
+  <div class="tbl"><table>
+   <tr><th>Aşama</th><th>Temel sorusu</th><th>Tasarımla ilişkisi</th><th>Hatayı burada düzeltmek</th></tr>
+   <tr><td>Gereksinim</td><td>Ne yapılacak?</td><td>Tasarımın girdisidir</td><td>En ucuz</td></tr>
+   <tr><td><b>Tasarım</b></td><td>Nasıl yapılacak?</td><td>Yapı kararları burada verilir</td><td>Ucuz: çizim değişir, kod değişmez</td></tr>
+   <tr><td>Kodlama</td><td>Tasarım koda nasıl dökülür?</td><td>Tasarımı uygular</td><td>Orta: kod yeniden yazılır</td></tr>
+   <tr><td>Test</td><td>Doğru çalışıyor mu?</td><td>İyi tasarım testi kolaylaştırır</td><td>Pahalı: düzelt ve yeniden test et</td></tr>
+   <tr><td><b>Bakım ★</b></td><td>Nasıl yaşatılır ve değiştirilir?</td><td>Tasarımın iyi ya da kötü olduğu burada belli olur</td><td>En pahalı: canlı sistem ve kullanıcı etkilenir</td></tr>
+  </table></div>
+  <p><b>Bakım aşaması (★):</b> Yazılım ömrünün büyük kısmını burada geçirir ve toplam maliyetin çoğu genelde burada çıkar. Kötü tasarımın faturası da bakımda ödenir.</p>`,
+  hook:"Hata ne kadar geç bulunursa o kadar pahalı. Tasarımda silgi yeter, bakımda ameliyat gerekir." },
+ { no:"10.3", t:"Mimari tasarım ve ayrıntılı tasarım ayrımı", body:`
+  <p><b>Mimari tasarım (high-level)</b> sistemin büyük parçalarını ve aralarındaki ilişkiyi belirler. <b>Ayrıntılı tasarım (low-level)</b> her parçanın içini tarif eder.</p>
+  <div class="tbl"><table>
+   <tr><th>Özellik</th><th>Mimari tasarım (high)</th><th>Ayrıntılı tasarım (low)</th></tr>
+   <tr><td>Odak noktası</td><td>Bileşenler, servisler, aralarındaki iletişim</td><td>Sınıflar, metotlar, algoritmalar, veri yapıları</td></tr>
+   <tr><td>Karar kapsamı</td><td>Bütün sistemi etkiler</td><td>Tek modülü etkiler</td></tr>
+   <tr><td>Değişiklik maliyeti</td><td>Yüksek, geri dönmesi zor</td><td>Düşük, modül içinde kalır</td></tr>
+   <tr><td>Hedef kitle</td><td>Mimarlar, yöneticiler, bütün ekip ve paydaşlar</td><td>O modülü yazan geliştiriciler</td></tr>
+   <tr><td>Çıktı / diyagram</td><td>Bileşen ve dağıtım diyagramı</td><td>Sınıf ve sıra (sequence) diyagramı</td></tr>
+  </table></div>
+  <p>Örnek: “Ödeme ayrı bir servis olsun” mimari karardır. “<code>Odeme</code> sınıfında <code>iadeEt()</code> metodu olsun” ayrıntılı tasarım kararıdır.</p>`,
+  hook:"Mimari = şehir planı. Ayrıntılı = evin iç planı. Yolu taşımak, duvarı taşımaktan pahalıdır." },
+ { no:"10.4", t:"Yaygın yazılım mimari stilleri ★", body:`
+  <div class="tbl"><table>
+   <tr><th>Stil</th><th>Fikri</th><th>Artısı</th><th>Eksisi</th></tr>
+   <tr><td><b>Katmanlı</b></td><td>Sunum → iş mantığı → veri; her katman altındakiyle konuşur</td><td>Basit, öğrenmesi kolay</td><td>Genelde tek parça dağıtılır, istek bütün katmanlardan geçer</td></tr>
+   <tr><td><b>Mikroservis</b></td><td>Her iş ayrı, bağımsız çalışan küçük servis</td><td>Ayrı ayrı dağıtılır ve ölçeklenir</td><td><b>Dağıtık sistem karmaşıklığı ve ağ gecikmesi</b> getirir</td></tr>
+   <tr><td><b>Olay güdümlü</b></td><td>Servis bir olay yayınlar, ilgilenen dinler</td><td><b>Gevşek bağlaşım</b>: yayınlayan, dinleyeni tanımaz</td><td>Akışı izlemek ve hatayı bulmak zor</td></tr>
+   <tr><td><b>Temiz / Altıgen</b></td><td>İş kuralları merkezde; veritabanı ve arayüz dışarıda, portlarla bağlanır</td><td>İş mantığı <b>izole</b>dir, tek başına test edilir</td><td>Küçük projede fazla dosya ve arayüz</td></tr>
+  </table></div>
+<pre class="code"><span class="c">// Olay güdümlü: sipariş servisi kimin dinlediğini bilmez</span>
+yayinla("SiparisVerildi", siparis);
+<span class="c">// Stok servisi dinler → stoğu düşer</span>
+<span class="c">// E-posta servisi dinler → mail atar</span></pre>
+  <p>Temiz ve altıgen mimaride bağımlılık hep <b>içeri</b> doğrudur: veritabanı iş kuralını bilir, iş kuralı veritabanını bilmez.</p>`,
+  hook:"Katmanlı = pasta. Mikroservis = ayrı dükkânlar. Olay güdümlü = anons. Altıgen = ortadaki çekirdek korunur." },
+ { no:"10.5", t:"Soyutlama ve bilgi gizleme", body:`
+  <div class="pair"><div><b>Soyutlama (abstraction)</b><span>Gereksiz ayrıntıyı atıp sadece önemli olanı göstermek. Arabayı direksiyon ve pedalla kullanırsın, motoru düşünmezsin.</span></div><div><b>Bilgi gizleme (information hiding)</b><span>Değişebilecek kararı modülün içine saklamak. Dışarıdan kimse ona dokunamaz, bu yüzden değişince kimse etkilenmez.</span></div></div>
+<pre class="code">class Hesap {
+    private double bakiye;                 <span class="c">// bilgi gizleme: dışarıdan erişilemez</span>
+    public void paraCek(double tutar) {    <span class="c">// soyutlama: sadece ne yaptığını bilirsin</span>
+        if (tutar &lt;= bakiye) bakiye -= tutar;
+    }
+}</pre>
+  <p><code>bakiye</code> public olsaydı herkes eksiye düşürebilirdi. Gizleme, kuralın tek yerden denetlenmesini sağlar.</p>`,
+  hook:"Soyutlama: neyi göstereyim? Bilgi gizleme: neyi saklayayım?" },
+ { no:"10.6", t:"Modülerlik, bağlaşım ve bütünlük", body:`
+  <p><b>Modülerlik</b>, sistemi bağımsız geliştirilip test edilebilen parçalara bölmektir. Bölmenin iyi olup olmadığı iki ölçüyle anlaşılır:</p>
+  <div class="pair"><div><b>Bağlaşım (coupling) → düşük olsun</b><span>Modüllerin <b>birbirine</b> ne kadar bağlı olduğu. Yüksekse birini değiştirince diğerleri de bozulur.</span></div><div><b>Bütünlük (cohesion) → yüksek olsun</b><span>Bir modülün <b>içindeki</b> parçaların aynı işe hizmet etmesi. Düşükse modül, ilgisiz işlerin çekmecesine döner.</span></div></div>
+<pre class="code"><span class="c">// Düşük bütünlük: ilgisiz işler bir arada</span>
+class Yardimci { mailAt(); vergiHesapla(); resimKucult(); }
+
+<span class="c">// Yüksek bağlaşım: başka sınıfın içine doğrudan uzanıyor</span>
+siparis.musteri.adres.sehir.plakaKodu = 34;</pre>
+  <p>9.14’teki “gevşek bağlılık” ve “yüksek uyum” bunların diğer çevirileridir; anlamları aynıdır.</p>`,
+  hook:"Dışarıya az bağ, içeride tek iş: düşük bağlaşım, yüksek bütünlük." },
+ { no:"10.7", t:"Diğer temel ilkeler: DRY, KISS, YAGNI, SoC", body:`
+  <div class="tbl"><table>
+   <tr><th>İlke</th><th>Açılımı</th><th>Demek istediği</th><th>İhlal örneği</th></tr>
+   <tr><td><b>DRY</b></td><td>Don’t Repeat Yourself</td><td>Aynı bilgiyi iki yere yazma</td><td>KDV oranı 5 ayrı dosyada yazılı</td></tr>
+   <tr><td><b>KISS</b></td><td>Keep It Simple, Stupid</td><td>Basit çözüm yetiyorsa basit tut</td><td>İki sayıyı toplamak için 4 sınıf</td></tr>
+   <tr><td><b>YAGNI</b></td><td>You Aren’t Gonna Need It</td><td>Şu an gerekmeyeni yazma</td><td>“İleride lazım olur” diye 10 dil desteği</td></tr>
+   <tr><td><b>SoC</b></td><td>Separation of Concerns</td><td>Farklı ilgileri ayrı yerlere koy</td><td>HTML, SQL ve hesap aynı fonksiyonda</td></tr>
+  </table></div>
+  <p>KISS ile YAGNI karışır: KISS <b>gereken</b> şeyi basit yapmaktır, YAGNI <b>gerekmeyen</b> şeyi hiç yapmamaktır.</p>`,
+  hook:"DRY: tekrarlama. KISS: basit tut. YAGNI: lazım değilse yazma. SoC: karıştırma." },
+ { no:"10.8", t:"SOLID prensipleri", body:`
+  <div class="tbl"><table>
+   <tr><th></th><th>Prensip</th><th>Temel mesajı</th><th>Tasarıma katkısı</th></tr>
+   <tr><td><b>S</b></td><td>Tek sorumluluk (Single Responsibility)</td><td>Bir sınıfın değişmesi için tek neden olsun</td><td>Bütünlük artar, sınıf küçülür</td></tr>
+   <tr><td><b>O</b></td><td>Açık / kapalı (Open–Closed)</td><td>Genişlemeye açık, değişikliğe kapalı ol</td><td>Yeni özellik eski kodu bozmaz</td></tr>
+   <tr><td><b>L</b></td><td>Liskov yerine geçme (Liskov Substitution)</td><td>Alt sınıf, üst sınıfın yerine sorunsuz geçebilmeli</td><td>Kalıtım güvenli olur</td></tr>
+   <tr><td><b>I</b></td><td>Arayüz ayrımı (Interface Segregation)</td><td>Kimse kullanmadığı metoda bağımlı kalmasın</td><td>Küçük, amaca özel arayüzler</td></tr>
+   <tr><td><b>D</b></td><td>Bağımlılığın tersine çevrilmesi (Dependency Inversion)</td><td>Somut sınıfa değil soyutlamaya bağlan</td><td>Bağlaşım düşer, sahte nesneyle test edilir</td></tr>
+  </table></div>
+<pre class="code"><span class="c">// D ihlali: somut sınıfa bağlı</span>
+class Siparis { MySql db = new MySql(); }
+
+<span class="c">// D'ye uygun: arayüze bağlı, dışarıdan veriliyor</span>
+class Siparis { Siparis(Veritabani db) { ... } }
+
+<span class="c">// L ihlali: Penguen, Kus'un yerine geçemiyor</span>
+class Penguen extends Kus { void uc() { throw new Error(); } }
+
+<span class="c">// O ihlali: her yeni şekilde bu fonksiyon değişir</span>
+if (tip == "daire") ... else if (tip == "kare") ...</pre>`,
+  hook:"S tek iş, O ekle ama bozma, L yerine geçsin, I küçük arayüz, D soyuta bağlan." },
+ { no:"10.9", t:"Tasarım örüntüleri: GoF sınıflandırması", body:`
+  <p><b>Tasarım örüntüsü (design pattern)</b>, sık karşılaşılan bir tasarım sorununun denenmiş çözüm şablonudur; hazır kod değildir. <b>GoF</b> (Gang of Four, dört yazar) 1994’te 23 örüntüyü üç gruba ayırdı.</p>
+  <div class="tbl"><table>
+   <tr><th>Grup</th><th>Sorusu</th><th>Örnekler</th></tr>
+   <tr><td><b>Yaratımsal</b> (5)</td><td>Nesne <b>nasıl oluşturulur</b>?</td><td>Singleton (tek nesne), Factory Method (üretimi alt sınıfa bırak), Builder (adım adım kur)</td></tr>
+   <tr><td><b>Yapısal</b> (7)</td><td>Nesneler <b>nasıl birleştirilir</b>?</td><td>Adapter (uyumsuz arayüzü çevir), Facade (karmaşığın önüne basit kapı), Decorator (sarmalayıp özellik ekle)</td></tr>
+   <tr><td><b>Davranışsal</b> (11)</td><td>Nesneler <b>nasıl haberleşir</b>?</td><td>Observer (değişince abonelere haber ver), Strategy (algoritmayı değiştirilebilir yap), Command (isteği nesneye çevir)</td></tr>
+  </table></div>
+<pre class="code"><span class="c">// Strategy: ödeme yöntemi çalışırken değiştirilebilir</span>
+sepet.setOdeme(new KrediKarti());
+sepet.setOdeme(new Havale());      <span class="c">// Sepet'in kodu değişmedi</span></pre>`,
+  hook:"Yaratımsal doğurur, yapısal birleştirir, davranışsal konuşturur." },
+ { no:"10.10", t:"Kalite nitelikleri ve tasarım stratejileri", body:`
+  <p>Kalite nitelikleri sistemin <b>ne yaptığını</b> değil <b>ne kadar iyi yaptığını</b> anlatır. Her birini sağlamanın bilinen tasarım yolları vardır.</p>
+  <div class="tbl"><table>
+   <tr><th>Nitelik</th><th>Sorusu</th><th>Tasarım stratejisi</th></tr>
+   <tr><td><b>Bakım kolaylığı</b></td><td>Değiştirmek kolay mı?</td><td>Modülerlik, düşük bağlaşım, yüksek bütünlük</td></tr>
+   <tr><td><b>Ölçeklenebilirlik</b></td><td>Kullanıcı artınca dayanır mı?</td><td>Yatay ölçekleme, durumsuz servis, yük dengeleyici</td></tr>
+   <tr><td><b>Performans / verimlilik</b></td><td>Hızlı mı, kaynağı az mı kullanıyor?</td><td>Önbellek (cache), asenkron işlem, indeks</td></tr>
+   <tr><td><b>Güvenilirlik / dayanıklılık</b></td><td>Bir parça bozulunca ayakta kalır mı?</td><td>Yedeklilik, yeniden deneme, devre kesici (circuit breaker)</td></tr>
+   <tr><td><b>Test edilebilirlik</b></td><td>Kolay test edilir mi?</td><td>Bağımlılığı dışarıdan vermek, arayüzler, sahte nesne</td></tr>
+  </table></div>
+  <p>Nitelikler <b>çatışabilir</b>: önbellek hızı artırır ama eski veri gösterebilir; mikroservis ölçeklenmeyi kolaylaştırır ama ağ gecikmesi ekler. Tasarım bir <b>ödünleşim (trade-off)</b> işidir.</p>`,
+  hook:"Hepsi birden en iyi olmaz. Tasarımcı neyden vazgeçeceğini seçer." },
+ { no:"10.11", t:"Teknik borç ve tasarım kokuları", body:`
+  <p><b>Teknik borç</b>, bugün hızlı bitirmek için seçilen kestirme yolun ileride ek iş olarak geri dönmesidir. Borç gibi <b>faizi</b> vardır: düzeltilmedikçe her yeni değişiklik daha yavaş yapılır. Ödemesi <b>refactoring</b>’dir, yani davranışı değiştirmeden yapıyı düzeltmek.</p>
+  <p><b>Tasarım kokusu</b> hatanın kendisi değil, tasarımın bozulduğunun belirtisidir:</p>
+  <div class="tbl"><table>
+   <tr><th>Koku</th><th>Belirtisi</th><th>Örnek</th></tr>
+   <tr><td><b>Katılık</b> (rigidity)</td><td>Küçük bir değişiklik zincirleme birçok yeri değiştirtir</td><td>Bir alan eklemek için 12 dosya açmak</td></tr>
+   <tr><td><b>Kırılganlık</b> (fragility)</td><td>Değişiklik, ilgisiz bir yeri bozar</td><td>Rengi değiştirdin, ödeme çalışmıyor</td></tr>
+   <tr><td><b>Hareketsizlik</b> (immobility)</td><td>Parça başka projeye taşınamaz</td><td>Giriş modülünü almak için bütün sistemi almak</td></tr>
+   <tr><td><b>Gereksiz karmaşıklık</b></td><td>Şu an işe yaramayan yapı vardır</td><td>Tek veritabanı için 6 soyut sınıf (YAGNI ihlali)</td></tr>
+  </table></div>`,
+  hook:"Katı: zor değişir. Kırılgan: başka yerden patlar. Hareketsiz: taşınmaz. Karmaşık: boşuna." },
+ { no:"10.12", t:"Tasarım doğrulama ve gözden geçirme", body:`
+  <p>Tasarım da kod gibi test edilir, hem de <b>kod yazılmadan önce</b>. Üç yol vardır:</p>
+  <div class="tbl"><table>
+   <tr><th>Yöntem</th><th>Ne yapılır?</th><th>Ne zaman?</th></tr>
+   <tr><td><b>ATAM</b> (mimari değerlendirme)</td><td>Paydaşlar senaryolar yazar, mimarinin bunları nasıl karşıladığı incelenir. Riskler ve <b>ödünleşimler</b> ortaya çıkar</td><td>Büyük mimari kararlardan önce</td></tr>
+   <tr><td><b>RFC</b> (tasarım incelemesi)</td><td>Öneri kısa bir belge olarak yazılır, ekip yorum yapar, karar kayda geçer</td><td>Ekibi etkileyen her önemli değişiklikte</td></tr>
+   <tr><td><b>Architectural spike</b> (prototipleme)</td><td>Belirsiz kısmı denemek için küçük, <b>atılacak</b> bir kod yazılır</td><td>“Bu teknoloji bunu kaldırır mı?” bilinmiyorsa</td></tr>
+  </table></div>
+  <p>ATAM açılımı Architecture Tradeoff Analysis Method, RFC açılımı Request for Comments’tir. Bu, 1. haftadaki V&amp;V’nin tasarıma uygulanmış halidir ve hatayı en ucuz olduğu yerde yakalar.</p>`,
+  hook:"ATAM tartar, RFC tartışır, spike dener." },
+ { no:"10.13", t:"Vaka analizi: monolitik e-ticaret sisteminin yeniden tasarımı", body:`
+  <p>Notta yalnızca vakanın başlığı var; aşağıdaki senaryo haftanın konularını birleştiren bir örnektir. <b>Monolitik</b> sistemde ürün, sepet, ödeme ve kargo tek bir uygulamadır ve birlikte dağıtılır.</p>
+  <div class="tbl"><table>
+   <tr><th>Sorun</th><th>Hangi konu?</th><th>Çözüm</th></tr>
+   <tr><td>Kampanya gününde sadece arama yoğun ama bütün sistem çoğaltılıyor</td><td>Ölçeklenebilirlik</td><td>Aramayı ayrı servis yapmak</td></tr>
+   <tr><td>Kargo kodu değişince ödeme bozuluyor</td><td>Kırılganlık, yüksek bağlaşım</td><td>Sınırları ayırmak, olayla haberleşmek</td></tr>
+   <tr><td>Ödeme sağlayıcısını değiştirmek aylar sürüyor</td><td>Katılık, D ihlali</td><td>Ödeme arayüzü ve Adapter</td></tr>
+   <tr><td>Kargo servisi çökünce sipariş alınamıyor</td><td>Dayanıklılık</td><td>Kuyruk, yeniden deneme, devre kesici</td></tr>
+  </table></div>
+  <h4>Geçiş nasıl yapılır?</h4>
+  <ol class="steps"><li>Modül sınırlarını belirle</li><li>Riskli kısmı spike ile dene</li><li>Tek bir parçayı ayır</li><li>Trafiği yavaşça yeni servise aktar</li><li>Sıradaki parçaya geç</li></ol>
+  <p>Sistemi bir gecede baştan yazmak risklidir. Parça parça geçişe <b>Strangler Fig</b> (boğucu incir) yaklaşımı denir. Her monolit de mikroservis olmak zorunda değildir; küçük ekipte düzenli bir monolit daha ucuz olabilir.</p>`,
+  hook:"Monoliti patlatma, dilim dilim ayır. Önce sınırı çiz, sonra servisi böl." }
 ]},
 { id:20, label:"Ek · ISTQB", short:"Ek", title:"Test Tasarım Teknikleri ve Test Süreci", sum:"Eşdeğerlik, sınır değer, karar tablosu, durum geçişi, kapsam hesabı, regresyon, test case, hata yaşam döngüsü, risk.", src:"Notlarda yok · ISTQB", note:"Bu bölüm hocanın notlarında yok; ISTQB temel seviye müfredatından eklendi. Vizede çıkma ihtimali düşük ama 2. haftadaki kara/beyaz kutu tekniklerini daha iyi anlamanı sağlar. Hoca değinirse buradan tekrar et.", topics:[
  { no:"E.1", t:"Eşdeğerlik bölümleme (Equivalence partitioning)", body:`
@@ -2205,7 +2366,102 @@ const QS = [
 {w:9,k:"9.14",t:"sen",q:"Bir sınıf veritabanına doğrudan bağlandığı için birim testi yapılamıyor. En uygun tasarım değişikliği hangisidir?",o:["Veritabanını dışarıdan bağımlılık olarak vermek","Birim testlerini tamamen kaldırmak","Sınıfa ikinci bir veritabanı bağlantısı eklemek","Bütün kodu tek bir sınıfta toplamak"],a:0,e:"Böylece testte sahte (mock) veritabanı kullanılabilir."},
 {w:9,k:"9.14",t:"neden",q:"<ol class='onc'><li>I. Gevşek bağlı modüllerde hatayı yalıtmak daha kolaydır.</li><li>II. Gevşek bağlı modüller tek başına test edilebilir.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:0,e:"Diğer modüller işe karışmadığı için hatanın yeri daralır."},
 {w:9,k:"9.14",t:"dy",q:"Yazılım tasarımı, otomatik test araçlarının başarısını etkilemez.",o:["Doğru","Yanlış"],a:1,e:"Kötü tasarım yol sayısını artırır ve hatayı yalıtmayı zorlaştırır."},
-{w:9,k:"9.14",t:"farkli",q:"Hangisi test edilebilirliği artıran bir tasarım kararı değildir?",o:["Global değişkenleri çoğaltmak","Modülleri gevşek bağlamak","Her modüle tek iş vermek","Sonucu dışarıdan gözlenebilir yapmak"],a:0,e:"Global durum, testlerin birbirini etkilemesine yol açar."}
+{w:9,k:"9.14",t:"farkli",q:"Hangisi test edilebilirliği artıran bir tasarım kararı değildir?",o:["Global değişkenleri çoğaltmak","Modülleri gevşek bağlamak","Her modüle tek iş vermek","Sonucu dışarıdan gözlenebilir yapmak"],a:0,e:"Global durum, testlerin birbirini etkilemesine yol açar."},
+{w:10,k:"10.1",t:"k",q:"Yazılım tasarımı temel olarak hangi soruya cevap verir?",o:["Sistem nasıl yapılacak?","Sistem ne yapacak?","Sistem doğru çalışıyor mu?","Sistem kaç kişiye satılacak?"],a:0,e:"“Ne” sorusu gereksinimin, “doğru mu” sorusu testin işidir."},
+{w:10,k:"10.1",t:"es",q:"Aşama – cevapladığı soru eşleştirmelerinden hangisi doğrudur?",o:["Gereksinim – ne yapılacak","Gereksinim – nasıl yapılacak","Tasarım – ne yapılacak","Kodlama – doğru çalışıyor mu"],a:0,e:"Tasarım “nasıl”, test “doğru çalışıyor mu” sorusunu cevaplar."},
+{w:10,k:"10.1",t:"bos",q:"“Tasarım, ____ ile ____ arasındaki köprüdür.” Boşluklara ne gelmelidir?",o:["gereksinim / kod","test / bakım","kod / derleyici","bakım / kullanıcı"],a:0,e:"İstenenleri kodlanabilir bir yapıya çevirir."},
+{w:10,k:"10.1",t:"farkli",q:"Hangisi yazılım tasarımının amaçlarından biri <u>değildir</u>?",o:["Testlere olan ihtiyacı kaldırmak","Sistemin karmaşıklığını yönetmek","Gelecekteki değişimi ucuzlatmak","Ekip için ortak bir dil kurmak"],a:0,e:"İyi tasarım testi kolaylaştırır ama gereksiz kılmaz."},
+{w:10,k:"10.1",t:"dy",q:"Performans ve güvenilirlik gibi nitelikler tasarımda düşünülmezse sonradan eklemek zorlaşır.",o:["Doğru","Yanlış"],a:0,e:"Bu nitelikler yapının kendisine bağlıdır."},
+{w:10,k:"10.1",t:"neden",q:"<ol class='onc'><li>I. Tasarım büyük sistemlerde karmaşıklığı yönetmeye yarar.</li><li>II. Tasarım, büyük problemi küçük ve anlaşılır parçalara böler.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:0,e:"Parçalar tek tek anlaşılabildiği için bütün de yönetilebilir olur."},
+{w:10,k:"10.2",t:"k",q:"SDLC’de bir hatayı düzeltmenin genellikle en pahalı olduğu aşama hangisidir?",o:["Bakım","Tasarım","Kodlama","Gereksinim"],a:0,e:"Sistem canlıdadır; kullanıcılar etkilenir, düzeltip yeniden dağıtmak gerekir."},
+{w:10,k:"10.2",t:"es",q:"Hata düzeltme maliyeti küçükten büyüğe nasıl sıralanır?",o:["Tasarım → Kodlama → Test → Bakım","Bakım → Test → Kodlama → Tasarım","Kodlama → Tasarım → Bakım → Test","Test → Bakım → Tasarım → Kodlama"],a:0,e:"Hata ne kadar geç bulunursa o kadar pahalıdır."},
+{w:10,k:"10.2",t:"sen",q:"Yanlış bir yapı kararı kod yazılmadan önce fark edildi ve sadece diyagram değiştirildi. Bu neyi gösterir?",o:["Erken bulunan hatanın ucuz olduğunu","Diyagramların koda gerek bırakmadığını","Bakım aşamasının atlanabileceğini","Gereksinimlerin baştan yanlış olduğunu"],a:0,e:"Aynı karar bakımda değiştirilseydi kod, test ve dağıtım da etkilenirdi."},
+{w:10,k:"10.2",t:"dy",q:"Yazılımın toplam maliyetinin büyük kısmı genelde bakım aşamasında ortaya çıkar.",o:["Doğru","Yanlış"],a:0,e:"Yazılım ömrünün çoğunu bakımda geçirir; notta da yıldızlı."},
+{w:10,k:"10.2",t:"neden",q:"<ol class='onc'><li>I. Kötü tasarımın maliyeti en çok bakım aşamasında hissedilir.</li><li>II. Gereksinim aşaması “nasıl yapılacak?” sorusunu cevaplar.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:2,e:"II yanlış: gereksinim “ne”, tasarım “nasıl” sorusunu cevaplar."},
+{w:10,k:"10.2",t:"on",q:"SDLC’de tasarım aşaması için hangileri doğrudur?<ol class='onc'><li>I. Girdisi gereksinimlerdir.</li><li>II. Kodlamadan sonra başlar.</li><li>III. Testin ve bakımın maliyetini etkiler.</li></ol>",o:["I ve III","Yalnız II","II ve III","I, II ve III"],a:0,e:"II yanlış: tasarım kodlamadan önce gelir."},
+{w:10,k:"10.2",t:"k",q:"Bakım aşamasının temel sorusu hangisidir?",o:["Sistem nasıl yaşatılır ve değiştirilir?","Sistem hangi ihtiyacı karşılayacak?","Sistem hangi parçalara bölünecek?","Sistem beklenen sonucu veriyor mu?"],a:0,e:"Diğerleri sırasıyla gereksinim, tasarım ve testin sorularıdır."},
+{w:10,k:"10.3",t:"k",q:"Mimari tasarımın odak noktası hangisidir?",o:["Bileşenler ve aralarındaki iletişim","Metotların içindeki algoritmalar","Değişkenlerin isimlendirilmesi","Sınıf içindeki veri yapıları"],a:0,e:"Diğer şıklar ayrıntılı tasarıma ya da koda aittir."},
+{w:10,k:"10.3",t:"es",q:"Tasarım düzeyi – çıktı eşleştirmelerinden hangisi doğrudur?",o:["Ayrıntılı – sınıf diyagramı","Ayrıntılı – dağıtım diyagramı","Mimari – sınıf diyagramı","Mimari – metot sözde kodu"],a:0,e:"Mimarinin çıktısı bileşen ve dağıtım diyagramlarıdır."},
+{w:10,k:"10.3",t:"sen",q:"Ekip “bildirimler ayrı bir servis olarak çalışsın” kararını aldı. Bu nasıl bir karardır?",o:["Mimari tasarım kararı","Ayrıntılı tasarım kararı","Gereksinim kararı","Test planı kararı"],a:0,e:"Sistemin büyük parçalarını ve aralarındaki sınırı belirliyor."},
+{w:10,k:"10.3",t:"farkli",q:"Hangisi diğerlerinden farklı olarak ayrıntılı tasarım kararıdır?",o:["Sepet sınıfına toplam metodu koymak","Ödemeyi ayrı bir servise taşımak","Servisleri mesaj kuyruğuyla bağlamak","Sistemi üç katmana ayırmak"],a:0,e:"Tek bir sınıfın içini ilgilendiriyor; diğerleri bütün sistemi etkiler."},
+{w:10,k:"10.3",t:"dy",q:"Mimari bir kararı değiştirmek, genellikle ayrıntılı tasarım kararını değiştirmekten ucuzdur.",o:["Doğru","Yanlış"],a:1,e:"Tersi: mimari karar bütün sistemi etkilediği için değiştirmesi pahalıdır."},
+{w:10,k:"10.3",t:"neden",q:"<ol class='onc'><li>I. Mimari kararları sonradan değiştirmek pahalıdır.</li><li>II. Mimari kararların kapsamı bütün sistemdir.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:0,e:"Çok sayıda parçayı etkilediği için geri dönmek zordur."},
+{w:10,k:"10.3",t:"k",q:"Ayrıntılı tasarım belgesinin asıl hedef kitlesi kimdir?",o:["Modülü yazacak geliştiriciler","Projeye bütçe veren yöneticiler","Ürünü satın alan müşteriler","Sistemi kullanan son kullanıcılar"],a:0,e:"Mimari tasarım ise bütün ekibe ve paydaşlara hitap eder."},
+{w:10,k:"10.4",t:"k",q:"Mikroservis mimarisinin getirdiği başlıca zorluk hangisidir?",o:["Dağıtık sistem karmaşıklığı ve ağ gecikmesi","Bütün sistemin tek parça olarak dağıtılması","Servislerin birbirinden ayrı ölçeklenememesi","İş mantığının kullanıcı arayüzüne gömülmesi"],a:0,e:"Notta özellikle yazılı: servisler ağ üzerinden konuşur."},
+{w:10,k:"10.4",t:"es",q:"Mimari stil – özellik eşleştirmelerinden hangisi doğrudur?",o:["Olay güdümlü – gevşek bağlaşım","Katmanlı – servislerin ayrı dağıtımı","Mikroservis – tek parça dağıtım","Temiz mimari – iş kuralının veritabanına bağlı olması"],a:0,e:"Yayınlayan servis, dinleyenleri tanımaz."},
+{w:10,k:"10.4",t:"sen",q:"Sipariş servisi “SiparisVerildi” mesajı yayınlıyor; stok ve e-posta servisleri bunu dinliyor. Hangi mimari stil kullanılmıştır?",o:["Olay güdümlü mimari","Üç katmanlı mimari","Altıgen (temiz) mimari","Monolitik mimari"],a:0,e:"Servisler birbirini çağırmak yerine olay yayınlayıp dinliyor."},
+{w:10,k:"10.4",t:"k",q:"Temiz (altıgen) mimaride izole edilmek istenen kısım hangisidir?",o:["İş kuralları","Veritabanı","Kullanıcı arayüzü","Ağ bağlantısı"],a:0,e:"Çekirdek dış dünyayı tanımaz, böylece tek başına test edilir."},
+{w:10,k:"10.4",t:"farkli",q:"Hangisi diğerlerinden farklı olarak katmanlı mimariyi anlatır?",o:["Sunum, iş ve veri üst üste durur","Her servis ayrı ayrı dağıtılır","Servisler olay yayınlar ve dinler","Çekirdek dışarıya portla bağlanır"],a:0,e:"Diğerleri sırasıyla mikroservis, olay güdümlü ve altıgen mimaridir."},
+{w:10,k:"10.4",t:"dy",q:"Temiz mimaride iş kuralları veritabanının ayrıntılarını bilmek zorundadır.",o:["Doğru","Yanlış"],a:1,e:"Bağımlılık içeri doğrudur: veritabanı kodu iş kuralını bilir, tersi olmaz."},
+{w:10,k:"10.4",t:"neden",q:"<ol class='onc'><li>I. Olay güdümlü mimaride yeni bir dinleyici eklemek kolaydır.</li><li>II. Mikroservis mimarisinde servisler arası çağrılar ağ gecikmesi yaşar.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:1,e:"İkisi de doğru ama birincinin nedeni gevşek bağlaşımdır: yayınlayan, dinleyeni tanımaz."},
+{w:10,k:"10.4",t:"sen",q:"Üç kişilik ekip, az kullanıcılı basit bir yönetim paneli yapacak. En uygun başlangıç hangisidir?",o:["Katmanlı mimari","On iki mikroservis","Her işlem için olay kuyruğu","Her ekran için ayrı veritabanı"],a:0,e:"Basit ve öğrenmesi kolaydır; diğerleri gereksiz karmaşıklık getirir."},
+{w:10,k:"10.5",t:"k",q:"Bilgi gizlemenin amacı nedir?",o:["Değişebilecek kararı modül içinde saklamak","Kaynak kodu rakip şirketlerden saklamak","Kullanıcı parolalarını şifreli tutmak","Modülün adını diğer ekipten gizlemek"],a:0,e:"Karar içeride kalınca değiştiğinde dışarısı etkilenmez. Güvenlik şifrelemesiyle karıştırma."},
+{w:10,k:"10.5",t:"kod",q:"<code>bakiye</code> alanını <code>private</code> yapmak hangi ilkenin uygulamasıdır?<pre>class Hesap {\n  private double bakiye;\n  public void paraCek(double t) {...}\n}</pre>",o:["Bilgi gizleme","Kalıtım","Kod tekrarını önleme","Olay yayınlama"],a:0,e:"Alana sadece sınıfın kendi metotları dokunabilir."},
+{w:10,k:"10.5",t:"sen",q:"Bir sürücü motorun nasıl çalıştığını bilmeden direksiyon ve pedalla araba kullanıyor. Bu hangi kavrama örnektir?",o:["Soyutlama","Bütünlük","Teknik borç","Ölçekleme"],a:0,e:"Gereksiz ayrıntı saklanır, yalnızca gerekli arayüz gösterilir."},
+{w:10,k:"10.5",t:"bos",q:"“____ neyin gösterileceğini, ____ neyin saklanacağını belirler.” Boşluklara ne gelmelidir?",o:["Soyutlama / bilgi gizleme","Bilgi gizleme / soyutlama","Bağlaşım / bütünlük","Bütünlük / soyutlama"],a:0,e:"Soyutlama önemli olanı öne çıkarır, gizleme ayrıntıyı içeri kapatır."},
+{w:10,k:"10.5",t:"duzelt",q:"Bu sınıfta hangi değişiklik bilgi gizlemeyi sağlar?<pre>class Sayac {\n  public int deger;\n  public void artir() { deger++; }\n}</pre>",o:["deger alanını private yapmak","artir() metodunu silmek","Sınıfın adını değiştirmek","deger alanını double yapmak"],a:0,e:"Şu an dışarıdan herkes deger’i istediği gibi değiştirebilir."},
+{w:10,k:"10.5",t:"neden",q:"<ol class='onc'><li>I. Modül içinde gizlenen bir karar değişince diğer modüller bozulmaz.</li><li>II. Diğer modüller gizlenen ayrıntıya doğrudan erişemez.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:0,e:"Erişemedikleri şeye bağımlı da olamazlar."},
+{w:10,k:"10.5",t:"dy",q:"Soyutlama, bütün uygulama ayrıntılarını kullanıcıya göstermektir.",o:["Doğru","Yanlış"],a:1,e:"Tam tersi: gereksiz ayrıntı atılır, önemli olan gösterilir."},
+{w:10,k:"10.6",t:"k",q:"İyi bir modüler tasarımda hedef hangisidir?",o:["Düşük bağlaşım, yüksek bütünlük","Yüksek bağlaşım, düşük bütünlük","Düşük bağlaşım, düşük bütünlük","Yüksek bağlaşım, yüksek bütünlük"],a:0,e:"Dışarıya az bağ, içeride tek iş."},
+{w:10,k:"10.6",t:"kod",q:"Bu sınıfın sorunu nedir?<pre>class Yardimci {\n  mailAt(); vergiHesapla(); resimKucult();\n}</pre>",o:["Bütünlüğü düşüktür","Bağlaşımı düşüktür","Liskov ilkesini bozar","Bilgiyi fazla gizler"],a:0,e:"Metotların birbiriyle ilgisi yok; sınıf çekmeceye dönmüş."},
+{w:10,k:"10.6",t:"sen",q:"Kargo modülündeki her değişiklik ödeme ve sepet modüllerinin de değişmesini gerektiriyor. Bu neyin belirtisidir?",o:["Yüksek bağlaşımın","Yüksek bütünlüğün","Düşük bağlaşımın","İyi modülerliğin"],a:0,e:"Modüller birbirine fazla bağımlı."},
+{w:10,k:"10.6",t:"es",q:"Kavram – anlam eşleştirmelerinden hangisi doğrudur?",o:["Bütünlük – modülün iç uyumu","Bütünlük – modüller arası bağımlılık","Bağlaşım – modülün iç uyumu","Modülerlik – kodu tek dosyada toplamak"],a:0,e:"Bağlaşım dışarıya, bütünlük içeriye bakar."},
+{w:10,k:"10.6",t:"dy",q:"Modüller arası bağlaşım ne kadar yüksekse sistem o kadar kolay değiştirilir.",o:["Doğru","Yanlış"],a:1,e:"Yüksek bağlaşımda bir değişiklik diğer modüllere de yayılır."},
+{w:10,k:"10.6",t:"neden",q:"<ol class='onc'><li>I. Bütünlüğü yüksek modül genellikle daha kolay anlaşılır.</li><li>II. Bağlaşım, bir modülün kendi içindeki uyumu ölçer.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:2,e:"II yanlış: iç uyumu bütünlük ölçer, bağlaşım modüller arasına bakar."},
+{w:10,k:"10.6",t:"on",q:"Hangileri bağlaşımı azaltır?<ol class='onc'><li>I. Modüllerin arayüz üzerinden konuşması</li><li>II. Ortak global değişkenleri çoğaltmak</li><li>III. Olay yayınlayıp dinlemek</li></ol>",o:["I ve III","Yalnız II","I ve II","I, II ve III"],a:0,e:"II tersini yapar: global değişken herkesi birbirine bağlar."},
+{w:10,k:"10.7",t:"es",q:"İlke – anlam eşleştirmelerinden hangisi doğrudur?",o:["YAGNI – gerekmeyeni yazma","DRY – farklı ilgileri ayır","KISS – aynı bilgiyi tekrarlama","SoC – çözümü basit tut"],a:0,e:"DRY tekrarı önler, KISS basit tutar, SoC ilgileri ayırır."},
+{w:10,k:"10.7",t:"sen",q:"KDV oranı 5 ayrı dosyada elle yazılı; oran değişince biri unutuldu ve fatura yanlış çıktı. Hangi ilke çiğnenmiştir?",o:["DRY","YAGNI","KISS","SoC"],a:0,e:"Aynı bilgi tek yerde durmalıydı."},
+{w:10,k:"10.7",t:"sen",q:"Müşteri tek dil istedi ama geliştirici “ileride lazım olur” diye 10 dil desteği yazdı. Hangi ilke çiğnenmiştir?",o:["YAGNI","DRY","SoC","Açık / kapalı"],a:0,e:"Şu an gerekmeyen özellik yazılmış."},
+{w:10,k:"10.7",t:"kod",q:"Bu fonksiyon en çok hangi ilkeyi çiğner?<pre>void sayfa() {\n  sonuc = sql(\"SELECT ...\");\n  toplam = hesapla(sonuc);\n  yaz(\"&lt;h1&gt;\" + toplam + \"&lt;/h1&gt;\");\n}</pre>",o:["SoC","DRY","YAGNI","Liskov"],a:0,e:"Veri erişimi, hesap ve görünüm aynı yerde karışmış."},
+{w:10,k:"10.7",t:"bos",q:"“KISS gereken şeyi ____ yapmaktır, YAGNI gerekmeyen şeyi ____.” Boşluklara ne gelmelidir?",o:["basit / hiç yapmamaktır","hızlı / sonra silmektir","tekrarlı / basit yapmaktır","ayrı / gizli tutmaktır"],a:0,e:"İkisi bu yüzden karıştırılır."},
+{w:10,k:"10.7",t:"dy",q:"DRY ilkesi aynı bilginin sistemde tek bir yerde tutulmasını ister.",o:["Doğru","Yanlış"],a:0,e:"Böylece değişiklik tek yerde yapılır."},
+{w:10,k:"10.7",t:"neden",q:"<ol class='onc'><li>I. Aynı kuralı kopyalayıp yapıştırmak bakımda hataya yol açabilir.</li><li>II. SoC, gereksiz özelliklerin yazılmamasını söyleyen ilkedir.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:2,e:"II yanlış: onu söyleyen YAGNI’dir, SoC ilgileri ayırmayı söyler."},
+{w:10,k:"10.8",t:"es",q:"SOLID harfi – temel mesaj eşleştirmelerinden hangisi doğrudur?",o:["I – kullanılmayan metoda bağımlı kalma","S – somut sınıfa değil soyutlamaya bağlan","D – değişmek için tek nedenin olsun","L – genişlemeye açık, değişime kapalı ol"],a:0,e:"S tek sorumluluk, O açık/kapalı, L yerine geçme, D soyutlamaya bağlanmadır."},
+{w:10,k:"10.8",t:"kod",q:"Bu kod hangi SOLID ilkesini çiğner?<pre>class Penguen extends Kus {\n  void uc() { throw new Error(\"uçamaz\"); }\n}</pre>",o:["Liskov yerine geçme","Tek sorumluluk ilkesi","Arayüz ayrımı ilkesi","Açık / kapalı ilkesi"],a:0,e:"Kus beklenen yere Penguen konunca program bozuluyor."},
+{w:10,k:"10.8",t:"kod",q:"Bu kod hangi SOLID ilkesini çiğner?<pre>class Siparis {\n  MySql db = new MySql();\n}</pre>",o:["D – soyutlamaya bağlan","L – alt sınıf yerine geçsin","I – arayüzleri küçük tut","O – değişikliğe kapalı ol"],a:0,e:"Somut MySql sınıfına bağlı; bir arayüze bağlanıp nesneyi dışarıdan almalıydı."},
+{w:10,k:"10.8",t:"kod",q:"Her yeni şekil eklendiğinde bu fonksiyon değişiyor. Hangi ilke çiğnenmiştir?<pre>double alan(Sekil s) {\n  if (s.tip == \"daire\") ...\n  else if (s.tip == \"kare\") ...\n}</pre>",o:["Açık / kapalı","Arayüz ayrımı","Liskov yerine geçme","Bilgi gizleme"],a:0,e:"Her şekil kendi alan() metodunu taşısaydı eski kod değişmezdi."},
+{w:10,k:"10.8",t:"sen",q:"<code>Yazici</code> arayüzünde yazdir(), tara() ve faksla() var. Sadece yazdıran basit yazıcı da üçünü yazmak zorunda kalıyor. Çözüm hangisidir?",o:["Arayüzü küçük arayüzlere bölmek","Üç metodu tek metotta birleştirmek","Basit yazıcıyı sistemden çıkarmak","Arayüze dördüncü bir metot eklemek"],a:0,e:"Arayüz ayrımı (I): kimse kullanmadığı metoda bağımlı kalmasın."},
+{w:10,k:"10.8",t:"k",q:"Tek sorumluluk ilkesi (S) bir sınıf için ne ister?",o:["Değişmesi için tek bir neden olmasını","İçinde yalnızca tek bir metot olmasını","Programda tek bir nesnesinin olmasını","Yalnızca tek bir sınıfa bağlı olmasını"],a:0,e:"Tek metot şart değildir; tek nesne ise Singleton örüntüsüdür."},
+{w:10,k:"10.8",t:"dy",q:"Açık / kapalı ilkesine göre yeni özellik, mevcut kodu değiştirmeden eklenebilmelidir.",o:["Doğru","Yanlış"],a:0,e:"Genişlemeye açık, değişikliğe kapalı."},
+{w:10,k:"10.8",t:"neden",q:"<ol class='onc'><li>I. Soyutlamaya bağlanan sınıfı test etmek kolaydır.</li><li>II. Testte gerçek nesnenin yerine sahte (mock) nesne verilebilir.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:0,e:"Sınıf sadece arayüzü bildiği için hangisinin verildiğini fark etmez."},
+{w:10,k:"10.9",t:"k",q:"GoF örüntüleri hangi üç gruba ayrılır?",o:["Yaratımsal, yapısal, davranışsal","Mimari, ayrıntılı, davranışsal","Statik, dinamik, yapısal","Yaratımsal, katmanlı, olaysal"],a:0,e:"Nesne oluşturma, birleştirme ve haberleşme."},
+{w:10,k:"10.9",t:"es",q:"Örüntü – grup eşleştirmelerinden hangisi doğrudur?",o:["Observer – davranışsal","Singleton – yapısal","Adapter – yaratımsal","Strategy – yapısal"],a:0,e:"Singleton yaratımsal, Adapter yapısal, Strategy davranışsaldır."},
+{w:10,k:"10.9",t:"sen",q:"Hava durumu değişince telefon, tablet ve web ekranları otomatik haber almalı. Hangi örüntü uygundur?",o:["Observer","Singleton","Builder","Adapter"],a:0,e:"Abone olanlara değişiklik bildirilir."},
+{w:10,k:"10.9",t:"sen",q:"Yeni ödeme sağlayıcısının metot isimleri sizin arayüzünüze uymuyor ve kodunu değiştiremiyorsunuz. Hangi örüntü uygundur?",o:["Adapter","Observer","Singleton","Command"],a:0,e:"Uyumsuz arayüzü, beklenen arayüze çevirir."},
+{w:10,k:"10.9",t:"kod",q:"Burada hangi örüntü kullanılmıştır?<pre>sepet.setOdeme(new KrediKarti());\nsepet.setOdeme(new Havale());</pre>",o:["Strategy","Facade","Singleton","Decorator"],a:0,e:"Ödeme algoritması çalışırken değiştirilebiliyor."},
+{w:10,k:"10.9",t:"farkli",q:"Hangisi diğerlerinden farklı olarak yaratımsal bir örüntüdür?",o:["Builder","Facade","Decorator","Adapter"],a:0,e:"Diğer üçü yapısaldır."},
+{w:10,k:"10.9",t:"dy",q:"Tasarım örüntüsü, projeye kopyalanıp doğrudan çalıştırılan hazır bir koddur.",o:["Doğru","Yanlış"],a:1,e:"Çözümün şablonudur, her projede yeniden uyarlanır."},
+{w:10,k:"10.9",t:"neden",q:"<ol class='onc'><li>I. Facade yapısal bir örüntüdür.</li><li>II. GoF kataloğunda 23 örüntü vardır.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:1,e:"İkisi de doğru ama Facade’ın yapısal olmasının nedeni, sınıfları basit bir arayüz altında birleştirmesidir."},
+{w:10,k:"10.10",t:"es",q:"Kalite niteliği – tasarım stratejisi eşleştirmelerinden hangisi doğrudur?",o:["Performans – önbellek kullanmak","Dayanıklılık – yedekleri kaldırmak","Ölçeklenebilirlik – tek sunucuya bağlanmak","Bakım kolaylığı – bağlaşımı artırmak"],a:0,e:"Diğerleri niteliği geliştirmez, tersine zarar verir."},
+{w:10,k:"10.10",t:"sen",q:"Kampanya gününde kullanıcı 10 katına çıkıyor; ekip aynı servisten yeni kopyalar açıp yükü dağıtıyor. Hangi nitelik sağlanıyor?",o:["Ölçeklenebilirlik","Test edilebilirlik","Bakım kolaylığı","Bilgi gizleme"],a:0,e:"Kopya sayısını artırmaya yatay ölçekleme denir."},
+{w:10,k:"10.10",t:"sen",q:"Yorum servisi çökünce sayfa yorumsuz ama çalışır halde açılıyor. Bu hangi niteliğe örnektir?",o:["Dayanıklılık","Ölçeklenebilirlik","Test edilebilirlik","Verimlilik"],a:0,e:"Bir parça bozulsa da sistem ayakta kalıyor."},
+{w:10,k:"10.10",t:"k",q:"Kalite nitelikleri arasındaki ödünleşim (trade-off) ne demektir?",o:["Birini iyileştirirken diğerinin kötüleşebilmesi","Bütün niteliklerin aynı anda en iyi olması","Niteliklerin yalnızca testte ölçülebilmesi","Müşterinin nitelikleri hiç görememesi"],a:0,e:"Örneğin önbellek hızlandırır ama eski veri gösterebilir."},
+{w:10,k:"10.10",t:"dy",q:"Devre kesici (circuit breaker), güvenilirlik ve dayanıklılık için kullanılan bir stratejidir.",o:["Doğru","Yanlış"],a:0,e:"Bozuk servise sürekli istek atılmasını durdurur, hatanın yayılmasını önler."},
+{w:10,k:"10.10",t:"farkli",q:"Hangisi test edilebilirliği artıran bir tasarım kararı <u>değildir</u>?",o:["Nesneleri sınıf içinde new ile üretmek","Bağımlılıkları dışarıdan parametre vermek","Somut sınıf yerine arayüz kullanmak","Sonucu dışarıdan gözlenebilir yapmak"],a:0,e:"İçeride üretilen nesnenin yerine testte sahtesi konamaz."},
+{w:10,k:"10.10",t:"neden",q:"<ol class='onc'><li>I. Önbellek kullanmak her zaman bütün kalite niteliklerini iyileştirir.</li><li>II. Önbellek, tekrar eden okumaları hızlandırabilir.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:3,e:"I yanlış: önbellek eski veri gösterebilir ve karmaşıklık ekler."},
+{w:10,k:"10.11",t:"k",q:"Teknik borç nedir?",o:["Kestirme çözümün ileride ek iş çıkarması","Sunucu kirasının ödenmemiş kısmı","Müşterinin geciken lisans ücreti","Ekipte eksik olan geliştirici sayısı"],a:0,e:"Gerçek para borcu değil, ertelenmiş tasarım işidir."},
+{w:10,k:"10.11",t:"es",q:"Tasarım kokusu – belirti eşleştirmelerinden hangisi doğrudur?",o:["Hareketsizlik – parça başka projeye taşınamaz","Katılık – yapılan değişiklik ilgisiz yeri bozar","Kırılganlık – gerekmeyen yapılar vardır","Gereksiz karmaşıklık – parça taşınamaz"],a:0,e:"Katılık zincirleme değişiklik, kırılganlık ilgisiz yerin bozulmasıdır."},
+{w:10,k:"10.11",t:"sen",q:"Butonun rengini değiştirdiniz, ödeme ekranı çalışmaz oldu. Bu hangi tasarım kokusudur?",o:["Kırılganlık","Katılık","Hareketsizlik","Gereksiz karmaşıklık"],a:0,e:"Değişiklik, ilgisiz bir yeri bozdu."},
+{w:10,k:"10.11",t:"sen",q:"Müşteriye tek bir alan eklemek için 12 dosyayı değiştirmek gerekiyor. Bu hangi tasarım kokusudur?",o:["Katılık","Hareketsizlik","Kırılganlık","Gereksiz karmaşıklık"],a:0,e:"Küçük değişiklik zincirleme yayılıyor."},
+{w:10,k:"10.11",t:"k",q:"Refactoring ne demektir?",o:["Davranışı koruyarak yapıyı düzeltmek","Yapıyı koruyarak davranışı değiştirmek","Programı başka bir dile çevirmek","Kullanılmayan testleri silmek"],a:0,e:"Teknik borcu ödemenin yoludur."},
+{w:10,k:"10.11",t:"dy",q:"Tasarım kokusu, programın kesin olarak hatalı sonuç verdiğini gösterir.",o:["Doğru","Yanlış"],a:1,e:"Kod doğru çalışıyor olabilir; koku, yapının bozulduğunun belirtisidir."},
+{w:10,k:"10.11",t:"neden",q:"<ol class='onc'><li>I. Ödenmeyen teknik borç, yeni özellik eklemeyi yavaşlatır.</li><li>II. Gereksiz karmaşıklık bir tasarım kokusudur.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:1,e:"İkisi de doğru ama yavaşlamanın nedeni, her değişikliğin eski kestirmelerle uğraşmayı gerektirmesidir."},
+{w:10,k:"10.11",t:"farkli",q:"Hangisi diğerlerinden farklı olarak bir tasarım kokusu <u>değildir</u>?",o:["Yüksek bütünlük","Katılık","Kırılganlık","Hareketsizlik"],a:0,e:"Yüksek bütünlük istenen bir özelliktir."},
+{w:10,k:"10.12",t:"k",q:"ATAM yönteminde asıl incelenen şey nedir?",o:["Mimarinin kalite senaryolarını karşılaması","Kodun ekipteki yazım kurallarına uygunluğu","Birim testlerinin satır kapsamı","Geliştiricilerin çalışma saatleri"],a:0,e:"Riskler ve ödünleşimler bu sırada ortaya çıkar."},
+{w:10,k:"10.12",t:"es",q:"Yöntem – açıklama eşleştirmelerinden hangisi doğrudur?",o:["Spike – denemek için atılacak küçük kod","RFC – canlı sistemde yük testi","ATAM – satır satır kod incelemesi","RFC – müşteriye teslim edilen prototip"],a:0,e:"RFC yazılı öneri, ATAM ise mimari değerlendirmedir."},
+{w:10,k:"10.12",t:"sen",q:"Ekip, seçtiği mesaj kuyruğunun saniyede 50.000 mesajı kaldırıp kaldırmayacağını bilmiyor. Önce ne yapmalıdır?",o:["Küçük bir spike ile denemek","Bütün sistemi kuyrukla yazmak","Kararı bakım aşamasına bırakmak","Kullanıcı kılavuzunu hazırlamak"],a:0,e:"Belirsizlik, küçük ve atılacak bir kodla ucuza giderilir."},
+{w:10,k:"10.12",t:"sen",q:"Bir geliştirici değişiklik önerisini iki sayfa yazıp ekibe açıyor; yorumlar toplanıyor ve karar kayda geçiyor. Bu hangisidir?",o:["RFC","ATAM","Spike","GoF"],a:0,e:"Request for Comments: yazılı öneri ve ekip yorumu."},
+{w:10,k:"10.12",t:"dy",q:"Tasarım, kod yazılmadan önce de doğrulanabilir.",o:["Doğru","Yanlış"],a:0,e:"ATAM, RFC ve spike bunun içindir; hata en ucuz olduğu yerde yakalanır."},
+{w:10,k:"10.12",t:"dy",q:"Architectural spike kodu, temizlenmeden ürüne eklenmek üzere yazılır.",o:["Doğru","Yanlış"],a:1,e:"Amacı öğrenmektir; kod genellikle atılır."},
+{w:10,k:"10.12",t:"neden",q:"<ol class='onc'><li>I. ATAM, mimarideki ödünleşimleri görünür yapar.</li><li>II. ATAM ancak sistem tamamen kodlandıktan sonra uygulanabilir.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:2,e:"II yanlış: mimari üzerinde, kod yazılmadan da uygulanır; değeri de buradadır."},
+{w:10,k:"10.13",t:"k",q:"Monolitik mimari ne demektir?",o:["Bütün modüllerin tek uygulama olarak dağıtılması","Her modülün ayrı sunucuda çalıştırılması","Uygulamanın yalnızca tek kullanıcıya açılması","Modüllerin olaylarla haberleşmesi"],a:0,e:"Ürün, sepet, ödeme ve kargo birlikte derlenir ve dağıtılır."},
+{w:10,k:"10.13",t:"sen",q:"Kampanyada yalnızca arama yoğunlaşıyor ama monolit olduğu için bütün sistem çoğaltılıyor. En uygun çözüm hangisidir?",o:["Aramayı ayrı servis yapıp ölçeklemek","Arama özelliğini kampanyada kapatmak","Bütün modülleri tek sınıfta toplamak","Ödeme modülünü iki kez yazmak"],a:0,e:"Sadece ihtiyaç duyan parça çoğaltılır."},
+{w:10,k:"10.13",t:"es",q:"Monolitten geçişte hangi sıra daha güvenlidir?",o:["Sınırı belirle → bir parçayı ayır → trafiği aktar","Hepsini sil → baştan yaz → sınırı belirle","Trafiği aktar → parçayı ayır → sınırı belirle","Bütün parçaları aynı gün ayır → trafiği aktar"],a:0,e:"Küçük ve geri alınabilir adımlar riski düşürür."},
+{w:10,k:"10.13",t:"k",q:"Eski sistemi parça parça yenisiyle değiştirme yaklaşımına ne denir?",o:["Strangler Fig","Factory Method","Liskov","Circuit Breaker"],a:0,e:"Boğucu incir ağacı gibi yeni sistem eskisini yavaşça sarar."},
+{w:10,k:"10.13",t:"sen",q:"Kargo servisi çökünce sipariş de alınamıyor. Siparişin devam edebilmesi için ne yapılmalıdır?",o:["Kargo isteğini kuyruğa koymak","Kargo çağrısını iki kat hızlandırmak","Sipariş ekranının rengini değiştirmek","İki servisi tek sınıfta birleştirmek"],a:0,e:"Kuyruktaki istek, servis düzelince işlenir; buna dayanıklılık denir."},
+{w:10,k:"10.13",t:"dy",q:"Her monolitik sistem mutlaka mikroservise dönüştürülmelidir.",o:["Doğru","Yanlış"],a:1,e:"Küçük ekipte düzenli bir monolit daha basit ve ucuz olabilir."},
+{w:10,k:"10.13",t:"neden",q:"<ol class='onc'><li>I. Büyük bir sistemi bir gecede baştan yazmak düşük risklidir.</li><li>II. Parça parça geçişte sorun çıkarsa eski parçaya dönülebilir.</li></ol>",o:["I ve II doğru, II I’in nedenidir","I ve II doğru, ama II I’in nedeni değildir","I doğru, II yanlış","I yanlış, II doğru"],a:3,e:"I yanlış: her şey aynı anda değişince hatanın yeri bulunamaz, geri dönüş de zordur."},
+{w:10,k:"10.13",t:"on",q:"E-ticaret monolitini bölmenin getirdiği yeni zorluklar hangileridir?<ol class='onc'><li>I. Servisler arası ağ gecikmesi</li><li>II. Dağıtık sistemde hata ayıklama</li><li>III. Parçaların ayrı ölçeklenebilmesi</li></ol>",o:["I ve II","Yalnız III","II ve III","I, II ve III"],a:0,e:"III zorluk değil, bölmenin kazancıdır."}
 ];
 
 /* ===================== KARTLAR ===================== */
@@ -2330,7 +2586,24 @@ const CARDS = [
 [9,"DSE döngüsü","Somut girdi → concolic yürütme → tersleme → SMT çözme → yeni girdi."],
 [9,"Tersleme (Negation)","Geçilen bir dal koşulunun tersini alıp gidilmemiş yola zorlamak."],
 [9,"DFS / BFS / Kapsama odaklı","Derine dalar / genişliğe yayılır / yeni kod satırı kovalar (KLEE)."],
-[9,"Test edilebilirlik","Kodun ne kadar kolay test edildiği; gevşek bağlılık ve dışarıdan verilen bağımlılık artırır."]
+[9,"Test edilebilirlik","Kodun ne kadar kolay test edildiği; gevşek bağlılık ve dışarıdan verilen bağımlılık artırır."],
+[10,"Yazılım tasarımı","Gereksinimi kodlanabilir yapıya çevirmek; “nasıl?” sorusunun cevabı."],
+[10,"Bakım aşaması ★","SDLC’nin en uzun ve genelde en pahalı aşaması; kötü tasarımın faturası burada çıkar."],
+[10,"Mimari / ayrıntılı tasarım","Mimari: büyük parçalar, bütün sistem. Ayrıntılı: sınıf ve metot, tek modül."],
+[10,"Mikroservis mimarisi","Ayrı dağıtılan küçük servisler; dağıtık sistem karmaşıklığı ve ağ gecikmesi getirir."],
+[10,"Olay güdümlü mimari","Servis olay yayınlar, ilgilenen dinler; gevşek bağlaşım sağlar."],
+[10,"Temiz / altıgen mimari","İş kuralları merkezde izole; veritabanı ve arayüz dışarıda."],
+[10,"Soyutlama","Gereksiz ayrıntıyı atıp önemli olanı göstermek."],
+[10,"Bilgi gizleme","Değişebilecek kararı modülün içine saklamak (private)."],
+[10,"Bağlaşım (coupling)","Modüllerin birbirine bağlılığı; düşük olmalı."],
+[10,"Bütünlük (cohesion)","Modülün içindeki parçaların tek işe hizmeti; yüksek olmalı."],
+[10,"DRY / KISS / YAGNI / SoC","Tekrarlama / basit tut / lazım değilse yazma / ilgileri ayır."],
+[10,"SOLID","Tek sorumluluk, açık-kapalı, Liskov, arayüz ayrımı, bağımlılığı tersine çevirme."],
+[10,"GoF örüntüleri","23 örüntü: yaratımsal (oluştur), yapısal (birleştir), davranışsal (haberleş)."],
+[10,"Teknik borç","Kestirme çözümün ileride ek iş çıkarması; refactoring ile ödenir."],
+[10,"Tasarım kokuları","Katılık, kırılganlık, hareketsizlik, gereksiz karmaşıklık."],
+[10,"ATAM / RFC / Spike","Mimariyi senaryoyla tart / yazılı öneriyi tartış / küçük kodla dene."],
+[10,"Strangler Fig","Monoliti parça parça yenisiyle değiştirme yaklaşımı."]
 ];
 
 /* ===================== YARDIMCILAR ===================== */
@@ -2442,7 +2715,7 @@ const TOPIC_Q = {}; QS.forEach(q=>{ TOPIC_Q[q.k] = (TOPIC_Q[q.k]||0) + 1; });
 const TOPIC_T = {}; WEEKS.forEach(w=>w.topics.forEach(t=>{ TOPIC_T[t.no] = t.t; }));
 const quizState = { sel:new Set(), count:20, type:"all", list:[], i:0, answers:[], open:new Set() };
 /* 8. ve 9. hafta eklenince: Ek bölümünün en iyi puanı 8'den 20'ye taşınır, "hepsi" seçiliyse yeni konular da seçilir (bir kez). */
-const W7YENI = /^7\.([789]|1[012])$/;
+const W7YENI = /^(7\.([789]|1[012])|10\.\d+)$/;
 (function(){ if(store.get("yt-ver", 0)>=2) return;
   const best = store.get("yt-best", {}); if(best["8"]!=null){ best["20"] = best["8"]; delete best["8"]; } store.set("yt-best", best);
   const sel = store.get("yt-sel", null), old = ALL_TOPICS.filter(x=>!/^[89]\./.test(x) && !W7YENI.test(x));
@@ -2454,6 +2727,12 @@ const W7YENI = /^7\.([789]|1[012])$/;
   const sel = store.get("yt-sel", null);
   if(Array.isArray(sel) && ALL_TOPICS.filter(x=>!W7YENI.test(x)).every(x=>sel.includes(x))) store.set("yt-sel", ALL_TOPICS);
   store.set("yt-ver", 3);
+})();
+/* 10. hafta eklenince: diğer bütün konular seçiliyse yenileri de seçilir (bir kez). */
+(function(){ if(store.get("yt-ver", 0)>=4) return;
+  const sel = store.get("yt-sel", null);
+  if(Array.isArray(sel) && ALL_TOPICS.filter(x=>!/^10\./.test(x)).every(x=>sel.includes(x))) store.set("yt-sel", ALL_TOPICS);
+  store.set("yt-ver", 4);
 })();
 (function(){ const saved = store.get("yt-sel", null); const ok = Array.isArray(saved) ? saved.filter(x=>ALL_TOPICS.includes(x)) : []; quizState.sel = new Set(ok.length ? ok : ALL_TOPICS); })();
 function setSel(arr){ quizState.sel = new Set(arr); store.set("yt-sel",[...quizState.sel]); }
@@ -2857,6 +3136,34 @@ const CHEATS = [
       <tr><td><b>Araç</b></td><td>ddmin, HDD, C-Reduce</td><td>KLEE, DART, CUTE, Pex</td></tr>
     </table>
     <div class="tip"><b>Birlikte:</b> DSE bulur → Delta küçültür → geliştirici düzeltir.</div>
+  `},
+  {w:10, tag:"Hafta 10 · Tasarım ve Mimari", title:"Mimari ve Temel İlkeler", body:`
+    <div class="fbox">Düşük bağlaşım (dışarıya az bağ) + Yüksek bütünlük (içeride tek iş)</div>
+    <ul>
+      <li><b>SDLC soruları:</b> Gereksinim <b>ne</b> · Tasarım <b>nasıl</b> · Test <b>doğru mu</b> · Bakım ★ <b>nasıl yaşar</b> (hata en pahalı burada).</li>
+      <li><b>Mimari (high):</b> bileşenler, bütün sistem, değiştirmesi pahalı · <b>Ayrıntılı (low):</b> sınıf/metot, tek modül, ucuz.</li>
+      <li><b>Katmanlı:</b> sunum → iş → veri · <b>Mikroservis:</b> ayrı ölçeklenir ama dağıtık karmaşıklık + ağ gecikmesi.</li>
+      <li><b>Olay güdümlü:</b> yayınla/dinle, gevşek bağlaşım · <b>Temiz/Altıgen:</b> iş kuralları izole, bağımlılık içeri doğru.</li>
+      <li><b>Soyutlama</b> = neyi göstereyim · <b>Bilgi gizleme</b> = neyi saklayayım (<code>private</code>).</li>
+      <li><b>DRY</b> tekrarlama · <b>KISS</b> basit tut · <b>YAGNI</b> lazım değilse yazma · <b>SoC</b> ilgileri ayır.</li>
+    </ul>
+  `},
+  {w:10, tag:"Hafta 10 · SOLID ve Kalite", title:"SOLID, GoF, Teknik Borç", body:`
+    <table class="mini-tbl">
+      <tr><th>Harf</th><th>Mesaj</th><th>İhlal</th></tr>
+      <tr><td><b>S</b></td><td>Değişmek için tek neden</td><td>Mail atan ve vergi hesaplayan sınıf</td></tr>
+      <tr><td><b>O</b></td><td>Genişlemeye açık, değişikliğe kapalı</td><td>Her yeni tipte büyüyen if-else</td></tr>
+      <tr><td><b>L</b></td><td>Alt sınıf üst sınıfın yerine geçer</td><td>Uçamayan Penguen</td></tr>
+      <tr><td><b>I</b></td><td>Kullanmadığın metoda bağlanma</td><td>Faksla() yazmak zorunda kalan yazıcı</td></tr>
+      <tr><td><b>D</b></td><td>Soyutlamaya bağlan</td><td><code>new MySql()</code></td></tr>
+    </table>
+    <ul>
+      <li><b>GoF (23):</b> <b>Yaratımsal</b> Singleton, Factory, Builder · <b>Yapısal</b> Adapter, Facade, Decorator · <b>Davranışsal</b> Observer, Strategy, Command.</li>
+      <li><b>Nitelikler:</b> Bakım kolaylığı · Ölçeklenebilirlik · Performans · Dayanıklılık · Test edilebilirlik. Hepsi birden en iyi olmaz (ödünleşim).</li>
+      <li><b>Kokular:</b> Katılık = zincirleme değişir · Kırılganlık = ilgisiz yer bozulur · Hareketsizlik = taşınamaz · Gereksiz karmaşıklık.</li>
+      <li><b>Doğrulama:</b> <b>ATAM</b> senaryoyla tart · <b>RFC</b> yaz, tartış · <b>Spike</b> atılacak kodla dene.</li>
+    </ul>
+    <div class="tip"><b>Vaka:</b> Monoliti bir gecede değil, parça parça ayır (Strangler Fig). Her monolit bölünmek zorunda değil.</div>
   `},
   {w:20, tag:"Ek · ISTQB Özeti", title:"Sınır Değer · Kapsam Hesabı · Severity vs Priority", body:`
     <ul>
